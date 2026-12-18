@@ -1,0 +1,1350 @@
+const SITE="D";
+const HERO={"img": "img/hoorn-vroom-1622.jpg", "cap": "Hendrick Cornelisz. Vroom, Gezicht op Hoorn, 1622 (publiek domein)"};
+const PERSONS=[
+{
+"id": "D1",
+"n": "Levend",
+"s": "v",
+"k": "D",
+"f": "D2",
+"m": "D3",
+"living": true
+},
+{
+"id": "D2",
+"n": "Jacob de Graaff",
+"s": "m",
+"k": "D",
+"b": "17 jan 1907, Hoorn",
+"d": "23 sep 1967, Hoorn",
+"o": "spoorwegarbeider, later havenbedrijf",
+"f": "D4",
+"m": "D5",
+"c": "z",
+"t": "Trouwde in 1931 in Hoorn. Woonde aan de Italiaanse Zeedijk en het Gerritsland. Stierf 'geheel onverwacht', 60 jaar oud.",
+"src": [
+[
+"Geboorteakte Hoorn 1907",
+"WFA",
+"img/geboorte-hoorn-1907-jacob-de-graaff.jpg",
+"https://www.openarchieven.nl/wfa:FE9C64B9-D008-4581-B453-FE43F990F3DD"
+],
+[
+"Huwelijksakte Hoorn 1931 nr 43",
+"NHA",
+"img/huwelijk-hoorn-1931-nr-43-jacob-de-graaff-x-teuna-wijs.jpg",
+"https://www.openarchieven.nl/nha:11A7F68D-6F7D-442A-93FC-D70E6C8E6896"
+],
+[
+"Overlijden Hoorn 1967",
+"WFA",
+"img/overlijden-hoorn-1967-jacob-de-graaff.jpg",
+"https://www.openarchieven.nl/wfa:E459BEFA-E7D0-4C56-B14F-D023FEB6A645"
+]
+]
+},
+{
+"id": "D3",
+"n": "Teuna Wijs",
+"s": "v",
+"k": "D",
+"b": "19 jun 1913, Hoorn",
+"f": "D6",
+"m": "D7",
+"c": "z",
+"t": "Waarschijnlijk een tweeling: broer Jan werd dezelfde dag geboren.",
+"src": [
+[
+"Geboorteakte Hoorn 1913",
+"WFA",
+"img/geboorte-hoorn-1913-teuna-wijs.jpg",
+"https://www.openarchieven.nl/wfa:10EC9107-3BBA-423E-8576-B0DD7DA5D026"
+],
+[
+"Geboorte tweelingbroer Jan, 1913",
+"WFA",
+"img/geboorte-hoorn-1913-jan-wijs.jpg",
+null
+]
+]
+},
+{
+"id": "D4",
+"n": "Jacobus Petrus de Graaff",
+"s": "m",
+"k": "D",
+"b": "10 dec 1880, Hoorn",
+"d": "8 dec 1960, Hoorn",
+"o": "koopman",
+"f": "D8",
+"m": "D9",
+"c": "z",
+"t": "Weduwnaar vanaf 1922, niet hertrouwd.",
+"src": [
+[
+"Geboorteakte Hoorn 1880",
+"WFA",
+"img/geboorte-hoorn-1880-jacobus-petrus-de-graaff.jpg",
+"https://www.openarchieven.nl/wfa:0E670296-144B-415A-963B-9B6525BC0A23"
+],
+[
+"Huwelijksakte Hoorn 1904 nr 59",
+"NHA",
+"img/huwelijk-hoorn-1904-nr-59-jacobus-petrus-de-graaff-x-maria-deen.jpg",
+"https://www.openarchieven.nl/nha:AD4BC059-983E-42CF-BD2A-959DEF8E61AA"
+],
+[
+"Overlijdensakte Hoorn 1960 nr 222",
+"NHA",
+"img/overlijden-hoorn-1960-nr-222-jacobus-petrus-de-graaff.jpg",
+"https://www.openarchieven.nl/wfa:EA442B94-C769-4628-8C54-D94BE8F3962F"
+]
+]
+},
+{
+"id": "D5",
+"n": "Maria Deen",
+"s": "v",
+"k": "D",
+"b": "27 jan 1879, Opmeer",
+"d": "1 sep 1922, Hoorn",
+"f": "D10",
+"m": "D11",
+"c": "z",
+"t": "Woonde vóór haar huwelijk (1904) in Amsterdam. Stierf op 43-jarige leeftijd in het huis Kerkplein 22.",
+"src": [
+[
+"Geboorte Opmeer 1879",
+"WFA",
+"img/geboorte-opmeer-1879-maria-deen.jpg",
+"https://www.openarchieven.nl/wfa:4D1810F7-133A-4B4F-AB7E-D7F88C767D64"
+],
+[
+"Overlijdensakte Hoorn 1922 nr 114",
+"NHA",
+"img/overlijden-hoorn-1922-nr-114-maria-deen.jpg",
+"https://www.openarchieven.nl/nha:1756F119-FAD5-4D8E-9C09-C95D35389975"
+]
+]
+},
+{
+"id": "D6",
+"n": "Jan Wijs",
+"s": "m",
+"k": "D",
+"b": "ca. 1880, Fijnaart en Heijningen",
+"d": "21 jun 1959, Hoorn",
+"o": "arbeider, gemeentewerkman",
+"f": "D12",
+"m": "D13",
+"c": "z",
+"t": "Na de dood van Geertje Mars hertrouwde hij. Stierf op 78-jarige leeftijd in Hoorn.",
+"src": [
+[
+"Huwelijksakte Velsen 1910 nr 124",
+"NHA",
+"img/huwelijk-velsen-1910-nr-124-jan-wijs-x-geertje-mars.jpg",
+"https://www.openarchieven.nl/nha:0176ECA5-FAC3-42A8-959B-8CB444ACE2F8"
+],
+[
+"Overlijdensakte Hoorn 1959 nr 133",
+"WFA",
+"img/overlijden-hoorn-1959-jan-wijs.jpg",
+"https://www.openarchieven.nl/wfa:C6F61283-B722-456F-A97B-1B5E2C080403"
+]
+]
+},
+{
+"id": "D7",
+"n": "Geertje Mars",
+"s": "v",
+"k": "D",
+"b": "ca. 1880, Urk",
+"d": "3 sep 1930, Hoorn",
+"f": "D14",
+"m": "D15",
+"c": "z",
+"t": "Van Urk, uit een vissersfamilie. Stierf op 50-jarige leeftijd, in het huis Kerkplein 22 in Hoorn.",
+"src": [
+[
+"Huwelijksakte Velsen 1910 nr 124",
+"NHA",
+"img/huwelijk-velsen-1910-nr-124-jan-wijs-x-geertje-mars.jpg",
+null
+],
+[
+"Overlijdensakte Hoorn 1930 nr 125",
+"NHA",
+"img/overlijden-hoorn-1930-nr-125-geertje-mars.jpg",
+"https://www.openarchieven.nl/nha:F6ED00EF-FC0F-4765-B012-A2A13F51C13F"
+]
+]
+},
+{
+"id": "D8",
+"n": "Petrus de Graaf(f)",
+"s": "m",
+"k": "D",
+"b": "9 jul 1853, Hoorn",
+"d": "13 sep 1910, Hoorn",
+"o": "sjouwer, militair (hoornblazer), arbeider, koopman",
+"f": "D16",
+"m": "D17",
+"c": "z",
+"t": "Als enige zoon was hij vrijgesteld van dienstplicht, maar hij ruilde zijn nummer met Cornelis Karmelk, broodbakker en loteling uit Monnickendam, en diende in diens plaats. Vanaf mei 1873 bij het 7e Regiment Infanterie, vanaf februari 1874 als hoornblazer. Bij zijn huwelijk in 1876 was hij met groot verlof; in mei 1878 kreeg hij ontslag met een bewijs van goed gedrag. Signalement: 1,61 m, blauwe ogen, bruin haar.",
+"src": [
+[
+"Militieregister Hoorn 1873 nr 31",
+"NHA",
+"img/militieregister-hoorn-1873-nr-31-petrus-de-graaf-overzicht.jpg",
+"https://www.openarchieven.nl/nha:6ABC1CEE-C7F9-7FEA-E053-CA00A8C0CBDA"
+],
+[
+"Militieregister: signalement",
+"NHA",
+"img/militieregister-hoorn-1873-nr-31-petrus-de-graaf-signalement.jpg",
+null
+],
+[
+"Militieregister: nummerverwisselaar",
+"NHA",
+"img/militieregister-hoorn-1873-nr-31-petrus-de-graaf-nummerverwisselaar.jpg",
+null
+],
+[
+"Militieregister Monnickendam 1873 nr 18: Cornelis Karmelk",
+"NHA",
+"img/militieregister-monnickendam-1873-nr-18-cornelis-karmelk-naam.jpg",
+null
+],
+[
+"Militieregister Monnickendam: nummerverwisseling",
+"NHA",
+"img/militieregister-monnickendam-1873-nr-18-nummerverwisseling-petrus-de-graaf-regim.jpg",
+null
+],
+[
+"Stamboek 7e Regiment Infanterie nr 62930: naam",
+"NA",
+"img/stamboek-7e-regt-infanterie-nr-62930-petrus-de-graaf-naam-en-signalement.jpg",
+null
+],
+[
+"Stamboek: indeling en verloven",
+"NA",
+"img/stamboek-7e-regt-infanterie-nr-62930-petrus-de-graaf-indeling-en-verloven.jpg",
+null
+],
+[
+"Stamboek: rang hoornblazer",
+"NA",
+"img/stamboek-7e-regt-infanterie-nr-62930-petrus-de-graaf-rang-hoornblazer.jpg",
+null
+],
+[
+"Stamboek: ontslag 1878",
+"NA",
+"img/stamboek-7e-regt-infanterie-nr-62930-petrus-de-graaf-ontslag-1878.jpg",
+null
+],
+[
+"Huwelijksakte Hoorn 1876 nr 42 (1)",
+"NHA",
+"img/huwelijk-hoorn-1876-nr-42-petrus-de-graaf-x-cornelia-halfweeg-1.jpg",
+"https://www.openarchieven.nl/nha:0FC80B62-2FBC-44C6-B562-4D1DB1C0FB46"
+],
+[
+"Huwelijksakte Hoorn 1876 nr 42 (2)",
+"NHA",
+"img/huwelijk-hoorn-1876-nr-42-petrus-de-graaf-x-cornelia-halfweeg-2.jpg",
+null
+],
+[
+"Overlijdensakte Hoorn 1910 nr 112",
+"NHA",
+"img/overlijden-hoorn-1910-nr-112-petrus-de-graaf.jpg",
+"https://www.openarchieven.nl/nha:7F23F23C-A59C-470E-AF95-28D97BB9C516"
+]
+]
+},
+{
+"id": "D9",
+"n": "Cornelia Halfweeg",
+"s": "v",
+"k": "D",
+"b": "22 jan 1850, Hoorn",
+"d": "24 mrt 1913, Hoorn",
+"f": "D18",
+"m": "D19",
+"c": "z",
+"src": [
+[
+"Geboorte Hoorn 1850",
+"WFA",
+"img/geboorte-hoorn-1850-cornelia-halfweeg.jpg",
+"https://www.openarchieven.nl/wfa:92EB38D8-5F83-42E3-B860-8EE3BC8EEA5B"
+],
+[
+"Overlijdensakte Hoorn 1913 nr 42",
+"NHA",
+"img/overlijden-hoorn-1913-nr-42-cornelia-halfweeg.jpg",
+"https://www.openarchieven.nl/nha:424CEA2C-255F-4034-9940-1B61BC3B28BC"
+]
+]
+},
+{
+"id": "D10",
+"n": "Jan Deen",
+"s": "m",
+"k": "D",
+"b": "1 aug 1846, Obdam",
+"d": "20 mei 1922, Hoogwoud",
+"o": "inlands kramer, koopman",
+"f": "D20",
+"m": "D21",
+"c": "z",
+"t": "Trouwde in 1871 in Spanbroek.",
+"src": [
+[
+"Huwelijksakte Spanbroek 1871 nr 14",
+"NHA",
+"img/huwelijk-spanbroek-1871-nr-14-jan-deen-x-hendrika-brugman.jpg",
+"https://www.openarchieven.nl/nha:9D9DF2D8-EBDC-4716-8336-98FF1C7FAF06"
+],
+[
+"Geboorteakte Obdam 1846 nr 18",
+"WFA",
+"img/geboorte-obdam-1846-nr-18-jan-deen.jpg",
+"https://www.openarchieven.nl/wfa:7BF0C323-9E5F-4708-8F04-0BC76E0CD1F5"
+],
+[
+"Overlijdensakte Hoogwoud 1922 nr 14",
+"NHA",
+"img/overlijden-hoogwoud-1922-nr-14-jan-deen.jpg",
+"https://www.openarchieven.nl/nha:58D4DDBC-CE0F-4AFF-B474-772E2505B6A7"
+]
+]
+},
+{
+"id": "D11",
+"n": "Hendrika Brugman",
+"s": "v",
+"k": "D",
+"b": "ca. 1842, Abbekerk",
+"d": "22 dec 1891, Opmeer",
+"f": "D22",
+"m": "D23",
+"c": "z",
+"t": "Haar huwelijksakte noemt Abbekerk als geboorteplaats, haar overlijdensakte Hoogwoud.",
+"src": [
+[
+"Huwelijksakte Spanbroek 1871 nr 14",
+"NHA",
+"img/huwelijk-spanbroek-1871-nr-14-jan-deen-x-hendrika-brugman.jpg",
+null
+],
+[
+"Overlijdensakte Opmeer 1891 nr 10",
+"NHA",
+"img/overlijden-opmeer-1891-nr-10-hendrika-brugman.jpg",
+"https://www.openarchieven.nl/nha:5E4AB837-9930-419B-BABF-769F508349A5"
+]
+]
+},
+{
+"id": "D12",
+"n": "Christiaan Wijs",
+"s": "m",
+"k": "D",
+"b": "ca. 1837, Standdaarbuiten",
+"o": "arbeider",
+"f": "D24",
+"m": "D25",
+"c": "z",
+"src": [
+[
+"Huwelijksakte Fijnaart en Heijningen 1871 nr 32 (1)",
+"WBA",
+"img/huwelijk-fijnaart-en-heijningen-1871-nr-32-christiaan-wijs-x-anna-dik-1.jpg",
+"https://www.openarchieven.nl/bhi:ca431d63-4049-3e74-2a3a-f1899a22bb88"
+],
+[
+"Huwelijksakte Fijnaart en Heijningen 1871 nr 32 (2)",
+"WBA",
+"img/huwelijk-fijnaart-en-heijningen-1871-nr-32-christiaan-wijs-x-anna-dik-2.jpg",
+null
+]
+]
+},
+{
+"id": "D13",
+"n": "Anna Dik",
+"s": "v",
+"k": "D",
+"b": "ca. 1847, Fijnaart en Heijningen",
+"f": "D26",
+"m": "D27",
+"c": "z"
+},
+{
+"id": "D14",
+"n": "Jan Mars",
+"s": "m",
+"k": "D",
+"b": "ca. 1839, Hindeloopen",
+"d": "15 jul 1909, Urk",
+"o": "visser",
+"f": "D28",
+"m": "D29",
+"c": "z",
+"t": "Geboren in Hindeloopen, maar woonde zijn leven lang op Urk. Trouwde daar in 1865.",
+"src": [
+[
+"Huwelijksakte Urk 1865 nr 2",
+"NLE",
+"img/huwelijk-urk-1865-nr-2-jan-mars-x-jannetje-van-urk.jpg",
+null
+],
+[
+"Overlijdensakte Urk 1909 nr 48",
+"NLE",
+"img/overlijden-urk-1909-nr-48-jan-mars.jpg",
+null
+]
+]
+},
+{
+"id": "D15",
+"n": "Jannetje van Urk",
+"s": "v",
+"k": "D",
+"b": "12 aug 1839, Urk",
+"f": "D30",
+"m": "D31",
+"c": "z",
+"src": [
+[
+"Huwelijksakte Urk 1865 nr 2",
+"NLE",
+"img/huwelijk-urk-1865-nr-2-jan-mars-x-jannetje-van-urk.jpg",
+null
+]
+]
+},
+{
+"id": "D16",
+"n": "Jacob de Graaf(f)",
+"s": "m",
+"k": "D",
+"b": "12 nov 1826, Hoorn",
+"d": "28 apr 1892, Hoorn",
+"o": "schippersknecht, later mogelijk slager",
+"f": "D32",
+"m": "D33",
+"c": "z",
+"t": "Trouwde op zijn achttiende met de twaalf jaar oudere Trijntje Swart (1845).",
+"src": [
+[
+"Geboorteakte Hoorn 1826 (1)",
+"WFA",
+"img/geboorte-hoorn-1826-jacob-de-graaff-1.jpg",
+"https://www.openarchieven.nl/wfa:C472ADC0-B50D-4D34-808A-B8467E388513"
+],
+[
+"Geboorteakte Hoorn 1826 (2)",
+"WFA",
+"img/geboorte-hoorn-1826-jacob-de-graaff-2.jpg",
+null
+],
+[
+"Huwelijksakte Hoorn 1845 nr 45 (1)",
+"NHA",
+"img/huwelijksakte-hoorn-1845-nr-45-jacob-de-graaff-x-trijntje-swart-1.jpg",
+"https://www.openarchieven.nl/nha:EE90F08F-0E15-43C1-B2FA-42D26224F44F"
+],
+[
+"Huwelijksakte Hoorn 1845 nr 45 (2)",
+"NHA",
+"img/huwelijksakte-hoorn-1845-nr-45-jacob-de-graaff-x-trijntje-swart-2.jpg",
+null
+],
+[
+"Overlijdensakte Hoorn 1892 nr 117",
+"NHA",
+"img/overlijden-hoorn-1892-nr-117-jacobus-de-graaff.jpg",
+"https://www.openarchieven.nl/nha:2F7D7CD3-E8FC-48ED-8CDF-F1C1A7C3523A"
+]
+]
+},
+{
+"id": "D17",
+"n": "Trijntje Swart",
+"s": "v",
+"k": "D",
+"b": "26 aug 1815, Hoorn",
+"d": "feb 1888, Hoorn",
+"f": "D34",
+"m": "D35",
+"c": "z",
+"src": [
+[
+"Geboorte Hoorn 1815",
+"WFA",
+"img/geboorte-hoorn-1815-trijntje-swart.jpg",
+"https://www.openarchieven.nl/wfa:AB645548-D95F-47E2-816E-78311160DCDA"
+],
+[
+"Overlijdensakte Hoorn 1888 nr 28",
+"NHA",
+"img/overlijden-hoorn-1888-nr-28-trijntje-swart.jpg",
+"https://www.openarchieven.nl/nha:32E31AFE-61A8-4362-9378-3FEC63CEF297"
+]
+]
+},
+{
+"id": "D18",
+"n": "Cornelis Halfweeg",
+"s": "m",
+"k": "D",
+"b": "ca. 1818, Hoorn",
+"o": "metselaar",
+"f": "D36",
+"m": "D37",
+"c": "z",
+"src": [
+[
+"Huwelijksakte Hoorn 1845 nr 34",
+"NHA",
+"img/huwelijk-hoorn-1845-nr-34-cornelis-halfweeg-x-keetje-laan.jpg",
+null
+]
+]
+},
+{
+"id": "D19",
+"n": "Cornelia (Keetje) Laan",
+"s": "v",
+"k": "D",
+"b": "29 okt 1821, Berkhout",
+"d": "1888, Hoorn",
+"f": "D38",
+"m": "D39",
+"c": "z",
+"src": [
+[
+"Geboorteakte Berkhout 1821",
+"WFA",
+"img/geboorte-berkhout-1821-keetje-laan.jpg",
+"https://www.openarchieven.nl/wfa:BF2BD414-4D9E-4FF9-A8EF-B87114CF813D"
+],
+[
+"Overlijdensakte Hoorn 1888 nr 116",
+"NHA",
+"img/overlijden-hoorn-1888-nr-116-cornelia-laan.jpg",
+"https://www.openarchieven.nl/nha:D2EE7C34-75D8-4FC8-96F4-A3D48419D15B"
+]
+]
+},
+{
+"id": "D20",
+"n": "Volkert Deen",
+"s": "m",
+"k": "D",
+"b": "ca. 1817, Grootebroek",
+"d": "8 dec 1870, Obdam",
+"o": "broodbakker",
+"f": "D40",
+"m": "D41",
+"c": "z",
+"t": "Trouwde in 1840 in Grootebroek; drie Deen-ooms waren getuige. Hij en zijn vrouw stierven binnen drie weken na elkaar, in december 1870.",
+"src": [
+[
+"Huwelijksakte Grootebroek 1840 nr 9",
+"NHA",
+"img/huwelijk-grootebroek-1840-nr-9-volker-deen-x-teetje-blokker.jpg",
+null
+],
+[
+"Overlijdensakte Obdam 1870 nr 41",
+"NHA",
+"img/overlijden-obdam-1870-nr-41-volkert-deen.jpg",
+"https://www.openarchieven.nl/nha:FAD65A00-6077-4F42-AA5C-FB86C7B5408E"
+]
+]
+},
+{
+"id": "D21",
+"n": "Teetje Blokker",
+"s": "v",
+"k": "D",
+"b": "ca. 1816, Grootebroek",
+"d": "30 dec 1870, Obdam",
+"f": "D42",
+"m": "D43",
+"c": "z",
+"src": [
+[
+"Overlijdensakte Obdam 1870 nr 45",
+"NHA",
+"img/overlijden-obdam-1870-nr-45-teetje-blokker.jpg",
+"https://www.openarchieven.nl/nha:FC45937E-0BCD-41F7-B9C8-9E55F109506A"
+]
+]
+},
+{
+"id": "D22",
+"n": "Pieter Brugman",
+"s": "m",
+"k": "D",
+"b": "ca. 1800",
+"o": "arbeider, inlands kramer",
+"f": "D44",
+"m": "D45",
+"c": "z",
+"src": [
+[
+"Huwelijksakte Abbekerk 1834 nr 6",
+"NHA",
+"img/huwelijk-abbekerk-1834-nr-6-pieter-brugman-x-maartje-jonker.jpg",
+"https://www.openarchieven.nl/nha:D07F9005-A943-4610-9496-90188B773756"
+]
+]
+},
+{
+"id": "D23",
+"n": "Maartje Jonker",
+"s": "v",
+"k": "D",
+"b": "ca. 1803, Spanbroek",
+"o": "dienstmeid",
+"f": "D46",
+"m": "D47",
+"c": "z",
+"t": "De huwelijksakte van haar dochter (1871) bevestigt haar naam."
+},
+{
+"id": "D24",
+"n": "Hendrik Wijs",
+"s": "m",
+"k": "D",
+"b": "gedoopt 4 mrt 1810, Standdaarbuiten",
+"o": "arbeider",
+"f": "D48",
+"m": "D49",
+"c": "z",
+"src": [
+[
+"Doop Standdaarbuiten 1810",
+"WBA",
+"img/doop-standdaarbuiten-1810-hendrick-wijs.jpg",
+"https://www.openarchieven.nl/bhi:0ebe4f30-f8eb-1baa-33ca-7b94a59fc7cf"
+],
+[
+"Huwelijk Dinteloord 1836 nr 8",
+"WBA",
+"img/huwelijk-dinteloord-1836-nr-8-catharina-burgers-x-hendrik-wijs.jpg",
+"https://www.openarchieven.nl/bhi:94f89a25-6f1e-179d-ce87-7cca3a623643"
+]
+]
+},
+{
+"id": "D25",
+"n": "Catharina Burgers",
+"s": "v",
+"k": "D",
+"b": "ca. 1807, Dinteloord",
+"o": "arbeidster",
+"f": "D50",
+"m": "D51",
+"c": "z"
+},
+{
+"id": "D26",
+"n": "Cornelis Dik",
+"s": "m",
+"k": "D",
+"c": "w"
+},
+{
+"id": "D27",
+"n": "Teuna (Teuntje) Tolenaars",
+"s": "v",
+"k": "D",
+"c": "w"
+},
+{
+"id": "D28",
+"n": "Jan Jansz Mars",
+"s": "m",
+"k": "D",
+"b": "ca. 1787, Urk",
+"o": "visser",
+"f": "D52",
+"m": "D53",
+"c": "z",
+"t": "Was weduwnaar toen hij in 1828 op Urk hertrouwde.",
+"src": [
+[
+"Huwelijksakte Urk 1828 nr 4",
+"NLE",
+"img/huwelijk-urk-1828-nr-4-jan-mars-x-helena-klazes.jpg",
+"https://www.openarchieven.nl/nle:7375D2B4-9569-4194-8503-A1DD73A0BCFC"
+]
+]
+},
+{
+"id": "D29",
+"n": "Helena Alberts Klazes",
+"s": "v",
+"k": "D",
+"b": "ca. 1790–1800, Hindeloopen",
+"o": "winkelierster",
+"f": "D54",
+"m": "D55",
+"c": "z",
+"t": "Weduwe van Lieuwe Teddesz van der Veen toen ze in 1828 hertrouwde. Haar leeftijd is onzeker: de index zegt 28, de akte lijkt 38 te zeggen.",
+"src": [
+[
+"Huwelijksakte Urk 1828 nr 4",
+"NLE",
+"img/huwelijk-urk-1828-nr-4-jan-mars-x-helena-klazes.jpg",
+null
+]
+]
+},
+{
+"id": "D30",
+"n": "Hendrik van Urk",
+"s": "m",
+"k": "D",
+"o": "visser",
+"c": "z"
+},
+{
+"id": "D31",
+"n": "Geertje de Boer",
+"s": "v",
+"k": "D",
+"c": "w",
+"t": "De achternaam is in de huwelijksakte van 1865 niet goed leesbaar."
+},
+{
+"id": "D32",
+"n": "Dirk de Graaf(f)",
+"s": "m",
+"k": "D",
+"b": "gedoopt 22 okt 1787, Hoorn",
+"d": "1830, Hoorn",
+"o": "arbeider",
+"f": "D56",
+"m": "D57",
+"c": "z",
+"t": "Rooms-katholiek gedoopt in Hoorn. Stierf op 42-jarige leeftijd, toen zoon Jacob drie was.",
+"src": [
+[
+"Huwelijksakte Hoorn 1816 nr 32",
+"NHA",
+"img/huwelijk-hoorn-1816-nr-32-dirk-de-graaf-x-sijtje-de-wit.jpg",
+null
+],
+[
+"Doopboek Hoorn RK 1787",
+"WFA",
+"img/doopboek-hoorn-rk-1787-dirk-de-graaf.jpg",
+"https://www.openarchieven.nl/wfa:46730A5E-CBF2-437C-8800-8CCCA9490693"
+],
+[
+"Overlijdensakte Hoorn 1830 nr 131",
+"NHA",
+"img/overlijden-hoorn-1830-nr-131-dirk-de-graaff.jpg",
+"https://www.openarchieven.nl/nha:C7380C4D-A4E4-4BED-B54B-306E44DADACE"
+]
+]
+},
+{
+"id": "D33",
+"n": "Sijtje (Pieters) de Wit",
+"s": "v",
+"k": "D",
+"b": "ca. 1787, Hoorn",
+"f": "D58",
+"m": "D59",
+"c": "z",
+"t": "Trouwde in 1816 in Hoorn; haar ouders waren toen al overleden."
+},
+{
+"id": "D34",
+"n": "Pieter Swart",
+"s": "m",
+"k": "D",
+"b": "gedoopt 18 apr 1790, Hoorn",
+"d": "2 jan 1847, Hoorn",
+"o": "metselaar",
+"f": "D60",
+"m": "D61",
+"c": "z",
+"t": "Trouwde in 1812, metselaarsknecht van 22. Zijn bruid kon niet schrijven.",
+"src": [
+[
+"Doop Hoorn 1790",
+"WFA",
+"img/doop-hoorn-1790-pieter.jpg",
+"https://www.openarchieven.nl/wfa:038ED5F3-FC9D-4C6B-B7F8-66B0BDE69B9C"
+],
+[
+"Huwelijksakte Hoorn 1812 nr 31",
+"NHA",
+"img/huwelijk-hoorn-1812-nr-31-pieter-swart-x-hendrina-kaltenbag.jpg",
+null
+]
+]
+},
+{
+"id": "D35",
+"n": "Hendrina Kaltenbag (Keltenbach)",
+"s": "v",
+"k": "D",
+"b": "ca. 1792",
+"f": "D62",
+"m": "D63",
+"c": "z",
+"t": "Haar grootvader Pieter Lamberts Keltenbach (77) was getuige bij haar huwelijk in 1812."
+},
+{
+"id": "D36",
+"n": "Cornelis Halfweeg",
+"s": "m",
+"k": "D",
+"o": "tuinier",
+"c": "z",
+"t": "Ondertrouw Hoorn 19 jul 1806.",
+"src": [
+[
+"Ondertrouw Hoorn 1806 (1)",
+"WFA",
+"img/registratie-hoorn-1806-cornelis-halfweeg-x-dirkje-van-werven-1.jpg",
+null
+],
+[
+"Ondertrouw Hoorn 1806 (2)",
+"WFA",
+"img/registratie-hoorn-1806-cornelis-halfweeg-x-dirkje-van-werven-2.jpg",
+null
+]
+]
+},
+{
+"id": "D37",
+"n": "Dirkje van Werven",
+"s": "v",
+"k": "D",
+"c": "z"
+},
+{
+"id": "D38",
+"n": "Jacob Laan",
+"s": "m",
+"k": "D",
+"o": "landman, Berkhout",
+"c": "z"
+},
+{
+"id": "D39",
+"n": "Geertje Bakker",
+"s": "v",
+"k": "D",
+"c": "z"
+},
+{
+"id": "D40",
+"n": "Pieter Deen",
+"s": "m",
+"k": "D",
+"b": "ca. 1791",
+"o": "bakker",
+"f": "D64",
+"m": "D65",
+"c": "z",
+"t": "Trouwde in 1816 in Grootebroek. De akte is slecht leesbaar maar klopt met de index.",
+"src": [
+[
+"Huwelijksakte Grootebroek 1816 nr 3 (1)",
+"NHA",
+"img/huwelijk-grootebroek-1816-nr-3-pieter-deen-x-aafje-weel-1.jpg",
+null
+],
+[
+"Huwelijksakte Grootebroek 1816 nr 3 (2)",
+"NHA",
+"img/huwelijk-grootebroek-1816-nr-3-pieter-deen-x-aafje-weel-2.jpg",
+null
+]
+]
+},
+{
+"id": "D41",
+"n": "Aafje Weel",
+"s": "v",
+"k": "D",
+"b": "Andijk",
+"o": "dienstmaagd",
+"f": "D66",
+"m": "D67",
+"c": "z"
+},
+{
+"id": "D42",
+"n": "Pieter Blokker",
+"s": "m",
+"k": "D",
+"o": "bouwman",
+"c": "w"
+},
+{
+"id": "D43",
+"n": "Cornelisje de Reus",
+"s": "v",
+"k": "D",
+"c": "w",
+"t": "Naam uit de index; in de huwelijksakte van 1840 moeilijk leesbaar."
+},
+{
+"id": "D44",
+"n": "Jacob Brugman",
+"s": "m",
+"k": "D",
+"c": "z"
+},
+{
+"id": "D45",
+"n": "Hendrikje Ernst",
+"s": "v",
+"k": "D",
+"c": "z"
+},
+{
+"id": "D46",
+"n": "Remmert Jonker",
+"s": "m",
+"k": "D",
+"o": "landman",
+"c": "z"
+},
+{
+"id": "D47",
+"n": "Antje (Aafje) Vlaar",
+"s": "v",
+"k": "D",
+"c": "w"
+},
+{
+"id": "D48",
+"n": "Christiaan Wijs",
+"s": "m",
+"k": "D",
+"b": "gedoopt 14 jan 1781, Standdaarbuiten",
+"d": "23 sep 1836, Standdaarbuiten",
+"o": "arbeider",
+"f": "D68",
+"m": "D69",
+"c": "z",
+"src": [
+[
+"Doopboek Standdaarbuiten NH 1781",
+"WBA",
+"img/doopboek-standdaarbuiten-nh-1781-christiaan-wijs.jpg",
+"https://www.openarchieven.nl/bhi:058e362d-a780-6c50-bd38-031fa7bdfee1"
+],
+[
+"Trouwen Klundert 1804",
+"WBA",
+"img/trouwen-klundert-1804-christiaan-wijs-x-cornelia-polak.jpg",
+"https://www.openarchieven.nl/bhi:782e3817-f469-33f5-0a09-8c64c421cbe2"
+],
+[
+"Overlijdensakte Standdaarbuiten 1836 nr 10",
+"WBA",
+"img/overlijden-standdaarbuiten-1836-nr-10-christiaan-wijs.jpg",
+null
+]
+]
+},
+{
+"id": "D49",
+"n": "Cornelia Polak",
+"s": "v",
+"k": "D",
+"b": "12 dec 1781, Klundert (gedoopt 16 dec)",
+"f": "D70",
+"m": "D71",
+"c": "z",
+"src": [
+[
+"Doopboek Klundert NH 1781",
+"WBA",
+"img/doopboek-klundert-nh-1781-cornelia-polak.jpg",
+"https://www.openarchieven.nl/bhi:7e72f651-5e81-7c79-d89b-02e23b8440bf"
+]
+]
+},
+{
+"id": "D50",
+"n": "Cornelis Burgers",
+"s": "m",
+"k": "D",
+"c": "w"
+},
+{
+"id": "D51",
+"n": "Willemijna Knook",
+"s": "v",
+"k": "D",
+"c": "w"
+},
+{
+"id": "D52",
+"n": "Jan (Teddesz?) Mars(en)",
+"s": "m",
+"k": "D",
+"c": "w"
+},
+{
+"id": "D53",
+"n": "Klaasje Teunis Hakvoort (Habroort?)",
+"s": "v",
+"k": "D",
+"c": "w",
+"t": "De index zegt Hakvoort; de akte van 1828 lijkt Habroort te zeggen."
+},
+{
+"id": "D54",
+"n": "Albert Klazes",
+"s": "m",
+"k": "D",
+"c": "z"
+},
+{
+"id": "D55",
+"n": "Grietje Lieuwes",
+"s": "v",
+"k": "D",
+"c": "z"
+},
+{
+"id": "D56",
+"n": "Jan de Graaf(f)",
+"s": "m",
+"k": "D",
+"b": "gedoopt 31 dec 1754, Hoorn",
+"d": "23 mrt 1809, Hoorn",
+"f": "D72",
+"m": "D73",
+"c": "z",
+"t": "Trouwde in 1787 met Grietje de Wit. De ondertrouw is 'pro Deo': ze waren arm en hoefden geen kosten te betalen. Zijn sterfdatum staat in de huwelijksakte van zijn zoon (1816); de overlijdensakte zelf is niet gezien.",
+"src": [
+[
+"Doop Hoorn 1754",
+"WFA",
+"img/doop-hoorn-1754-joannes-ouders-dirk-jacobsz-de-graaf-x-grietje-van-der-horst.jpg",
+null
+],
+[
+"Ondertrouw Hoorn 1787",
+"WFA",
+"img/ondertrouw-hoorn-1787-jan-de-graaff-x-grietje-de-wit.jpg",
+"https://www.openarchieven.nl/wfa:67FF34E8-BB20-4C22-A152-D2DA7FAED1FB"
+],
+[
+"Trouwboek Hoorn RK 1787",
+"WFA",
+"img/trouwboek-hoorn-rk-1787-jan-de-graaf-x-grietje-de-wit.jpg",
+"https://www.openarchieven.nl/wfa:886ED658-CEC2-4753-865B-4FF93F5E54A3"
+],
+[
+"Doop zusje Henrica, 1755 en 1756",
+"WFA",
+"img/doop-hoorn-1755-en-1756-henrica.jpg",
+null
+]
+]
+},
+{
+"id": "D57",
+"n": "Grietje de Wit",
+"s": "v",
+"k": "D",
+"b": "gedoopt 18 dec 1760, Hoorn",
+"o": "arbeidster",
+"f": "D74",
+"m": "D75",
+"c": "z",
+"t": "In 1816 nog in leven, weduwe en arbeidster in Hoorn.",
+"src": [
+[
+"Doop Hoorn 1760",
+"WFA",
+"img/doop-hoorn-1760-grietje-ouders-cornelis-wit-x-dirkje-lensing.jpg",
+null
+],
+[
+"Doop zoon Dirk, 1787",
+"WFA",
+"img/doop-hoorn-1787-dirk.jpg",
+null
+]
+]
+},
+{
+"id": "D58",
+"n": "Pieter de Wit",
+"s": "m",
+"k": "D",
+"c": "w"
+},
+{
+"id": "D59",
+"n": "Antje Fijkes",
+"s": "v",
+"k": "D",
+"c": "w"
+},
+{
+"id": "D60",
+"n": "Stoffel Swart",
+"s": "m",
+"k": "D",
+"c": "z"
+},
+{
+"id": "D61",
+"n": "Vrouwtje Plouwies (Plauwies)",
+"s": "v",
+"k": "D",
+"c": "w"
+},
+{
+"id": "D62",
+"n": "Jacob Kaltenbag (Keltenbach)",
+"s": "m",
+"k": "D",
+"c": "z"
+},
+{
+"id": "D63",
+"n": "Trijntje Mulder",
+"s": "v",
+"k": "D",
+"c": "z"
+},
+{
+"id": "D64",
+"n": "Volker Deen",
+"s": "m",
+"k": "D",
+"c": "w"
+},
+{
+"id": "D65",
+"n": "Marijtje Sijm",
+"s": "v",
+"k": "D",
+"c": "w"
+},
+{
+"id": "D66",
+"n": "Cornelis Weel",
+"s": "m",
+"k": "D",
+"o": "bouwman",
+"c": "w"
+},
+{
+"id": "D67",
+"n": "Aafje Brandsen",
+"s": "v",
+"k": "D",
+"c": "w"
+},
+{
+"id": "D68",
+"n": "Hendrik Wijs",
+"s": "m",
+"k": "D",
+"b": "Standdaarbuiten",
+"c": "z",
+"t": "Trouwde in 1767 in Standdaarbuiten.",
+"src": [
+[
+"Trouwboek Standdaarbuiten NH 1767",
+"WBA",
+"img/trouwboek-standdaarbuiten-nh-1767-hendrik-wijs-x-alida-van-der-heijden.jpg",
+"https://www.openarchieven.nl/wba:85218984-f8da-11df-a690-cd95c1e286e2"
+]
+]
+},
+{
+"id": "D69",
+"n": "Alida van der Heijden (Heijdens)",
+"s": "v",
+"k": "D",
+"b": "Bergen op Zoom (lezing waarschijnlijk)",
+"d": "15 feb 1820, Standdaarbuiten",
+"c": "z"
+},
+{
+"id": "D70",
+"n": "Abraham Polak",
+"s": "m",
+"k": "D",
+"c": "w",
+"t": "Trouwde in 1774 in Fijnaart (index)."
+},
+{
+"id": "D71",
+"n": "Anna van Rossum",
+"s": "v",
+"k": "D",
+"c": "w"
+},
+{
+"id": "D72",
+"n": "Dirk Jacobsz de Graaf(f)",
+"s": "m",
+"k": "D",
+"b": "ca. 1720–1728, Hoorn",
+"f": "D76",
+"c": "z",
+"t": "Woonde in 1749 in de Achterstraat en trouwde toen met Borbertje Cornelis Tros. Als weduwnaar hertrouwde hij in 1754 met Grietje Jans van der Horst uit de Begijnesteeg. Beide ondertrouwen zijn 'pro Deo'.",
+"src": [
+[
+"Ondertrouw Hoorn 1749",
+"WFA",
+"img/ondertrouw-hoorn-1749-dirk-jacobsz-x-barbertje-cornelis-tros.jpg",
+"https://www.openarchieven.nl/wfa:A3C9E56E-951F-4F74-96EB-46C5DFDFAB0A"
+],
+[
+"Ondertrouw Hoorn 1754",
+"WFA",
+"img/ondertrouw-hoorn-1754-dirk-jacobsz-wed-x-grietje-jans-van-der-horst.jpg",
+"https://www.openarchieven.nl/wfa:C075EA47-11B8-485E-8DCD-0D9FF55C1861"
+]
+]
+},
+{
+"id": "D73",
+"n": "Grietje Jans van der Horst",
+"s": "v",
+"k": "D",
+"d": "begraven 27 jan 1795, Hoorn",
+"c": "z"
+},
+{
+"id": "D74",
+"n": "Cornelis de Wit",
+"s": "m",
+"k": "D",
+"c": "z",
+"t": "Woonde bij de Westerpoort. Weduwnaar toen hij in 1753 hertrouwde.",
+"src": [
+[
+"Ondertrouw Hoorn 1753",
+"WFA",
+"img/ondertrouw-hoorn-1753-cornelis-de-wit-x-dirkje-lensing.jpg",
+"https://www.openarchieven.nl/wfa:D546892D-E1AF-4283-94E0-60B086C97077"
+]
+]
+},
+{
+"id": "D75",
+"n": "Dirkje Lensing",
+"s": "v",
+"k": "D",
+"c": "z"
+},
+{
+"id": "D76",
+"n": "Jacob Dirksz",
+"s": "m",
+"k": "D",
+"c": "z",
+"t": "Nog in leven in februari 1754. Zijn eigen doop en ouders zijn nog niet gevonden: hier eindigt de lijn voorlopig."
+}
+];
+const STORIES={
+"D": [
+{
+"era": "ca. 1720–1790",
+"title": "Katholiek Hoorn",
+"ids": [
+"D76",
+"D72",
+"D56",
+"D57"
+],
+"text": "In de kantlijn van het ondertrouwregister van Hoorn staat bij 27 januari 1787 een korte zin: Acte Pro Deo vertoond. Jan de Graaff en Grietje de Wit hebben een bewijs laten zien dat ze arm zijn, en hoeven de kosten niet te betalen. Ze komen allebei uit Hoorn en zijn nooit eerder getrouwd. Jan wordt bijgestaan door zijn vader Dirk de Graaff. Grietje trouwt met toestemming van haar moeder. Op 11 februari trouwen ze in de katholieke kerk, en dezelfde dag voor het stadsbestuur.\n\nHet is een onrustig jaar. De Republiek is verdeeld tussen patriotten en aanhangers van de stadhouder. Op 13 september 1787 trekt een Pruisisch leger het land binnen. Op 10 oktober geeft Amsterdam zich over, en veel patriotten vluchten naar Frankrijk. Twaalf dagen later, op 22 oktober, laat het jonge paar in Hoorn zoon Dirk dopen. Peettante is Agi de Wit, waarschijnlijk Grietjes zus Agatha (gedoopt 1766). Of een arm katholiek stel in Hoorn veel merkte van de grote politiek, weten we niet. De akten noemen alleen het kind, acht maanden na de bruiloft. Tot 1800 volgen nog minstens zeven kinderen.\n\nIn de zeventiende eeuw was Hoorn een rijke havenstad met een eigen kamer van de VOC. Daarna ging het bergaf. De stad kon niet op tegen Amsterdam en verloor haar rol als haven. In 1622 woonden er ruim 14.000 mensen, in 1795 nog maar zo’n 9.500. Na de Franse tijd werd Hoorn een marktstad voor de dorpen van West-Friesland, waar boeren hun kaas, boter en zaad verkochten.\n\nSinds 1573 was Hoorn officieel protestant. De katholieken verloren hun kerken en kwamen samen in schuilkerken, die ze staties noemden. In de akten van onze familie komen de statie van Sint-Cyriacus en die van Sint-Franciscus voor. Sint-Franciscus heette in de volksmond “De Drie Tulpen” en was in 1755 gemaakt van drie woonhuizen. Pas in 1882 kregen de katholieken weer een echte, nieuwe kerk.\n\nDe families wonen dan al lang in Hoorn, al kwam niet iedereen daar vandaan. Op 21 maart 1753 gaan Grietjes ouders in ondertrouw: Cornelis de Wit, weduwnaar, die bij de Westerpoort woont, en Dirkje Lensing, een jonge dochter van Zwolle, die aan de Roode Steen woont. Cornelis wordt bijgestaan door zijn broer Jan, Dirkje door haar zus Caatje. Waarom een meisje uit Zwolle in Hoorn terechtkwam, staat er niet bij. Tussen 1754 en 1765 laten ze minstens acht kinderen dopen. Grietje, gedoopt op 18 december 1760, is de vijfde.\n\nOok Jans vader Dirk was al eens weduwnaar. In 1749 woont hij in de Achterstraat als hij met Borbertje Cornelis Tros in ondertrouw gaat. In februari 1754 trouwt hij opnieuw, met Grietje Jans van der Horst uit de Bagijnesteeg. Jan wordt gedoopt op oudejaarsdag 1754; peettante is Reijnstje Jacobs. Grietje van der Horst wordt in januari 1795 in Hoorn begraven. Twee weduwnaars die snel hertrouwen, in één generatie. Aanname: voor een arbeider met kinderen was alleen blijven nauwelijks te doen. Bij de dopen van Jans broertjes duikt de familie op. In juli 1759 is Trijntje Jacobs getuige, “soror patris”: de zus van vader Dirk. In februari 1762 is het Dina van der Horst, “soror matris”: de zus van moeder Grietje. Waar Dirk zelf vandaan kwam, weten we niet zeker; zijn doop is niet gevonden."
+},
+{
+"era": "1787–1892",
+"title": "Schippersknecht en slager",
+"ids": [
+"D32",
+"D33",
+"D16",
+"D17"
+],
+"text": "Op 14 september 1845 staan in het stadhuis van Hoorn drie mensen die geen van allen hun naam kunnen schrijven: de bruidegom Jacob de Graaff, achttien jaar, schippersknecht; zijn moeder; en de bruid, Trijntje Swart, dertig jaar en zonder beroep. Haar vader Pieter Swart is metselaar. Omdat Jacob minderjarig is, moet zijn moeder toestemming geven. Jacob moet ook laten zien dat hij zich voor de dienstplicht heeft gemeld. De vier getuigen zijn “goede bekenden”, geen familie. Een van hen is Jacob Vogelenzang, 53 jaar, verwersknecht.\n\nIn akten staat vaak dat iemand “verklaarde niet te kunnen schrijven”. Dat betekent meestal dat hij of zij het nooit geleerd had. In Amsterdam kon in 1780 ongeveer 15 procent van de bruidegoms en 36 procent van de bruiden niet tekenen. Dat in 1845 de bruidegom, zijn moeder en de bruid alle drie niet konden schrijven, zegt veel over hoe arm de familie was.\n\nJacobs vader staat er niet bij. Dirk de Graaf, de zoon die in 1787 werd gedoopt, was toen al vijftien jaar dood. Hij was arbeider en trouwde in 1816 met Sijtje de Wit. Ze is ook een De Wit, maar met andere ouders: Pieter de Wit en Antje Fijkes. Of de twee families De Wit verwant waren, is niet bekend. Het was een slecht jaar om een gezin te beginnen. In april 1815 was op het eiland Sumbawa, in het huidige Indonesië, de vulkaan Tambora uitgebarsten. De as in de lucht maakte van 1816 in Europa een jaar zonder zomer: kou, regen, mislukte oogsten en dure levensmiddelen. Op 12 november 1826 wordt zoon Jacob geboren. In 1830 sterft Dirk, 42 jaar oud. Jacob is dan drie.\n\nLater is Jacob slager, en aan het eind van zijn leven koopman. Trijntje sterft in 1888, 73 jaar oud. Jacob sterft op 28 april 1892, om vier uur ’s nachts, aan de Vischmarkt. Zijn zoon Petrus en zijn neef Gerrit de Graaff doen aangifte. Ze geven op dat hij negenenzestig is; hij was 65. Zelfs zijn eigen zoon wist niet precies hoe oud hij was."
+},
+{
+"era": "1853–1913",
+"title": "De soldaat die ruilde",
+"ids": [
+"D8",
+"D9"
+],
+"text": "Op 12 mei 1873 meldt Petrus de Graaf zich bij het 7e Regiment Infanterie. Hij is negentien, 1,61 meter, blauwe ogen, bruin haar. Eigenlijk hoeft hij niet: als enige zoon is hij vrijgesteld. Toch neemt hij de plaats in van Cornelis Karmelk, een bakker uit Monnickendam die was ingeloot. Zo ging dat in Nederland: wie geld had, liet een ander voor zich dienen. Pas in 1898 kwam daar een einde aan. Wat Petrus ervoor kreeg, staat nergens. Wel dat hij hoornblazer werd, en dat hij in 1876, met groot verlof, in Hoorn trouwde met Cornelia Halfweeg. Zij kon haar naam niet schrijven.\n\nPetrus is geboren op 9 juli 1853, als zoon van Jacob en Trijntje. Bij zijn huwelijk heet hij sjouwer; Cornelia is de dochter van een metselaar. Omdat hij nog militair is, heeft hij toestemming nodig van de commandant van zijn regiment. Ook de moeder van de bruidegom en de eerste twee getuigen kunnen niet schrijven. De ondertrouw staat op 12 juli 1876 in de Hoornsche Courant. Twee keer wordt hij nog teruggeroepen. In mei 1878 krijgt hij ontslag, met een bewijs van goed gedrag.\n\nZe krijgen vijf kinderen. De oudste, Jacobus, sterft in 1878 na vier maanden. Zoon Cornelis sterft op 3 december 1918, 36 jaar oud en ongetrouwd. Dat is in de weken van de Spaanse griep. Die kostte in Nederland zo’n 38.000 mensen het leven; in november 1918 alleen al stierven er 10.645. Waaraan Cornelis stierf, staat niet in de akte. Aanname: de griep kan de oorzaak zijn, bewijs is er niet. De jongste, Petrus (1886), wordt zeilmaker en zadelmaker. Hij trekt naar Akersloot en sterft daar in 1957. Dochter Cornelia Catharina trouwt in 1902 met koopman Bartholomeus Otte.\n\nIn 1902 heet Petrus nog arbeider. In 1904, bij het huwelijk van zijn zoon Jacobus Petrus, is hij koopman. Hij sterft op 13 september 1910, 57 jaar oud, “na een geduldig lijden”, zo staat in de advertentie. Cornelia sterft in maart 1913, plotseling."
+},
+{
+"era": "1880–1960",
+"title": "Kooplieden uit West-Friesland",
+"ids": [
+"D4",
+"D5",
+"D10",
+"D11"
+],
+"text": "Volkert Deen was broodbakker in Grootebroek, net als zijn vader. In 1840 trouwde hij met Teetje Blokker, een boerendochter. In december 1870 stierven ze allebei in Obdam, ruim drie weken na elkaar (8 en 30 december).\n\nOp 26 juni 1871 verdelen de vijf kinderen bij notaris Haarselhorst de erfenis, ieder een vijfde: Aafje, getrouwd met Cornelis Wester; Jan, koopman in Spanbroek; Cornelis, bakker in Obdam; en de minderjarigen Dirk en Cornelia, met Jacob Hofland als voogd. De inboedel was in februari al geveild. Winkel en bakkerij draaiden intussen gewoon door. Het huis werd geschat op 4.000 gulden.\n\nHun zoon Jan Deen was inlands kramer, en zijn schoonvader Pieter Brugman ook. Een kramer trok met zijn waren langs de dorpen. Jan trouwde in 1871 in Spanbroek met Hendrika Brugman. Later heet hij koopman, en zijn dochter Maria trouwde in 1904 met Jacobus Petrus de Graaff. Hendrika Brugman stierf al in 1891 in Opmeer; Maria was toen twaalf. Jan Deen stierf in mei 1922 in Hoogwoud, 75 jaar oud, ruim drie maanden vóór zijn dochter Maria.\n\nOp 1 september 1922 sterft Maria Deen in het huis aan het Kerkplein in Hoorn, 43 jaar oud. Aangifte doen geen familieleden, maar een sigarenmaker en een koster uit de stad.\n\nZe was in 1904 getrouwd met Jacobus Petrus de Graaff, geboren op 10 december 1880 in Hoorn. Net als zijn vader werd hij koopman, en Maria kwam uit Opmeer, ook uit een koopmansgezin. Ze kregen vijf kinderen. Hendrik stierf in 1909 als baby.\n\nJacobus Petrus hertrouwt niet: in zijn overlijdensakte staat “gehuwd geweest met Maria Deen”. Hij blijft achtendertig jaar weduwnaar en sterft op 8 december 1960, 79 jaar oud. Ook dan is het een koster die naar het stadhuis gaat. Katholiek Nederland was in die jaren een wereld op zich, met eigen scholen, kranten, verenigingen en een eigen partij. Aanname: dat twee keer een koster aangifte doet, past bij een gezin dat dicht bij de parochie leefde.\n\nVan hun kinderen trouwt Hendrika in 1938 met een brugwachter, Everardus van Latum, en Cornelia in 1944 met een fruitkweker, Michael Lieshout."
+},
+{
+"era": "1767–1959",
+"title": "Van Brabant en Urk naar Hoorn",
+"ids": [
+"D48",
+"D49",
+"D12",
+"D6",
+"D7",
+"D14"
+],
+"text": "In 1828 trouwen op Urk twee mensen die allebei al eens getrouwd zijn geweest: Jan Jansz Mars, visser, en Helena Klazes, winkelierster uit Hindeloopen. Urk is dan nog een eiland in de Zuiderzee. Hun zoon Jan wordt visser, net als zijn vader. Zijn dochter Geertje trouwt in 1910 in Velsen, ver van huis, met Jan Wijs. Die komt uit West-Brabant, uit een familie van arbeiders: Standdaarbuiten, Klundert, Fijnaart. Zijn overgrootvader Christiaan werd in 1781 gedoopt in de hervormde kerk. Wat een Brabantse arbeider en een Urker vissersdochter in Velsen samenbracht, weten we niet. Rond 1913 wonen ze in Hoorn. Geertje sterft daar in 1930, vijftig jaar oud. Jan hertrouwt en wordt 78."
+},
+{
+"era": "1907–1967",
+"title": "Aan de Italiaanse Zeedijk",
+"ids": [
+"D2",
+"D3"
+],
+"text": "Als Jacob de Graaff op 5 juni 1931 trouwt, schrijft de ambtenaar achter zijn naam: spoorwegarbeider. Hij is in 1907 geboren, de bruid Teuna Wijs in 1913, allebei in Hoorn.\n\nHet spoor was in Hoorn toen nog geen vijftig jaar oud. Op 20 mei 1884 ging het station open, aan de lijn van Zaandam naar Hoorn. Hoorn werd een knooppunt voor het vervoer in West-Friesland. En een jaar na de bruiloft verandert ook het water. Op 28 mei 1932 wordt de Afsluitdijk gesloten; in september 1933 volgt de officiële opening. De Zuiderzee wordt het IJsselmeer. Hoorn, eeuwenlang een zeehaven, ligt voortaan aan een meer.\n\nBij hun huwelijk staat in de krant het adres Gravenstraat 16. Daarna verhuizen ze een paar keer binnen Hoorn: naar de Italiaanse Zeedijk (1933), het Gerritsland (1937) en weer de Italiaanse Zeedijk. Ze krijgen drie kinderen. Teuna Wijs was waarschijnlijk een tweeling: op haar geboortedag werd bij dezelfde ouders ook een zoon Jan geboren.\n\nLater werkt Jacob bij de haven. Als hij in september 1967 geheel onverwacht sterft, 60 jaar oud, bedankt zijn weduwe in de krant ook “de collega’s van het havenbedrijf”. Ze wonen dan aan de Italiaanse Zeedijk."
+}
+]
+};
+const SIDES={"D": {"name": "De Graaff", "sub": "Ruim twee eeuwen Hoorn, met takken uit Brabant en Urk", "start": "D2", "color": "#8b3a2b"}};
+const PLACES={"Hoorn": [52.643, 5.06], "Opmeer": [52.706, 4.944], "Fijnaart": [51.637, 4.469], "Urk": [52.662, 5.601], "Obdam": [52.676, 4.906], "Hoogwoud": [52.717, 4.937], "Abbekerk": [52.729, 5.016], "Standdaarbuiten": [51.613, 4.514], "Hindeloopen": [52.942, 5.401], "Berkhout": [52.64, 5.005], "Grootebroek": [52.7, 5.207], "Spanbroek": [52.697, 4.959], "Dinteloord": [51.636, 4.37], "Klundert": [51.664, 4.533], "Andijk": [52.745, 5.222], "Bergen op Zoom": [51.495, 4.288], "Velsen": [52.46, 4.63], "Monnickendam": [52.459, 5.036], "Amsterdam": [52.373, 4.893]};
+const EVENTS=[[1795, 1813, "Franse tijd in Nederland"], [1811, 1811, "Burgerlijke stand ingevoerd in Nederland"], [1817, 1817, "Militiewet: dienstplicht met loting"], [1845, 1847, "Aardappelziekte en honger"], [1866, 1866, "Cholera-epidemie in Nederland"], [1898, 1898, "Persoonlijke dienstplicht, einde van het ruilen"], [1914, 1918, "Eerste Wereldoorlog (Nederland neutraal, gemobiliseerd)"], [1916, 1916, "Watersnood rond de Zuiderzee"], [1932, 1932, "Afsluitdijk gesloten: de Zuiderzee wordt IJsselmeer"], [1940, 1945, "Tweede Wereldoorlog"], [1942, 1942, "Noordoostpolder droog: Urk ligt niet langer op een eiland"]];
+const GLOSS={"einlieger": "inwoner zonder eigen huis of land, huurde bij een boer", "dagloner": "los arbeider, per dag betaald", "daggelder": "los arbeider, per dag betaald", "inlands kramer": "rondtrekkende handelaar", "bouwman": "boer", "landman": "boer", "landbouwer": "boer", "bouwmansknecht": "knecht op een boerderij", "bouwmeid": "meid op een boerderij", "dienstmaagd": "dienstmeisje", "dienstmeid": "dienstmeisje", "dienstbode": "dienstmeisje", "schippersknecht": "knecht aan boord van een binnenschip", "sjouwer": "drager van vracht, bijvoorbeeld in de haven", "bloemistknecht": "knecht bij een bloembollenkweker", "tuinier": "tuinder, kweker van groente of fruit", "winkelierster": "vrouw met een winkel", "hoornblazer": "gaf met de hoorn signalen aan de troep", "jager": "lezing onzeker"};
+const QUESTIONS=[{"q": "Waar en wanneer werd Jacob Dirksz gedoopt?", "ids": ["D76"], "t": "Hij is de oudste bekende De Graaff. Zijn doop en zijn ouders zijn nog niet gevonden."}, {"q": "Was Dirk Jacobsz weduwnaar 'van Hoorn' of 'van De Keern'?", "ids": ["D72"], "t": "De ondertrouw van 1754 is op twee manieren gelezen. Hoorn lijkt nu het meest waarschijnlijk."}, {"q": "Waar is de overlijdensakte van Jan de Graaf (1809)?", "ids": ["D56"], "t": "Zijn sterfdatum staat alleen in de huwelijksakte van zijn zoon."}, {"q": "Waarom ruilde Petrus zijn nummer?", "ids": ["D8"], "t": "Als enige zoon hoefde hij niet. Vermoedelijk kreeg hij geld van Cornelis Karmelk, maar een contract is niet gevonden."}, {"q": "Hoe oud was Helena Klazes?", "ids": ["D29"], "t": "De index zegt 28 in 1828, de akte lijkt 38 te zeggen. Bij 38 was ze 49 bij de geboorte van haar zoon Jan."}, {"q": "Hakvoort of Habroort?", "ids": ["D53"], "t": "De achternaam van Klaasje Teunis is in de akte van 1828 moeilijk te lezen."}, {"q": "Wat was Kerkplein 22 in Hoorn?", "ids": ["D5", "D7"], "t": "Maria Deen (1922) en Geertje Mars (1930) stierven allebei op dit adres. Misschien was het een ziekenhuis of gasthuis; dat is niet gecontroleerd."}, {"q": "Was Pieter Lamberts Keltenbach een grootvader van vaders- of moederskant?", "ids": ["D35"], "t": "De huwelijksakte van 1812 noemt hem alleen grootvader van de bruid."}, {"q": "Wanneer trouwden Abraham Polak en Anna van Rossum?", "ids": ["D70", "D71"], "t": "Volgens een index in 1774 in Fijnaart. De akte zelf is niet gevonden."}];
+const REGIONS=[["Alles", null], ["West-Friesland", [52.58, 4.82, 52.8, 5.3]], ["West-Brabant", [51.45, 4.22, 51.72, 4.62]]];
+const GEO={"land":{"FRA":[[[2.867,50.7],[2.9,50.703],[2.93,50.736],[2.971,50.758],[3.103,50.784],[3.129,50.779],[3.189,50.715],[3.232,50.696],[3.244,50.672],[3.23,50.655],[3.25,50.6],[2.8,50.6],[2.8,50.72],[2.867,50.7]]],"DEU":[[[6.251,50.608],[6.159,50.622],[6.148,50.637],[6.161,50.642],[6.081,50.713],[6.012,50.709],[6.011,50.737],[5.993,50.744],[5.997,50.763],[5.969,50.795],[5.998,50.801],[6.009,50.84],[6.057,50.853],[6.063,50.871],[6.055,50.891],[6.064,50.908],[6.0,50.929],[6.004,50.974],[5.928,50.978],[5.875,50.965],[5.874,50.991],[5.858,51.019],[5.852,51.043],[5.88,51.052],[5.92,51.03],[5.938,51.031],[5.983,51.075],[6.147,51.152],[6.126,51.165],[6.157,51.179],[6.134,51.184],[6.084,51.163],[6.061,51.171],[6.057,51.212],[6.065,51.232],[6.148,51.318],[6.194,51.345],[6.208,51.388],[6.193,51.399],[6.205,51.458],[6.193,51.509],[6.086,51.596],[6.082,51.608],[6.099,51.644],[6.031,51.663],[6.009,51.681],[6.022,51.71],[6.012,51.716],[5.978,51.73],[5.939,51.732],[5.94,51.743],[5.962,51.756],[5.964,51.777],[5.951,51.796],[5.928,51.807],[5.948,51.823],[6.084,51.854],[6.156,51.842],[6.093,51.885],[6.127,51.897],[6.225,51.863],[6.265,51.866],[6.287,51.846],[6.342,51.837],[6.345,51.821],[6.382,51.828],[6.378,51.86],[6.463,51.848],[6.529,51.876],[6.628,51.898],[6.717,51.899],[6.744,51.908],[6.811,51.961],[6.809,51.98],[6.778,52.001],[6.675,52.035],[6.68,52.06],[6.711,52.067],[6.75,52.103],[6.831,52.113],[6.885,52.16],[6.928,52.172],[6.982,52.214],[7.026,52.231],[7.012,52.285],[7.04,52.329],[7.048,52.365],[7.034,52.391],[6.973,52.451],[6.951,52.437],[6.9,52.432],[6.715,52.462],[6.695,52.476],[6.684,52.526],[6.672,52.542],[6.744,52.56],[6.704,52.583],[6.71,52.609],[6.702,52.619],[6.737,52.635],[6.865,52.642],[7.018,52.626],[7.037,52.647],[7.062,52.824],[7.08,52.854],[7.162,52.933],[7.193,52.998],[7.185,53.105],[7.172,53.138],[7.195,53.185],[7.195,53.245],[7.234,53.274],[7.23,53.297],[7.255,53.32],[7.292,53.324],[7.367,53.303],[7.343,53.324],[7.303,53.333],[7.075,53.338],[7.038,53.349],[7.024,53.376],[7.023,53.451],[7.051,53.513],[7.06,53.522],[7.12,53.516],[7.142,53.537],[7.131,53.557],[7.089,53.574],[7.087,53.587],[7.226,53.666],[7.305,53.685],[7.459,53.695],[7.504,53.679],[7.951,53.722],[8.031,53.708],[8.025,53.673],[8.053,53.636],[8.128,53.591],[8.119,53.572],[8.168,53.553],[8.155,53.526],[8.059,53.502],[8.086,53.456],[8.1,53.447],[8.152,53.45],[8.205,53.411],[8.259,53.412],[8.293,53.44],[8.315,53.475],[8.32,53.509],[8.292,53.529],[8.231,53.525],[8.249,53.59],[8.271,53.613],[8.329,53.618],[8.348,53.613],[8.388,53.577],[8.552,53.544],[8.49,53.486],[8.485,53.401],[8.504,53.358],[8.498,53.475],[8.513,53.496],[8.557,53.518],[8.566,53.547],[8.517,53.61],[8.484,53.684],[8.492,53.715],[8.543,53.8],[9.2,53.8],[9.2,50.6],[6.245,50.6],[6.251,50.608]],[[6.798,53.604],[6.722,53.591],[6.757,53.563],[6.726,53.577],[6.677,53.576],[6.66,53.599],[6.785,53.62],[6.798,53.604]],[[6.911,53.684],[7.047,53.694],[7.085,53.687],[6.874,53.673],[6.911,53.684]],[[7.179,53.724],[7.233,53.729],[7.347,53.723],[7.174,53.701],[7.133,53.708],[7.179,53.724]],[[7.367,53.728],[7.403,53.737],[7.436,53.728],[7.421,53.721],[7.367,53.728]],[[8.133,53.734],[8.152,53.739],[8.196,53.728],[8.12,53.714],[8.133,53.734]],[[7.607,53.763],[7.627,53.751],[7.514,53.746],[7.511,53.728],[7.482,53.727],[7.47,53.745],[7.487,53.761],[7.607,53.763]],[[7.686,53.781],[7.728,53.787],[7.813,53.783],[7.813,53.776],[7.748,53.761],[7.695,53.77],[7.677,53.758],[7.661,53.762],[7.686,53.781]],[[7.855,53.785],[7.898,53.796],[7.956,53.783],[7.875,53.788],[7.874,53.776],[7.855,53.785]]],"BEL":[[[2.8,51.201],[3.125,51.33],[3.349,51.375],[3.358,51.337],[3.353,51.289],[3.367,51.263],[3.392,51.247],[3.454,51.236],[3.501,51.24],[3.503,51.274],[3.514,51.281],[3.61,51.29],[3.776,51.255],[3.781,51.22],[3.809,51.205],[3.927,51.206],[4.169,51.297],[4.208,51.331],[4.221,51.368],[4.241,51.357],[4.256,51.328],[4.303,51.296],[4.308,51.284],[4.297,51.268],[4.308,51.271],[4.331,51.296],[4.289,51.309],[4.283,51.35],[4.261,51.369],[4.346,51.352],[4.411,51.357],[4.416,51.374],[4.38,51.41],[4.389,51.435],[4.377,51.443],[4.429,51.462],[4.525,51.476],[4.533,51.468],[4.522,51.429],[4.541,51.42],[4.63,51.418],[4.654,51.426],[4.731,51.486],[4.779,51.495],[4.824,51.476],[4.815,51.431],[4.823,51.414],[4.779,51.426],[4.768,51.425],[4.762,51.413],[4.91,51.392],[4.957,51.411],[5.012,51.474],[5.028,51.477],[5.06,51.462],[5.08,51.439],[5.065,51.406],[5.068,51.375],[5.103,51.351],[5.123,51.313],[5.197,51.308],[5.215,51.294],[5.215,51.259],[5.389,51.259],[5.472,51.288],[5.493,51.287],[5.535,51.262],[5.546,51.22],[5.568,51.208],[5.625,51.197],[5.659,51.179],[5.731,51.184],[5.781,51.152],[5.829,51.156],[5.841,51.139],[5.823,51.119],[5.846,51.103],[5.805,51.097],[5.812,51.082],[5.799,51.061],[5.771,51.058],[5.764,51.035],[5.778,51.024],[5.722,50.959],[5.764,50.959],[5.722,50.912],[5.694,50.904],[5.622,50.853],[5.624,50.83],[5.641,50.815],[5.7,50.796],[5.688,50.761],[5.707,50.754],[5.728,50.754],[5.752,50.773],[5.793,50.752],[5.995,50.75],[5.994,50.743],[6.011,50.737],[6.012,50.709],[6.081,50.713],[6.1,50.701],[6.161,50.642],[6.148,50.637],[6.159,50.622],[6.251,50.608],[6.245,50.6],[3.25,50.6],[3.23,50.655],[3.244,50.672],[3.232,50.696],[3.189,50.715],[3.129,50.779],[3.103,50.784],[2.971,50.758],[2.93,50.736],[2.887,50.697],[2.8,50.72],[2.8,51.201]]],"NLD":[[[7.195,53.245],[7.195,53.185],[7.172,53.138],[7.185,53.105],[7.193,52.998],[7.162,52.933],[7.08,52.854],[7.062,52.824],[7.037,52.647],[7.018,52.626],[6.865,52.642],[6.737,52.635],[6.702,52.619],[6.71,52.609],[6.704,52.583],[6.744,52.56],[6.672,52.542],[6.684,52.526],[6.695,52.476],[6.715,52.462],[6.9,52.432],[6.951,52.437],[6.973,52.451],[7.034,52.391],[7.048,52.365],[7.04,52.329],[7.012,52.285],[7.026,52.231],[6.982,52.214],[6.928,52.172],[6.885,52.16],[6.831,52.113],[6.75,52.103],[6.711,52.067],[6.68,52.06],[6.673,52.05],[6.675,52.035],[6.778,52.001],[6.809,51.98],[6.811,51.961],[6.744,51.908],[6.717,51.899],[6.628,51.898],[6.529,51.876],[6.463,51.848],[6.378,51.86],[6.382,51.828],[6.345,51.821],[6.342,51.837],[6.287,51.846],[6.265,51.866],[6.225,51.863],[6.127,51.897],[6.093,51.885],[6.156,51.842],[6.084,51.854],[5.931,51.816],[5.928,51.807],[5.951,51.796],[5.964,51.777],[5.962,51.756],[5.94,51.743],[5.939,51.732],[5.978,51.73],[6.012,51.716],[6.022,51.71],[6.009,51.681],[6.031,51.663],[6.099,51.644],[6.082,51.608],[6.086,51.596],[6.193,51.509],[6.205,51.458],[6.193,51.399],[6.208,51.388],[6.194,51.345],[6.148,51.318],[6.065,51.232],[6.057,51.212],[6.061,51.171],[6.084,51.163],[6.134,51.184],[6.157,51.179],[6.126,51.165],[6.147,51.152],[5.983,51.075],[5.938,51.031],[5.92,51.03],[5.88,51.052],[5.852,51.043],[5.875,50.965],[5.928,50.978],[6.004,50.974],[6.0,50.929],[6.064,50.908],[6.055,50.891],[6.063,50.871],[6.057,50.853],[6.009,50.84],[5.998,50.801],[5.969,50.795],[5.997,50.763],[5.995,50.75],[5.793,50.752],[5.752,50.773],[5.728,50.754],[5.707,50.754],[5.688,50.761],[5.7,50.796],[5.641,50.815],[5.624,50.83],[5.622,50.853],[5.694,50.904],[5.722,50.912],[5.764,50.959],[5.722,50.959],[5.778,51.024],[5.764,51.035],[5.771,51.058],[5.799,51.061],[5.812,51.082],[5.805,51.097],[5.846,51.103],[5.823,51.119],[5.841,51.139],[5.829,51.156],[5.781,51.152],[5.731,51.184],[5.659,51.179],[5.625,51.197],[5.568,51.208],[5.546,51.22],[5.535,51.262],[5.493,51.287],[5.472,51.288],[5.389,51.259],[5.215,51.259],[5.215,51.294],[5.197,51.308],[5.123,51.313],[5.103,51.351],[5.068,51.375],[5.065,51.406],[5.08,51.439],[5.06,51.462],[5.028,51.477],[5.012,51.474],[4.957,51.411],[4.91,51.392],[4.762,51.413],[4.768,51.425],[4.779,51.426],[4.823,51.414],[4.815,51.431],[4.824,51.476],[4.779,51.495],[4.731,51.486],[4.654,51.426],[4.63,51.418],[4.541,51.42],[4.522,51.429],[4.533,51.468],[4.525,51.476],[4.483,51.474],[4.377,51.443],[4.389,51.435],[4.38,51.41],[4.416,51.374],[4.411,51.357],[4.392,51.35],[4.261,51.369],[4.249,51.384],[4.245,51.414],[4.235,51.419],[4.201,51.405],[4.111,51.407],[3.999,51.453],[3.957,51.456],[3.902,51.405],[3.827,51.391],[3.69,51.454],[3.61,51.445],[3.535,51.459],[3.451,51.53],[3.447,51.546],[3.458,51.555],[3.56,51.595],[3.851,51.611],[3.882,51.596],[3.906,51.569],[3.872,51.549],[4.016,51.531],[4.057,51.508],[4.105,51.446],[4.2,51.44],[4.283,51.448],[4.297,51.471],[4.289,51.492],[4.268,51.508],[4.153,51.535],[4.091,51.535],[3.988,51.59],[4.068,51.611],[4.157,51.608],[4.207,51.59],[4.203,51.609],[4.19,51.617],[4.136,51.62],[4.113,51.639],[4.113,51.671],[4.143,51.684],[4.177,51.686],[4.141,51.704],[4.072,51.717],[4.057,51.73],[4.051,51.763],[4.034,51.784],[3.981,51.81],[3.872,51.788],[3.862,51.816],[3.963,51.847],[4.048,51.834],[4.078,51.844],[4.032,51.882],[4.043,51.909],[4.01,51.98],[4.016,51.988],[4.022,51.994],[4.108,51.992],[4.142,52.006],[4.285,52.113],[4.407,52.223],[4.508,52.336],[4.597,52.507],[4.669,52.797],[4.712,52.863],[4.726,52.938],[4.745,52.968],[4.817,52.968],[4.824,52.96],[4.809,52.93],[4.833,52.911],[4.874,52.904],[4.913,52.906],[4.978,52.936],[5.078,52.954],[5.313,53.083],[5.379,53.097],[5.4,53.122],[5.447,53.221],[5.504,53.257],[5.541,53.267],[5.592,53.303],[5.66,53.312],[5.695,53.33],[5.981,53.406],[6.274,53.413],[6.312,53.399],[6.346,53.413],[6.494,53.439],[6.73,53.461],[6.829,53.451],[6.867,53.434],[6.901,53.352],[6.949,53.326],[7.02,53.306],[7.058,53.302],[7.085,53.31],[7.073,53.296],[7.081,53.267],[7.195,53.245]],[[3.349,51.375],[3.541,51.417],[3.605,51.391],[3.702,51.374],[3.756,51.35],[3.834,51.343],[3.956,51.372],[3.984,51.41],[4.029,51.404],[4.07,51.371],[4.122,51.359],[4.157,51.358],[4.18,51.377],[4.221,51.368],[4.208,51.331],[4.169,51.297],[3.927,51.206],[3.796,51.209],[3.781,51.22],[3.776,51.255],[3.635,51.288],[3.514,51.281],[3.503,51.274],[3.501,51.24],[3.454,51.236],[3.392,51.247],[3.367,51.263],[3.353,51.289],[3.358,51.337],[3.349,51.375]],[[4.037,51.686],[4.097,51.67],[4.099,51.654],[4.089,51.644],[3.96,51.624],[3.902,51.642],[3.886,51.668],[3.809,51.7],[3.796,51.7],[3.765,51.678],[3.721,51.677],[3.687,51.693],[3.689,51.725],[3.726,51.74],[3.814,51.748],[3.962,51.738],[4.037,51.686]],[[4.893,53.105],[4.913,53.105],[4.865,53.05],[4.818,53.027],[4.796,53.0],[4.762,52.994],[4.727,53.003],[4.708,53.028],[4.734,53.084],[4.758,53.108],[4.806,53.133],[4.854,53.188],[4.89,53.181],[4.886,53.166],[4.91,53.135],[4.91,53.119],[4.893,53.105]],[[4.879,53.221],[4.987,53.29],[5.054,53.314],[5.105,53.31],[5.105,53.303],[5.036,53.292],[4.91,53.212],[4.879,53.221]],[[5.437,53.436],[5.585,53.454],[5.562,53.434],[5.475,53.427],[5.482,53.413],[5.469,53.409],[5.427,53.406],[5.208,53.353],[5.18,53.353],[5.168,53.368],[5.179,53.385],[5.25,53.406],[5.407,53.423],[5.437,53.436]],[[5.914,53.474],[5.955,53.461],[5.856,53.447],[5.753,53.447],[5.679,53.43],[5.654,53.434],[5.636,53.449],[5.642,53.463],[5.659,53.472],[5.914,53.474]],[[6.212,53.509],[6.339,53.509],[6.339,53.502],[6.153,53.469],[6.133,53.454],[6.127,53.46],[6.133,53.468],[6.123,53.482],[6.148,53.495],[6.212,53.509]],[[6.441,53.557],[6.51,53.544],[6.496,53.536],[6.443,53.55],[6.441,53.557]]]},"lakes":[[[6.196,53.371],[6.263,53.352],[6.251,53.342],[6.153,53.344],[6.147,53.355],[6.168,53.401],[6.185,53.407],[6.229,53.393],[6.212,53.385],[6.195,53.393],[6.196,53.371]],[[5.874,52.521],[5.861,52.478],[5.801,52.423],[5.747,52.393],[5.624,52.356],[5.578,52.323],[5.533,52.268],[5.405,52.257],[5.268,52.312],[5.181,52.312],[5.112,52.338],[5.031,52.348],[4.968,52.371],[4.982,52.385],[5.025,52.378],[5.042,52.404],[5.075,52.42],[5.092,52.439],[5.05,52.467],[5.078,52.473],[5.071,52.488],[5.091,52.501],[5.036,52.6],[5.035,52.625],[5.05,52.642],[5.085,52.645],[5.137,52.625],[5.166,52.63],[5.227,52.653],[5.256,52.689],[5.304,52.707],[5.287,52.748],[5.22,52.763],[5.17,52.746],[5.137,52.762],[5.123,52.775],[5.115,52.861],[5.065,52.923],[5.044,52.934],[5.129,52.96],[5.288,53.045],[5.372,53.077],[5.409,53.032],[5.406,52.995],[5.42,52.968],[5.416,52.952],[5.4,52.94],[5.413,52.924],[5.366,52.895],[5.369,52.879],[5.411,52.857],[5.506,52.851],[5.557,52.837],[5.638,52.855],[5.722,52.837],[5.656,52.82],[5.612,52.775],[5.596,52.709],[5.598,52.67],[5.66,52.612],[5.809,52.613],[5.841,52.604],[5.874,52.521]]]};
+const STORYMEDIA={"Katholiek Hoorn": {"cap": "Ondertrouw 'pro Deo', Hoorn 1749", "places": ["Hoorn"], "scan": "img/ondertrouw-hoorn-1749-dirk-jacobsz-x-barbertje-cornelis-tros.jpg"}, "Schippersknecht en slager": {"cap": "Huwelijk Hoorn 1816", "places": ["Hoorn"], "scan": "img/huwelijk-hoorn-1816-nr-32-dirk-de-graaf-x-sijtje-de-wit.jpg"}, "De soldaat die ruilde": {"cap": "Stamboek 7e Regiment Infanterie, 1873", "places": ["Hoorn", "Monnickendam"], "scan": "img/stamboek-7e-regt-infanterie-nr-62930-petrus-de-graaf-naam-en-signalement.jpg"}, "Kooplieden uit West-Friesland": {"cap": "Overlijden Volkert Deen, Obdam 1870", "places": ["Obdam", "Spanbroek", "Opmeer", "Hoorn"], "scan": "img/overlijden-obdam-1870-nr-41-volkert-deen.jpg"}, "Van Brabant en Urk naar Hoorn": {"cap": "Huwelijk Urk 1828", "places": ["Urk", "Hindeloopen", "Velsen", "Fijnaart", "Hoorn"], "scan": "img/huwelijk-urk-1828-nr-4-jan-mars-x-helena-klazes.jpg"}, "Aan de Italiaanse Zeedijk": {"cap": "Huwelijk Hoorn 1931", "places": ["Hoorn"], "scan": "img/huwelijk-hoorn-1931-nr-43-jacob-de-graaff-x-teuna-wijs.jpg"}};
+const TRANS={"img/huwelijk-velsen-1910-nr-124-jan-wijs-x-geertje-mars.jpg": {"x": [0.245, 0.975], "parts": [["Aanhef", "In het jaar negentienhonderd tien, den tienden der maand November zijn voor Ons, Ambtenaar van den Burgerlijken Stand der Gemeente Velsen, in het Huis der Gemeente verschenen, ten einde een huwelijk aan te gaan:", 0.103, 0.168], ["De bruidegom", "Jan Wijs, oud negen en twintig jaren, van beroep arbeider, geboren te Fijnaart en Heijningen en wonende te Velsen, onlangs te Willemstad, meerderjarige zoon van Christiaan Wijs, arbeider en van Anna Dik, zonder beroep, beiden wonende te Velsen, beiden alhier tegenwoordig en toestemmende;", 0.165, 0.283], ["De bruid", "en Geertje Mars, oud dertig jaren, van beroep zonder, geboren te Urk en wonende te Velsen, meerderjarige dochter van Jan Mars en van Jannetje van Urk, beiden overleden.", 0.278, 0.362], ["De papieren", "En hebben Wij tot dat einde aan Ons overgelegd: de uittreksels uit de geboorte-akten van partijen; een bewijs van voldoening aan de Nationale Militie door den bruidegom; een bewijs van gedane huwelijksafkondigingen te Willemstad.", 0.355, 0.445], ["Afkondiging en jawoord", "Daar geene beletselen tegen de voltrekking van dit huwelijk ter Onzer kennis zijn gebracht, en de afkondigingen in deze Gemeente en te Willemstad op Zondagen, den dertigsten October en den zesden (?) November dezes jaars, zonder stuiting zijn afgeloopen, hebben Wij de Comparanten in het openbaar afgevraagd, of zij elkander aannemen tot Echtgenooten en getrouw de plichten zullen vervullen, die door de wet aan den huwelijken staat zijn verbonden. Nadat deze vragen door beiden toestemmend beantwoord zijn, is door Ons in naam der wet verklaard, dat zij door den echt aan elkander zijn verbonden.", 0.52, 0.64], ["De getuigen", "Waarvan deze akte is opgemaakt in tegenwoordigheid van: Leendert Wijs, oud zeven en twintig jaren, van beroep arbeider, wonende te Beverwijk; Willem Jacobus Kleijn (?), oud vijf en twintig jaren, van beroep fabrieksarbeider, wonende te Velsen; Johannes Groot, oud een en veertig jaren, van beroep arbeider, wonende te Velsen; Gijsbert van Schinkel, oud drie en zeventig jaren, van beroep gemeentebode, wonende te Velsen; zijnde de eerste getuige een broeder des bruidegoms.", 0.643, 0.808], ["Wie niet kon schrijven", "Na voorlezing is deze akte door Ons onderteekend met den comparant, den vader van den comparant en de getuigen, verklarende de comparante en de moeder van den comparant niet te kunnen teekenen, als hebbende zij geen schrijven geleerd.", 0.805, 0.858], ["De handtekeningen", "Getekend: J. Wijs, C. Wijs, L. Wijs, W. Kleijn (?), J. Groot, G. van Schinkel en de ambtenaar.", 0.855, 0.975]]}, "img/huwelijk-hoorn-1931-nr-43-jacob-de-graaff-x-teuna-wijs.jpg": {"x": [0.285, 0.975], "parts": [["Aanhef", "Heden vijf Juni negentienhonderd een en dertig, zijn voor mij, Ambtenaar van den Burgerlijken Stand der gemeente Hoorn, ten raadhuize verschenen, ten einde een huwelijk aan te gaan:", 0.01, 0.075], ["De bruidegom", "Jacob de Graaff, vier en twintig jaren, spoorwegarbeider, geboren en wonende te Hoorn, meerderjarige zoon van Jacobus Petrus de Graaff, vijftig jaren, koopman, wonende te Hoorn en van Maria Deen, overleden", 0.073, 0.19], ["De bruid", "Teuna Wijs, zeventien jaren, zonder beroep, geboren en wonende te Hoorn, minderjarige dochter van Jan Wijs, vijftig jaren, gemeentewerkman, wonende te Hoorn en van Geertje Mars, overleden.", 0.19, 0.302], ["Toestemming", "De vader van den bruidegom en de vader van de bruid, hier aanwezig, verklaren toestemming tot dit huwelijk te geven.", 0.3, 0.36], ["De afkondiging", "De afkondiging van dit voorgenomen huwelijk heeft in deze gemeente op Zaterdag drie en twintig Mei jongstleden zonder stuiting plaats gehad.", 0.455, 0.55], ["Het jawoord", "Ik heb bruid en bruidegom in het openbaar afgevraagd of zij elkander aannemen tot echtgenooten en getrouw de plichten zullen vervullen, welke door de Wet aan den huwelijken staat zijn verbonden. Nadat deze vragen door beiden toestemmend werden beantwoord, heb ik in naam der wet verklaard, dat zij door het huwelijk zijn vereenigd.", 0.548, 0.62], ["De getuigen", "Als getuigen waren tegenwoordig: Petrus de Graaff, vijf en twintig jaren, spoorwegarbeider, broeder van den bruidegom en Klaas Roos, twee en twintig jaren, slager, beiden wonende te Hoorn.", 0.615, 0.708], ["De handtekeningen", "Waarvan akte, welke overeenkomstig de wet is voorgelezen. Getekend: J. de Graaff, Teuna Wijs, J. Wijs, J. de Graaff, P. de Graaff, K. Roos en de ambtenaar.", 0.78, 0.978]]}};
+const SIGS=[["D5", "img/sig-d5-6.jpg", "Maria Deen, bij haar huwelijk in Hoorn, 1904", "img/huwelijk-hoorn-1904-nr-59-jacobus-petrus-de-graaff-x-maria-deen.jpg"], ["D8", "img/sig-d8-7.jpg", "P. de Graaff, vermoedelijk Petrus als vader van de bruidegom, Hoorn 1904", "img/huwelijk-hoorn-1904-nr-59-jacobus-petrus-de-graaff-x-maria-deen.jpg"], ["D10", "img/sig-d10-8.jpg", "J. Deen, vermoedelijk Jan Deen als vader van de bruid, Hoorn 1904", "img/huwelijk-hoorn-1904-nr-59-jacobus-petrus-de-graaff-x-maria-deen.jpg"], ["D6", "img/sig-d6-9.jpg", "Jan Wijs, bij zijn huwelijk in Velsen, 1910. Geertje Mars kon niet tekenen", "img/huwelijk-velsen-1910-nr-124-jan-wijs-x-geertje-mars.jpg"], ["D12", "img/sig-d12-10.jpg", "Christiaan Wijs, als vader van de bruidegom, Velsen 1910", "img/huwelijk-velsen-1910-nr-124-jan-wijs-x-geertje-mars.jpg"], ["D2", "img/sig-d2-11.jpg", "Jacob de Graaff, bij zijn huwelijk in Hoorn, 1931", "img/huwelijk-hoorn-1931-nr-43-jacob-de-graaff-x-teuna-wijs.jpg"], ["D6", "img/sig-d6-12.jpg", "J. Wijs, vermoedelijk Jan Wijs als vader van de bruid, Hoorn 1931", "img/huwelijk-hoorn-1931-nr-43-jacob-de-graaff-x-teuna-wijs.jpg"], ["D4", "img/sig-d4-13.jpg", "J. de Graaff, vermoedelijk Jacobus Petrus als vader van de bruidegom, Hoorn 1931", "img/huwelijk-hoorn-1931-nr-43-jacob-de-graaff-x-teuna-wijs.jpg"]];
