@@ -211,7 +211,7 @@ dialog::backdrop{background:#000c}
  </div>
 </dialog>
 
-<script src="data.js?v=221182f0"></script>
+<script src="data.js?v=de14e410"></script>
 <script src="thumbs.js?v=1177e5bb"></script>
 <script>
 {
@@ -260,7 +260,7 @@ function shell(inner){
  </div></div>
  <div style="--side:${s.color}">${inner}</div>
  <footer><div class="wrap">Levende personen staan er als "Levend", zonder naam of gegevens. Labels: ${lbl('z')} ${esc(LBL.z[1])} ${lbl('w')} ${esc(LBL.w[1])} ${lbl('o')} ${esc(LBL.o[1])}<br>
- ${side==='G'?'Kerkboekscans uit Diestedde en Sünninghausen: Matricula, Bistum Münster, licentie CC BY-NC-ND 2.0, niet-commercieel. ':''}Akten uit Nederlandse archieven met bronvermelding en link naar het archief.
+ ${''}Akten uit Nederlandse archieven met bronvermelding en link naar het archief.
  Ziet u een fout of heeft u een aanvulling? Mail de samensteller: <a href="mailto:stamboomonderzoeken@icloud.com">stamboomonderzoeken@icloud.com</a>.</div></footer>`}
 
 function startPane(){
@@ -376,14 +376,14 @@ function srcPane(){
  const seen=new Set(),list=all.filter(x=>{const k=x.s[2];if(seen.has(k))return false;seen.add(k);return true})
   .map(x=>({...x,y:yr(x.s[0])||yr(x.s[2])||0})).sort((a,b)=>a.y-b.y);
  const v=bq.toLowerCase(),f=list.filter(x=>!v||(x.s[0]+' '+x.p.n).toLowerCase().includes(v));
- return `<section class="pane"><div class="wrap"><div class="bar"><label for="bq" style="font-weight:700">Zoek in de bronnen</label><input id="bq" type="search" value="${esc(bq)}" placeholder="${side==='G'?'bijv. doop, Diestedde, 1847':'bijv. doop, Hoorn, 1845'}"><span class="legend" style="margin:0">${f.length} van ${list.length} scans, oud naar nieuw</span></div>
+ return `<section class="pane"><div class="wrap"><div class="bar"><label for="bq" style="font-weight:700">Zoek in de bronnen</label><input id="bq" type="search" value="${esc(bq)}" placeholder="${'bijv. doop, Hoorn, 1845'}"><span class="legend" style="margin:0">${f.length} van ${list.length} scans, oud naar nieuw</span></div>
  ${SIGS.length&&!v?`<div class="sigbox"><h2>Handtekeningen</h2><p class="legend">Wie kon schrijven, zette zelf zijn naam onder de akte. Wie het niet kon, staat in de akte als "niet te kunnen schrijven". Klik op een handtekening om de hele akte te zien.</p><div class="sigs">${SIGS.map(x=>sigFig(x,true)).join('')}</div><h2 style="margin-top:28px">Alle scans</h2></div>`:''}
  <div class="grid">${f.map(x=>thumb(x.s,x.p)).join('')}</div></div></section>`}
 
 function searchPane(){
  const v=q.trim().toLowerCase();
  const hits=v?PERSONS.filter(p=>!p.living&&[p.n,p.alt,p.b,p.d,p.o].join(' ').toLowerCase().includes(v)):[];
- return `<section class="pane"><div class="wrap"><div class="bar"><label for="q" style="font-weight:700">Naam of plaats</label><input id="q" type="search" value="${esc(q)}" placeholder="${side==='G'?'bijv. Weijers, Lisse, Diestedde':'bijv. Deen, Urk, Hoorn'}"></div>
+ return `<section class="pane"><div class="wrap"><div class="bar"><label for="q" style="font-weight:700">Naam of plaats</label><input id="q" type="search" value="${esc(q)}" placeholder="${'bijv. Deen, Urk, Hoorn'}"></div>
  <p class="legend">${v?hits.length+' gevonden.':'Zoekt in namen, data, plaatsen en beroepen.'}</p>
  <ul class="res">${hits.map(p=>`<li><button data-p="${esc(p.id)}" data-side="${p.k}"><b>${esc(p.n)}</b> ${lbl(p.c)} <span class="dt"><br>${esc(dates(p))}</span></button></li>`).join('')}</ul></div></section>`}
 
