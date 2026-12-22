@@ -211,7 +211,7 @@ dialog::backdrop{background:#000c}
  </div>
 </dialog>
 
-<script src="data.js?v=de14e410"></script>
+<script src="data.js?v=b767d472"></script>
 <script src="thumbs.js?v=1177e5bb"></script>
 <script>
 {
@@ -305,7 +305,7 @@ function treePane(){
  const gens=GEN[side].map((l,i)=>`<div class="gen"><h3>Generatie ${i+1}<small>${genName(i+1)}</small></h3><div class="chips">${l.map(id=>`<button class="chip ${id===focus?'on':''}" data-p="${esc(id)}"><i style="background:var(--${P[id].c||'w'})"></i>${esc(P[id].n)}</button>`).join('')}</div></div>`).join('');
  const st=SIDES[side].start;
  return `<section class="pane"><div class="wrap"><p class="legend">Klik op een ouder of kind om door de stamboom te lopen. Onderaan staan alle generaties.${focus!==st?` <button class="back" data-p="${esc(st)}">↺ Terug naar ${esc(P[st].n)}</button>`:''}</p>
- <div class="tree">${rows.join('')}</div>${fanPane()}<div class="gens"><h2>Alle generaties</h2>${gens}</div></div></section>`}
+ <div class="tree">${rows.join('')}</div>${fanPane()}${(SIDES[side].fans||[]).map(x=>fanPane(x.root,x.title,x.intro)).join('')}<div class="gens"><h2>Alle generaties</h2>${gens}</div></div></section>`}
 
 function thumb(s,p){
  const t=(typeof THUMBS!=='undefined'&&THUMBS[s[2]])||s[2];
@@ -343,8 +343,9 @@ function miniMap(list){
  return `<div class="mini"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Kaartje: ${esc(hit.join(', '))}"><rect class="sea" width="${W}" height="${H}"/><path class="land" d="${land}"/><path class="sea" d="${lakes}"/><g class="brd">${brd}</g>${others.map(x=>`<circle class="dot" cx="${X(PLACES[x][1])}" cy="${Y(PLACES[x][0])}" r="2.5"><title>${esc(x)}</title></circle>`).join('')}${rt}${lab}</svg></div>`}
 
 // waaier: kwartierstaat als halve cirkel
-function fanPane(){
- const A={1:SIDES[side].start},G=Math.min(GEN[side].length,9);
+function fanPane(root,title,intro){
+ const dep=id=>{const p=P[id];return p?1+Math.max(dep(p.f),dep(p.m)):0};
+ root=root||SIDES[side].start;const A={1:root},G=Math.min(root===SIDES[side].start?GEN[side].length:dep(root),9);
  for(let n=1;n<2**(G-1);n++){const id=A[n];if(!id||!P[id])continue;const p=P[id];if(p.f&&P[p.f])A[2*n]=p.f;if(p.m&&P[p.m])A[2*n+1]=p.m}
  const R=[0,72,140,205,275,345,395,435,468,495],cx=500,cy=505,f=v=>v.toFixed(1);
  const pt=(r,a)=>f(cx+r*Math.cos(a))+','+f(cy+r*Math.sin(a));
@@ -365,7 +366,7 @@ function fanPane(){
     txt=`<text transform="translate(${x},${y}) rotate(${f(deg)})" text-anchor="middle" dy="4" font-size="${g===4?12:11}">${esc(first)}</text>`}
    out+=`<g class="fs${id===focus?' on':''}" data-p="${esc(id)}" tabindex="0" role="button" aria-label="${esc(nmx)}"><title>${esc(nmx)}${p.b?' · ° '+esc(p.b):''}${p.d?' · † '+esc(p.d):''} · ${LBL[c][0]}</title><path class="${c}" d="${d}"/>${txt}</g>`}}
  const glab=[2,3,4,5,G].filter((v,i,a)=>v<=G&&a.indexOf(v)===i).map(g=>`<text class="gl" x="${f(cx+R[g]+4)}" y="${cy+16}" text-anchor="end">${g}</text>`).join('');
- return `<div class="fanbox"><h2>Waaier</h2><p class="legend">Alle voorouders in één halve cirkel: vaders links, moeders rechts, elke ring een generatie verder terug. De kleur is het label: <span>${lbl('z')} ${lbl('w')} ${lbl('o')}</span> Een leeg vak is een voorouder die nog niet gevonden is. Klik op een vak om naar die persoon te gaan.</p>
+ return `<div class="fanbox"><h2>${esc(title||'Waaier')}</h2><p class="legend">${intro?esc(intro)+' ':'Alle voorouders in één halve cirkel: vaders links, moeders rechts, elke ring een generatie verder terug. '} De kleur is het label: <span>${lbl('z')} ${lbl('w')} ${lbl('o')}</span> Een leeg vak is een voorouder die nog niet gevonden is. Klik op een vak om naar die persoon te gaan.</p>
  <div class="fan"><svg viewBox="0 0 1000 530" role="group" aria-label="Waaier van ${G} generaties">${out}${glab}<text class="gl" x="${cx}" y="${cy+20}" text-anchor="middle">generatie</text></svg></div></div>`}
 
 function sigFig(x,withName){
