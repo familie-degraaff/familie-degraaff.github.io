@@ -555,8 +555,15 @@ null
 "WFA",
 null,
 "https://www.openarchieven.nl/wfa:07786A95-8B7A-448D-BA93-DF3BE95A569D"
+],
+[
+"Registers bedelaarskolonisten (Drents Archief 0137.01 en 0186)",
+"DAR",
+null,
+null
 ]
-]
+],
+"t": "Zat vier keer in de koloniën van de Maatschappij van Weldadigheid: 1840–41, 1842–44, 1845–47 en 1853–58. Voor de tweede en derde keer staat er dat hij vrijwillig kwam. In 1841 en 1843 schreef de directie dat hij zich goed gedroeg en werk kon krijgen als metselaarsknecht in Hoorn. In november 1845 ging hij met Keetje, haar moeder Geertje Bakker en dochtertje Jansje (geboren 1843) naar de Ommerschans en Veenhuizen. Keetje en Jansje mochten in november 1846 weg, hij in oktober 1847. Aanname: hij was niet de biologische vader van Jansje, want hij zat in Drenthe toen ze verwekt werd."
 },
 {
 "id": "D19",
@@ -805,7 +812,7 @@ null,
 "f": "D52",
 "m": "D53",
 "c": "z",
-"t": "Was weduwnaar van Lubbetje Teunis Hakvoort (overleden 1827, index) toen hij op 7 oktober 1828 op Urk hertrouwde. Hij stierf vóór juni 1847; zijn overlijdensakte is niet gevonden.",
+"t": "Was weduwnaar van Lubbetje Teunis Hakvoort (overleden 1827, index) toen hij op 7 oktober 1828 op Urk hertrouwde. Zijn overlijdensakte (Norg 1843) geeft als geboortedatum 22 juni 1785. Hij woonde het laatst in Hindeloopen. Op 29 oktober 1842 kwam hij vanuit Hoorn in de koloniën van de Maatschappij van Weldadigheid aan, als bedelaarskolonist nr 3687. Hij stierf op 22 juli 1843 in het derde gesticht van Veenhuizen, 58 jaar oud. Urk moest voor zijn onderhoud betalen. Of hij vrijwillig kwam, staat niet in wat online te vinden is.",
 "src": [
 [
 "Huwelijksakte Urk 1828 nr 4",
@@ -818,8 +825,21 @@ null,
 "NLE",
 null,
 "https://www.openarchieven.nl/nle:9008C0E4-844A-4CE8-94B7-29E93D281DB2"
+],
+[
+"Overlijdensakte Norg 1843 nr 197",
+"DAR",
+null,
+"https://www.openarchieven.nl/dar:ad13277c-6a2f-4397-9e6c-7bc115cc20b0"
+],
+[
+"Register bedelaarskolonisten, nr 3687",
+"DAR",
+null,
+"https://www.openarchieven.nl/dar:19dc4e00-7c01-08e4-1e31-3dabb7ac909e"
 ]
-]
+],
+"d": "22 jul 1843, Veenhuizen (Norg)"
 },
 {
 "id": "D29",
@@ -1065,7 +1085,7 @@ null,
 "d": "20 mrt 1846, Veenhuizen (Norg)",
 "f": "D115",
 "m": "D116",
-"t": "Trouwde op 6 januari 1803 in Wervershoof met Jacob Laan. In juli 1845 was ze nog in Hoorn, op de bruiloft van haar dochter Keetje. Acht maanden later stierf ze, 63 jaar oud, 'wonende te Veenhuizen'. Hoorn schreef haar dood op 22 juni 1846 in, op grond van een bericht uit Norg. Aanname: ze zat in het bedelaarsgesticht van Veenhuizen; de akte zegt dat niet. De akte noemt als geboorteplaats 'Noordijk, provincie Gelderland'; haar trouwakte zegt Noorderdijk. Aanname: de klerk vergiste zich.",
+"t": "Trouwde op 6 januari 1803 in Wervershoof met Jacob Laan. In juli 1845 was ze nog in Hoorn, op de bruiloft van haar dochter Keetje. Op 27 november 1845 kwam ze vanuit Hoorn in de Ommerschans aan, als bedelaarskolonist nr 2240. Ze kwam vrijwillig, samen met Keetje, schoonzoon Cornelis Halfweeg en kleindochter Jansje. Op 6 december 1845 ging ze naar het tweede gesticht in Veenhuizen. Daar stierf ze op 20 maart 1846, 63 jaar oud. Hoorn schreef haar dood op 22 juni 1846 in, op grond van een bericht uit Norg. Het register geeft als geboortedatum 1 oktober 1782 in 'Noordijk'. De Hoornse akte maakte daar 'provincie Gelderland' van; haar trouwakte zegt Noorderdijk. Aanname: de klerk vergiste zich.",
 "src": [
 [
 "Trouwen RK Wervershoof jan 1803",
@@ -1078,6 +1098,18 @@ null,
 "NHA",
 "img/overlijden-hoorn-1846-nr-134-norg-veenhuizen-geertje-bakker.jpg",
 "https://www.openarchieven.nl/nha:95856219-B202-4E46-8CB0-3A90F0A08649"
+],
+[
+"Overlijdensakte Norg 1846 nr 59",
+"DAR",
+null,
+"https://www.openarchieven.nl/dar:db17a445-0f01-4370-bd08-7e80869dfd60"
+],
+[
+"Register bedelaarskolonisten, nr 2240",
+"DAR",
+null,
+"https://www.openarchieven.nl/dar:797f0149-361f-b185-516f-b7ca6a4bac21"
 ]
 ]
 },
@@ -2436,7 +2468,7 @@ const STORIES={
 "D38",
 "D19"
 ],
-"text": "Op 22 juni 1846 schreef de ambtenaar in Hoorn een overlijden in dat al drie maanden oud was. Het bericht kwam uit Norg, in Drenthe. Geertje Bakker, weduwe van Jacob Laan, 63 jaar oud, was daar op 20 maart gestorven, \"wonende te Veenhuizen\". In juli 1845 stond ze nog in Hoorn, op de bruiloft van haar dochter Keetje met Cornelis Halfweeg. Vier maanden later was ze vertrokken, en niet alleen.\n\nVeenhuizen was geen gewoon dorp. In 1818 had generaal Johannes van den Bosch de Maatschappij van Weldadigheid opgericht. Arme gezinnen uit de steden zouden in Drenthe een boerderijtje krijgen en leren voor zichzelf te zorgen. In Veenhuizen bouwde de Maatschappij in 1823 drie grote gestichten, elk voor duizend tot twaalfhonderd mensen: bedelaars, arme gezinnen, vondelingen en wezen. Overdag werkten ze op het land. Wie er eenmaal zat, kon niet zomaar weg. In de jaren 1840 ging het steeds slechter met de Maatschappij, en in 1859 nam de staat Veenhuizen over. De winter waarin Geertje stierf, was bovendien de eerste na de aardappelziekte van 1845, toen in Nederland driekwart van de aardappeloogst verloren ging. De hongersnood die volgde, kostte volgens onderzoekers zo'n 53.000 levens.\n\nDe registers van de Maatschappij vertellen hoe het ging. Op 27 november 1845 kwamen uit Hoorn vier mensen aan in de Ommerschans, een andere kolonie van de Maatschappij, in Overijssel: Geertje, Keetje, Cornelis en een meisje van bijna twee, Jansje Laan. Bij alle vier staat \"Vrijwillig\". Ze werden dus niet opgepakt voor bedelen; ze meldden zich zelf. Waarom, staat nergens. Aanname: armoede. Op 6 december gingen ze door naar het tweede gesticht in Veenhuizen. Daar stierf Geertje op vrijdag 20 maart 1846, om vijf uur 's ochtends. Twee zaalopzieners deden aangifte. Ook het register noemt haar geboorteplaats \"Noordijk\"; de Hoornse akte maakte daar Gelderland van. Aanname: bedoeld is de Noorderdijk in West-Friesland, die haar trouwakte van 1803 noemt.\n\nVoor Cornelis was het niet de eerste keer. Hij zat er vier keer: in 1840-41, van 1842 tot 1844, van 1845 tot 1847 en nog eens van 1853 tot 1858. Een brief uit 1841 meldt dat hij zich goed gedroeg en naar zijn vader wilde, tuinmansknecht in de Peperstraat in Hoorn, om werk te zoeken als metselaarsknecht. In augustus 1843 had hij ruim zes gulden overgespaard en kon hij vast werk krijgen bij metselaar Gerrit Swartz op het Weidje in Hoorn. Toch mocht hij pas in oktober 1844 weg. Jansje was in december 1843 in Hoorn geboren, toen Cornelis nog in Drenthe zat. In het register heet ze het kind van hen beiden. Aanname: Cornelis was niet haar biologische vader. Keetje en Jansje mochten in november 1846 weg, Cornelis een jaar later."
+"text": "Op 22 juni 1846 schreef de ambtenaar in Hoorn een overlijden in dat al drie maanden oud was. Het bericht kwam uit Norg, in Drenthe. Geertje Bakker, weduwe van Jacob Laan, 63 jaar oud, was daar op 20 maart gestorven, \"wonende te Veenhuizen\". In juli 1845 stond ze nog in Hoorn, op de bruiloft van haar dochter Keetje met Cornelis Halfweeg. Vier maanden later was ze vertrokken, en niet alleen.\n\nVeenhuizen was geen gewoon dorp. In 1818 had generaal Johannes van den Bosch de Maatschappij van Weldadigheid opgericht. Arme gezinnen uit de steden zouden in Drenthe een boerderijtje krijgen en leren voor zichzelf te zorgen. In Veenhuizen bouwde de Maatschappij in 1823 drie grote gestichten, elk voor duizend tot twaalfhonderd mensen: bedelaars, arme gezinnen, vondelingen en wezen. Overdag werkten ze op het land. Wie er eenmaal zat, kon niet zomaar weg. In de jaren 1840 ging het steeds slechter met de Maatschappij, en in 1859 nam de staat Veenhuizen over. De winter waarin Geertje stierf, was bovendien de eerste na de aardappelziekte van 1845, toen in Nederland driekwart van de aardappeloogst verloren ging. De hongersnood die volgde, kostte volgens onderzoekers zo'n 53.000 levens.\n\nDe registers van de Maatschappij vertellen hoe het ging. Op 27 november 1845 kwamen uit Hoorn vier mensen aan in de Ommerschans, een andere kolonie van de Maatschappij, in Overijssel: Geertje, Keetje, Cornelis en een meisje van bijna twee, Jansje Laan. Bij alle vier staat \"Vrijwillig\". Ze werden dus niet opgepakt voor bedelen; ze meldden zich zelf. Waarom, staat nergens. Aanname: armoede. Op 6 december gingen ze door naar het tweede gesticht in Veenhuizen. Daar stierf Geertje op vrijdag 20 maart 1846, om vijf uur 's ochtends. Twee zaalopzieners deden aangifte. Ook het register noemt haar geboorteplaats \"Noordijk\"; de Hoornse akte maakte daar Gelderland van. Aanname: bedoeld is de Noorderdijk in West-Friesland, die haar trouwakte van 1803 noemt.\n\nVoor Cornelis was het niet de eerste keer. Hij zat er vier keer: in 1840-41, van 1842 tot 1844, van 1845 tot 1847 en nog eens van 1853 tot 1858. Ook in 1842 meldde hij zich vrijwillig. Een brief uit 1841 meldt dat hij zich goed gedroeg en naar zijn vader wilde, tuinmansknecht in de Peperstraat in Hoorn, om werk te zoeken als metselaarsknecht. In augustus 1843 had hij ruim zes gulden overgespaard en kon hij vast werk krijgen bij metselaar Gerrit Swartz op het Weidje in Hoorn. Toch mocht hij pas in oktober 1844 weg. Jansje was in december 1843 in Hoorn geboren, toen Cornelis nog in Drenthe zat. In het register heet ze het kind van hen beiden. Aanname: Cornelis was niet haar biologische vader. Keetje en Jansje mochten in november 1846 weg, Cornelis een jaar later."
 },
 {
 "era": "1853–1913",
@@ -2469,7 +2501,7 @@ const STORIES={
 "D7",
 "D14"
 ],
-"text": "Op 7 oktober 1828 trouwen op Urk twee mensen die allebei al eens getrouwd zijn geweest: Jan Jansz Mars, visser, en Helena Klazes, winkelierster uit Hindeloopen. Urk is dan nog een eiland in de Zuiderzee. Hun zoon Jan wordt visser, net als zijn vader.\n\nZijn vader eindigde ver van zee. Jan Jansz Mars, in 1785 op Urk geboren en het laatst wonend in Hindeloopen, kwam in oktober 1842 vanuit Hoorn in de koloniën aan. Hij stierf op 22 juli 1843 in het derde gesticht van Veenhuizen, 58 jaar oud. Bij zijn vrouw staat in de akte \"woonplaats onbekend\". Urk moest voor zijn onderhoud betalen. Hij kwam op dezelfde dag aan als Cornelis Halfweeg, en ze kwamen in hetzelfde gesticht. Aanname: de twee mannen hebben elkaar gekend.\n\nZijn dochter Geertje trouwt in 1910 in Velsen, ver van huis, met Jan Wijs. Die komt uit West-Brabant, uit een familie van arbeiders: Standdaarbuiten, Klundert, Fijnaart. Zijn overgrootvader Christiaan werd in 1781 gedoopt in de hervormde kerk. Wat een Brabantse arbeider en een Urker vissersdochter in Velsen samenbracht, weten we niet. Wel zat de familie Wijs al eerder in Hoorn: Jans grootvader Hendrik stierf daar in 1894. Jans ouders woonden in 1910 in Velsen en stierven daar, Christiaan in 1928 en Anna in 1938. Rond 1913 wonen Jan en Geertje in Hoorn. Geertje sterft daar in 1930, vijftig jaar oud. Jan hertrouwt en wordt 78."
+"text": "Op 7 oktober 1828 trouwen op Urk twee mensen die allebei al eens getrouwd zijn geweest: Jan Jansz Mars, visser, en Helena Klazes, winkelierster uit Hindeloopen. Urk is dan nog een eiland in de Zuiderzee. Hun zoon Jan wordt visser, net als zijn vader.\n\nZijn vader eindigde ver van zee. Jan Jansz Mars, in 1785 op Urk geboren en het laatst wonend in Hindeloopen, kwam in oktober 1842 vanuit Hoorn in de koloniën aan. Of hij zich zelf meldde of werd opgepakt, en waarom hij uit Hoorn kwam, weten we niet. Hij stierf op 22 juli 1843 in het derde gesticht van Veenhuizen, 58 jaar oud. Bij zijn vrouw staat in de akte \"woonplaats onbekend\". Urk moest voor zijn onderhoud betalen. Hij kwam op dezelfde dag aan als Cornelis Halfweeg, en ze kwamen in hetzelfde gesticht. Aanname: de twee mannen hebben elkaar gekend.\n\nZijn dochter Geertje trouwt in 1910 in Velsen, ver van huis, met Jan Wijs. Die komt uit West-Brabant, uit een familie van arbeiders: Standdaarbuiten, Klundert, Fijnaart. Zijn overgrootvader Christiaan werd in 1781 gedoopt in de hervormde kerk. Wat een Brabantse arbeider en een Urker vissersdochter in Velsen samenbracht, weten we niet. Wel zat de familie Wijs al eerder in Hoorn: Jans grootvader Hendrik stierf daar in 1894. Jans ouders woonden in 1910 in Velsen en stierven daar, Christiaan in 1928 en Anna in 1938. Rond 1913 wonen Jan en Geertje in Hoorn. Geertje sterft daar in 1930, vijftig jaar oud. Jan hertrouwt en wordt 78."
 },
 {
 "era": "1907–1967",
