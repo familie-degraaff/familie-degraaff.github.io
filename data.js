@@ -4,6 +4,7 @@ const PERSONS=[
 {
 "id": "D1",
 "n": "Levend",
+"ln": "Teuna de Graaff",
 "s": "v",
 "k": "D",
 "f": "D2",

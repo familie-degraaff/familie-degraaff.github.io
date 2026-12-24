@@ -211,7 +211,7 @@ dialog::backdrop{background:#000c}
  </div>
 </dialog>
 
-<script src="data.js?v=e1f6bd1b"></script>
+<script src="data.js?v=67e976cc"></script>
 <script src="thumbs.js?v=9c0eb8e1"></script>
 <script>
 {
@@ -232,7 +232,7 @@ for(const k of [SITE]){let lvl=[SIDES[k].start],g=1,seen=new Set();GEN[k]=[];
 const genOf={};for(const k in GEN)GEN[k].forEach((l,i)=>l.forEach(id=>genOf[id]=i+1));
 const genName=n=>["ouder","grootouders","overgrootouders","betovergrootouders"][n-1]||(n+" generaties terug");
 
-const nm=p=>p.living?"Levend":p.n;
+const nm=p=>p.living?(p.ln||"Levend"):p.n;
 const dates=p=>p.living?"":[p.b&&("° "+p.b),p.d&&("† "+p.d)].filter(Boolean).join("  ");
 const yr=s=>{const m=/(1[5-9]\d\d|20\d\d)/.exec(s||'');return m?+m[1]:null};
 const lbl=c=>c?`<span class="lbl ${c}" title="${esc(LBL[c][1])}">${LBL[c][0]}</span>`:'';
@@ -241,7 +241,7 @@ const srcsOf=k=>PERSONS.filter(p=>p.k===k&&p.src).flatMap(p=>p.src.map(s=>({p,s}
 function card(id,cls=''){
  if(!id||!P[id])return `<div class="pc empty">onbekend</div>`;
  const p=P[id];
- if(p.living)return `<div class="pc living"><span class="nm">Levend</span><span class="dt">gegevens niet openbaar</span></div>`;
+ if(p.living)return `<div class="pc living"><span class="nm">${esc(nm(p))}</span><span class="dt">levend, verder niet openbaar</span></div>`;
  return `<button class="pc ${cls}" data-p="${esc(id)}"><span class="nm">${esc(p.n)}</span><span class="dt">${esc([yr(p.b),yr(p.d)].map(x=>x||'?').join(' – '))}</span></button>`}
 
 function shell(inner){
@@ -259,7 +259,7 @@ function shell(inner){
   ${[["start","Start"],["stamboom","Stamboom"],["verhalen","Verhalen"],["kaart","Kaart"],["tijdlijn","Tijdlijn"],["beroepen","Beroepen"],["vragen","Open vragen"],["feiten","Feiten en cijfers"],["bronnen","Bronnen"],["zoeken","Zoeken"]].map(([k,t])=>`<button role="tab" data-tab="${k}" aria-selected="${tab===k}">${t}</button>`).join('')}
  </div></div>
  <div style="--side:${s.color}">${inner}</div>
- <footer><div class="wrap">Levende personen staan er als "Levend", zonder naam of gegevens. Labels: ${lbl('z')} ${esc(LBL.z[1])} ${lbl('w')} ${esc(LBL.w[1])} ${lbl('o')} ${esc(LBL.o[1])}<br>
+ <footer><div class="wrap">Levende personen staan er alleen met voor- en achternaam, zonder andere gegevens. Labels: ${lbl('z')} ${esc(LBL.z[1])} ${lbl('w')} ${esc(LBL.w[1])} ${lbl('o')} ${esc(LBL.o[1])}<br>
  ${''}Akten uit Nederlandse archieven met bronvermelding en link naar het archief.
  Ziet u een fout of heeft u een aanvulling? Mail de samensteller: <a href="mailto:stamboomonderzoeken@icloud.com">stamboomonderzoeken@icloud.com</a>.</div></footer>`}
 
@@ -290,7 +290,7 @@ function treePane(){
  let det=`<div class="focus"><h2>${esc(nm(p))} ${lbl(p.c)}</h2>${p.alt?`<p class="alt">${esc(p.alt)}</p>`:''}<dl>
   ${p.b?`<dt>Geboren</dt><dd>${esc(p.b)}</dd>`:''}${p.d?`<dt>Overleden</dt><dd>${esc(p.d)}</dd>`:''}
   ${p.o?`<dt>Beroep</dt><dd>${esc(p.o)}</dd>`:''}
-  ${partners.length?`<dt>Partner</dt><dd>${partners.map(x=>P[x].living?'Levend':`<a href="#" data-p="${esc(x)}">${esc(P[x].n)}</a>`).join(', ')}</dd>`:''}
+  ${partners.length?`<dt>Partner</dt><dd>${partners.map(x=>P[x].living?esc(nm(P[x])):`<a href="#" data-p="${esc(x)}">${esc(P[x].n)}</a>`).join(', ')}</dd>`:''}
   <dt>Generatie</dt><dd>${genOf[focus]?`${genOf[focus]} (${genName(genOf[focus])})`:''}</dd></dl>
   ${p.t?`<p>${esc(p.t)}</p>`:''}`;
  const sg=SIGS.filter(x=>x[0]===focus);
