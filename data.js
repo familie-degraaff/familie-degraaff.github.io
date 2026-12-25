@@ -2012,15 +2012,15 @@ null,
 "s": "v",
 "k": "D",
 "c": "z",
-"t": "Moeder bij de doop van haar zoon Volkert (1761). Haar begrafenis komt uit de index.",
-"d": "begraven 14 sep 1801 (index)",
+"t": "Moeder bij de doop van haar zoon Volkert (1761). Ze stierf in juli 1770: haar man Pieter Deen deed op 21 juli 1770 aangifte voor de impost op het begraven (index). Een begrafenis in 1801 hoort bij een andere Meinoutje Buurman.",
+"d": "jul 1770, Grootebroek (index)",
 "f": "D94",
 "src": [
 [
-"Begraven 1801 (index)",
+"Impost op begraven, Grootebroek 21 jul 1770 (index)",
 "WFA",
 null,
-"https://www.openarchieven.nl/wfa:951CC175-D907-48AA-B22F-DEC708F91629"
+"https://www.openarchieven.nl/wfa:BC1044B0-818C-4771-82F7-EFD2797085ED"
 ]
 ]
 },
@@ -2154,15 +2154,18 @@ null,
 "s": "m",
 "k": "D",
 "c": "z",
-"t": "Genoemd in de overlijdensakte van zijn zoon Jan (Grootebroek 1812)."
+"t": "Genoemd in de overlijdensakte van zijn zoon Jan (Grootebroek 1812). Liet met Freekje Jans Eeken tussen 1759 en 1769 kinderen dopen in Grootebroek (index).",
+"d": "begraven 30 jun 1808 (index)"
 },
 {
 "id": "D104",
-"n": "Grietje Jans Eken",
+"n": "Freekje Jans Eeken",
 "s": "v",
 "k": "D",
-"c": "z",
-"t": "Genoemd in de overlijdensakte van haar zoon Jan (Grootebroek 1812)."
+"c": "w",
+"t": "De overlijdensakte van haar zoon Jan (Grootebroek 1812) noemt haar Grietje Jans Eken; de aangevers waren buren. Meindert Jansz Reus en Freekje Jans Eeken lieten tussen 1759 en 1769 kinderen dopen in Grootebroek, en bij haar begrafenis in 1805 deed Meindert Reus aangifte (index). Aanname: zij is de moeder en de voornaam in de akte van 1812 is fout.",
+"alt": "Grietje Jans Eken",
+"d": "begraven mrt 1805, Grootebroek (index)"
 },
 {
 "id": "D105",
