@@ -707,6 +707,18 @@ null,
 "t": "De huwelijksakte van haar dochter (1871) bevestigt haar naam.",
 "src": [
 [
+"Huwelijksakte Abbekerk 1834 nr 6",
+"NHA",
+"img/huwelijk-abbekerk-04-05-1834-nr-6-pieter-brugman-x-maartje-jonker-scan-0004-link.jpg",
+"https://www.openarchieven.nl/nha:D07F9005-A943-4610-9496-90188B773756"
+],
+[
+"Dochter Hendrika: huwelijksakte Spanbroek 1871 nr 14",
+"NHA",
+"img/huwelijk-spanbroek-1871-nr-14-jan-deen-x-hendrika-brugman.jpg",
+null
+],
+[
 "Overlijdensakte Hoogwoud 1846 nr 7 (index)",
 "NHA",
 null,
@@ -903,7 +915,27 @@ null
 "f": "D83",
 "m": "D84",
 "c": "z",
-"t": "Trouwde op 1 september 1815 op Urk, 23 jaar oud; zijn ouders waren toen al overleden."
+"t": "Trouwde op 1 september 1815 op Urk, 23 jaar oud; zijn ouders waren toen al overleden.",
+"src": [
+[
+"Huwelijksakte Urk 1815 nr 6",
+"NLE",
+null,
+"https://www.openarchieven.nl/nle:3A01C638-4CE8-4E44-84DD-52411658C2FF"
+],
+[
+"Dochter Jannetje: huwelijksakte Urk 1865 nr 2",
+"NLE",
+"img/huwelijk-urk-1865-nr-2-jan-mars-x-jannetje-van-urk.jpg",
+null
+],
+[
+"Doop Urk 23 dec 1792 (index)",
+"NLE",
+null,
+"https://www.openarchieven.nl/nle:4B6468FB-2B4B-49F4-98AC-8D56D1BF0984"
+]
+]
 },
 {
 "id": "D31",
@@ -917,6 +949,18 @@ null
 "c": "z",
 "t": "Stierf op 80-jarige leeftijd op Urk (index).",
 "src": [
+[
+"Huwelijksakte Urk 1815 nr 6",
+"NLE",
+null,
+"https://www.openarchieven.nl/nle:3A01C638-4CE8-4E44-84DD-52411658C2FF"
+],
+[
+"Dochter Jannetje: huwelijksakte Urk 1865 nr 2",
+"NLE",
+"img/huwelijk-urk-1865-nr-2-jan-mars-x-jannetje-van-urk.jpg",
+null
+],
 [
 "Overlijdensakte Urk 1875 nr 21 (index)",
 "NLE",
@@ -1019,6 +1063,12 @@ null
 "t": "Haar grootvader Pieter Lamberts Keltenbach (77) was getuige bij haar huwelijk in 1812. Ze stierf op 72-jarige leeftijd als weduwe van Pieter Swart; ze stond toen ingeschreven bij haar dochter Trijntje en Jacob de Graaff (index).",
 "src": [
 [
+"Huwelijksakte Hoorn 1812 nr 31",
+"NHA",
+"img/huwelijk-hoorn-1812-nr-31-pieter-swart-x-hendrina-kaltenbag.jpg",
+null
+],
+[
 "Overlijdensakte Hoorn 1864 nr 287 (index)",
 "NHA",
 null,
@@ -1098,6 +1148,12 @@ null,
 "t": "Stierf in Hoorn op 62-jarige leeftijd, als man van Geertje Klaas Bakker (index). Trouwde op 6 januari 1803 in Wervershoof met Geertje Bakker.",
 "c": "z",
 "src": [
+[
+"Trouwen RK Wervershoof jan 1803",
+"WFA",
+"img/trouwen-rk-wervershoof-1803-01-laan-x-bakker-wfa-dtb-wervershoof-3-f38.jpg",
+"https://www.openarchieven.nl/wfa:CACBAD8C-1362-4860-9D68-82A6A7BF2C8B"
+],
 [
 "Overlijdensakte Hoorn 1837 nr 152 (index)",
 "NHA",
@@ -1195,6 +1251,18 @@ null
 "d": "18 dec 1854, Grootebroek (index)",
 "c": "z",
 "src": [
+[
+"Huwelijksakte Grootebroek 1816 nr 3 (1)",
+"NHA",
+"img/huwelijk-grootebroek-1816-nr-3-pieter-deen-x-aafje-weel-1.jpg",
+null
+],
+[
+"Huwelijksakte Grootebroek 1816 nr 3 (2)",
+"NHA",
+"img/huwelijk-grootebroek-1816-nr-3-pieter-deen-x-aafje-weel-2.jpg",
+null
+],
 [
 "Overlijdensakte Grootebroek 1854 nr 40 (index)",
 "NHA",
@@ -1324,6 +1392,12 @@ null,
 "d": "11 jan 1836, Hoogwoud (index)",
 "src": [
 [
+"Echtgenoot Remmert: overlijdensakte Spanbroek 1826 nr 29",
+"NHA",
+"img/overlijden-spanbroek-1826-nr-29-remmert-jonker.jpg",
+"https://www.openarchieven.nl/nha:FBA32CD6-9371-44A0-B6FD-DFE74B1272C1"
+],
+[
 "Overlijden Hoogwoud 1836 (index)",
 "NHA",
 null,
@@ -1442,6 +1516,12 @@ null
 "d": "begraven 24 mrt 1801, Urk (index)",
 "src": [
 [
+"Zoon Jan: huwelijksakte Urk 1828 nr 4",
+"NLE",
+"img/huwelijk-urk-1828-nr-4-jan-mars-x-helena-klazes.jpg",
+"https://www.openarchieven.nl/nle:7375D2B4-9569-4194-8503-A1DD73A0BCFC"
+],
+[
 "Huwelijk Urk 1771 (index)",
 "NLE",
 null,
@@ -1460,6 +1540,12 @@ null,
 "d": "21 mei 1829, Urk (index)",
 "src": [
 [
+"Zoon Jan: huwelijksakte Urk 1828 nr 4",
+"NLE",
+"img/huwelijk-urk-1828-nr-4-jan-mars-x-helena-klazes.jpg",
+"https://www.openarchieven.nl/nle:7375D2B4-9569-4194-8503-A1DD73A0BCFC"
+],
+[
 "Overlijden Urk 1829 (index)",
 "NLE",
 null,
@@ -1472,14 +1558,32 @@ null,
 "n": "Albert Klazes",
 "s": "m",
 "k": "D",
-"c": "z"
+"c": "z",
+"t": "Genoemd in de huwelijksakte van zijn dochter Helena (Urk 1828). Hij was toen al overleden.",
+"src": [
+[
+"Dochter Helena: huwelijksakte Urk 1828 nr 4",
+"NLE",
+"img/huwelijk-urk-1828-nr-4-jan-mars-x-helena-klazes.jpg",
+null
+]
+]
 },
 {
 "id": "D55",
 "n": "Grietje Lieuwes",
 "s": "v",
 "k": "D",
-"c": "z"
+"c": "z",
+"t": "Genoemd in de huwelijksakte van haar dochter Helena (Urk 1828). Zij was toen al overleden.",
+"src": [
+[
+"Dochter Helena: huwelijksakte Urk 1828 nr 4",
+"NLE",
+"img/huwelijk-urk-1828-nr-4-jan-mars-x-helena-klazes.jpg",
+null
+]
+]
 },
 {
 "id": "D56",
@@ -1550,7 +1654,22 @@ null
 "n": "Pieter de Wit",
 "s": "m",
 "k": "D",
-"c": "w"
+"c": "w",
+"t": "Genoemd in de huwelijksakte (Hoorn 1816) en de overlijdensakte (Hoorn 1846) van zijn dochter Sijtje. In 1816 was hij al overleden.",
+"src": [
+[
+"Dochter Sijtje: huwelijksakte Hoorn 1816 nr 32",
+"NHA",
+"img/huwelijk-hoorn-1816-nr-32-dirk-de-graaf-x-sijtje-de-wit.jpg",
+null
+],
+[
+"Dochter Sijtje: overlijdensakte Hoorn 1846 nr 251",
+"NHA",
+"img/overlijden-hoorn-1846-nr-251-sijtje-de-wit.jpg",
+"https://www.openarchieven.nl/nha:220AB4CB-EC99-49EE-AEEB-C5F3F5096AB6"
+]
+]
 },
 {
 "id": "D59",
@@ -1558,7 +1677,21 @@ null
 "s": "v",
 "k": "D",
 "c": "w",
-"t": "Voluit Antje Tjeerds Fijkes in het huwelijk van haar dochter (1816); de overlijdensakte van die dochter (1846) noemt haar Antje Tjeerd."
+"t": "Voluit Antje Tjeerds Fijkes in het huwelijk van haar dochter (1816); de overlijdensakte van die dochter (1846) noemt haar Antje Tjeerd.",
+"src": [
+[
+"Dochter Sijtje: huwelijksakte Hoorn 1816 nr 32",
+"NHA",
+"img/huwelijk-hoorn-1816-nr-32-dirk-de-graaf-x-sijtje-de-wit.jpg",
+null
+],
+[
+"Dochter Sijtje: overlijdensakte Hoorn 1846 nr 251",
+"NHA",
+"img/overlijden-hoorn-1846-nr-251-sijtje-de-wit.jpg",
+"https://www.openarchieven.nl/nha:220AB4CB-EC99-49EE-AEEB-C5F3F5096AB6"
+]
+]
 },
 {
 "id": "D60",
@@ -1611,14 +1744,56 @@ null
 "n": "Jacob Kaltenbag (Keltenbach)",
 "s": "m",
 "k": "D",
-"c": "z"
+"c": "z",
+"t": "Was aanwezig bij het huwelijk van zijn dochter Hendrina (Hoorn 1812). Trouwde op 3 mei 1787 in Hoorn met Trijntje Mulder.",
+"src": [
+[
+"Dochter Hendrina: huwelijksakte Hoorn 1812 nr 31",
+"NHA",
+"img/huwelijk-hoorn-1812-nr-31-pieter-swart-x-hendrina-kaltenbag.jpg",
+null
+],
+[
+"Trouwen RK Hoorn 3 mei 1787",
+"WFA",
+null,
+"https://www.openarchieven.nl/wfa:2DE90977-9935-41CB-B36E-55182BC5715E"
+],
+[
+"Dochter Hendrina: overlijdensakte Hoorn 1864 nr 287 (index)",
+"NHA",
+null,
+"https://www.openarchieven.nl/nha:62F996E3-CD8F-468A-A608-FD62F148D94A"
+]
+]
 },
 {
 "id": "D63",
 "n": "Trijntje Mulder",
 "s": "v",
 "k": "D",
-"c": "z"
+"c": "z",
+"t": "Was aanwezig bij het huwelijk van haar dochter Hendrina (Hoorn 1812). Trouwde op 3 mei 1787 in Hoorn met Jacob Kaltenbach.",
+"src": [
+[
+"Dochter Hendrina: huwelijksakte Hoorn 1812 nr 31",
+"NHA",
+"img/huwelijk-hoorn-1812-nr-31-pieter-swart-x-hendrina-kaltenbag.jpg",
+null
+],
+[
+"Trouwen RK Hoorn 3 mei 1787",
+"WFA",
+null,
+"https://www.openarchieven.nl/wfa:2DE90977-9935-41CB-B36E-55182BC5715E"
+],
+[
+"Dochter Hendrina: overlijdensakte Hoorn 1864 nr 287 (index)",
+"NHA",
+null,
+"https://www.openarchieven.nl/nha:62F996E3-CD8F-468A-A608-FD62F148D94A"
+]
+]
 },
 {
 "id": "D64",
@@ -1673,7 +1848,28 @@ null
 "s": "m",
 "k": "D",
 "o": "bouwman",
-"c": "z"
+"c": "z",
+"t": "Was aanwezig bij het huwelijk van zijn dochter Aafje (Grootebroek 1816). Later dat jaar gaf hij zelf het overlijden van zijn vrouw aan.",
+"src": [
+[
+"Dochter Aafje: huwelijksakte Grootebroek 1816 nr 3",
+"NHA",
+"img/huwelijk-grootebroek-1816-nr-3-pieter-deen-x-aafje-weel-1.jpg",
+null
+],
+[
+"Echtgenote Aafje: overlijdensakte Zwaag 1816 nr 16",
+"NHA",
+"img/overlijden-zwaag-1816-nr-16-aafje-brandsen.jpg",
+"https://www.openarchieven.nl/nha:F38830D0-9E77-43B0-805A-D11FED5F04F1"
+],
+[
+"Dochter Aafje: doop Wervershoof 1791",
+"WFA",
+null,
+"https://www.openarchieven.nl/wfa:A6F130A8-BD2A-4923-B6B0-7312E11D16DE"
+]
+]
 },
 {
 "id": "D67",
@@ -1722,6 +1918,12 @@ null
 "m": "D128",
 "src": [
 [
+"Trouwboek Standdaarbuiten NH 1767",
+"WBA",
+"img/trouwboek-standdaarbuiten-nh-1767-hendrik-wijs-x-alida-van-der-heijden.jpg",
+"https://www.openarchieven.nl/wba:85218984-f8da-11df-a690-cd95c1e286e2"
+],
+[
 "Overlijden Standdaarbuiten 1820 (index)",
 "WBA",
 null,
@@ -1750,7 +1952,22 @@ null,
 "n": "Anna van Rossum",
 "s": "v",
 "k": "D",
-"c": "w"
+"c": "w",
+"t": "Geboren onder Klundert. Ging in 1774 in Fijnaart in ondertrouw met Abraham Polak.",
+"src": [
+[
+"Ondertrouw NH Fijnaart 1774",
+"WBA",
+"img/ondertrouw-nh-fijnaart-1774-polak-x-van-rossum-wba-nh-trouwboek-deel-5-scan-143.jpg",
+"https://www.openarchieven.nl/bhi:74dcb732-e994-be16-488c-79f54969c408"
+],
+[
+"Dochter Cornelia: doop Klundert 1781",
+"WBA",
+"img/doopboek-klundert-nh-1781-cornelia-polak.jpg",
+"https://www.openarchieven.nl/bhi:7e72f651-5e81-7c79-d89b-02e23b8440bf"
+]
+]
 },
 {
 "id": "D72",
@@ -1782,7 +1999,28 @@ null,
 "s": "v",
 "k": "D",
 "d": "begraven 27 jan 1795, Hoorn",
-"c": "z"
+"c": "z",
+"t": "Ging op 9 februari 1754 in Hoorn in ondertrouw met Dirk Jacobsz.",
+"src": [
+[
+"Ondertrouw Hoorn 1754",
+"WFA",
+"img/ondertrouw-hoorn-1754-dirk-jacobsz-wed-x-grietje-jans-van-der-horst.jpg",
+"https://www.openarchieven.nl/wfa:C075EA47-11B8-485E-8DCD-0D9FF55C1861"
+],
+[
+"Zoon Jan: doop Hoorn 1754",
+"WFA",
+"img/doop-hoorn-1754-joannes-ouders-dirk-jacobsz-de-graaf-x-grietje-van-der-horst.jpg",
+null
+],
+[
+"Dochter Henrica: doop Hoorn 1755",
+"WFA",
+"img/doop-hoorn-1755-en-1756-henrica.jpg",
+null
+]
+]
 },
 {
 "id": "D74",
@@ -1805,7 +2043,22 @@ null,
 "n": "Dirkje Lensing",
 "s": "v",
 "k": "D",
-"c": "z"
+"c": "z",
+"t": "Kwam uit Zwolle. Ging op 21 maart 1753 in Hoorn in ondertrouw met Cornelis de Wit; haar zus Caatje stond haar bij.",
+"src": [
+[
+"Ondertrouw Hoorn 1753",
+"WFA",
+"img/ondertrouw-hoorn-1753-cornelis-de-wit-x-dirkje-lensing.jpg",
+"https://www.openarchieven.nl/wfa:D546892D-E1AF-4283-94E0-60B086C97077"
+],
+[
+"Dochter Grietje: doop Hoorn 1760",
+"WFA",
+"img/doop-hoorn-1760-grietje-ouders-cornelis-wit-x-dirkje-lensing.jpg",
+null
+]
+]
 },
 {
 "id": "D76",
@@ -1813,7 +2066,21 @@ null,
 "s": "m",
 "k": "D",
 "c": "z",
-"t": "Nog in leven in februari 1754. Zijn eigen doop en ouders zijn nog niet gevonden: hier eindigt de lijn voorlopig."
+"t": "Nog in leven in februari 1754. Zijn eigen doop en ouders zijn nog niet gevonden: hier eindigt de lijn voorlopig.",
+"src": [
+[
+"Zoon Dirk: ondertrouw Hoorn 1749",
+"WFA",
+"img/ondertrouw-hoorn-1749-dirk-jacobsz-x-barbertje-cornelis-tros.jpg",
+"https://www.openarchieven.nl/wfa:A3C9E56E-951F-4F74-96EB-46C5DFDFAB0A"
+],
+[
+"Zoon Dirk: ondertrouw Hoorn 1754",
+"WFA",
+"img/ondertrouw-hoorn-1754-dirk-jacobsz-wed-x-grietje-jans-van-der-horst.jpg",
+"https://www.openarchieven.nl/wfa:C075EA47-11B8-485E-8DCD-0D9FF55C1861"
+]
+]
 },
 {
 "id": "D77",
@@ -1822,7 +2089,27 @@ null,
 "k": "D",
 "m": "D91",
 "c": "z",
-"t": "Genoemd als vader in het tweede huwelijk van zijn zoon Cornelis (Hoorn 1836, index). Trouwde in 1778 in Hoorn met Antje Schermer."
+"t": "Genoemd als vader in het tweede huwelijk van zijn zoon Cornelis (Hoorn 1836, index). Trouwde in 1778 in Hoorn met Antje Schermer.",
+"src": [
+[
+"Ondertrouw Hoorn 25 jul 1778",
+"WFA",
+null,
+"https://www.openarchieven.nl/wfa:49DED333-0FF4-4033-902D-40C965BAA67D"
+],
+[
+"Zoon Cornelis: doop Hoorn 1783",
+"WFA",
+null,
+"https://www.openarchieven.nl/wfa:FAA12CE5-2E61-4A15-B06B-34E0D9FEB57C"
+],
+[
+"Zoon Cornelis: huwelijksakte Hoorn 1836 nr 68 (index)",
+"NHA",
+null,
+"https://www.openarchieven.nl/nha:B23B47B2-CADA-43DF-A8F1-48844771A3BD"
+]
+]
 },
 {
 "id": "D78",
@@ -1830,23 +2117,59 @@ null,
 "s": "v",
 "k": "D",
 "c": "z",
-"t": "Genoemd als moeder in het tweede huwelijk van haar zoon Cornelis (Hoorn 1836, index)."
+"t": "Genoemd als moeder in het tweede huwelijk van haar zoon Cornelis (Hoorn 1836, index).",
+"src": [
+[
+"Ondertrouw Hoorn 25 jul 1778",
+"WFA",
+null,
+"https://www.openarchieven.nl/wfa:49DED333-0FF4-4033-902D-40C965BAA67D"
+],
+[
+"Zoon Cornelis: doop Hoorn 1783",
+"WFA",
+null,
+"https://www.openarchieven.nl/wfa:FAA12CE5-2E61-4A15-B06B-34E0D9FEB57C"
+],
+[
+"Zoon Cornelis: huwelijksakte Hoorn 1836 nr 68 (index)",
+"NHA",
+null,
+"https://www.openarchieven.nl/nha:B23B47B2-CADA-43DF-A8F1-48844771A3BD"
+]
+]
 },
 {
 "id": "D79",
 "n": "Jacob Laan",
 "s": "m",
 "k": "D",
-"c": "z",
-"t": "Genoemd in de overlijdensakte van zijn zoon Jacob (Hoorn 1837, index)."
+"c": "w",
+"t": "Genoemd in de overlijdensakte van zijn zoon Jacob (Hoorn 1837, index).",
+"src": [
+[
+"Zoon Jacob: overlijdensakte Hoorn 1837 nr 152 (index)",
+"NHA",
+null,
+"https://www.openarchieven.nl/nha:8CF918E9-27BF-42E2-A70A-C79EA7BEC9A7"
+]
+]
 },
 {
 "id": "D80",
 "n": "Aafje Dirks Groot",
 "s": "v",
 "k": "D",
-"c": "z",
-"t": "Genoemd in de overlijdensakte van haar zoon Jacob (Hoorn 1837, index)."
+"c": "w",
+"t": "Genoemd in de overlijdensakte van haar zoon Jacob (Hoorn 1837, index).",
+"src": [
+[
+"Zoon Jacob: overlijdensakte Hoorn 1837 nr 152 (index)",
+"NHA",
+null,
+"https://www.openarchieven.nl/nha:8CF918E9-27BF-42E2-A70A-C79EA7BEC9A7"
+]
+]
 },
 {
 "id": "D81",
@@ -1908,7 +2231,33 @@ null,
 "k": "D",
 "d": "begraven 8 aug 1808, Urk",
 "c": "z",
-"t": "Trouwde op 28 augustus 1785 op Urk (index)."
+"t": "Trouwde op 28 augustus 1785 op Urk (index).",
+"src": [
+[
+"Zoon Hendrik: huwelijksakte Urk 1815 nr 6",
+"NLE",
+null,
+"https://www.openarchieven.nl/nle:3A01C638-4CE8-4E44-84DD-52411658C2FF"
+],
+[
+"Zoon Hendrik: doop Urk 1792 (index)",
+"NLE",
+null,
+"https://www.openarchieven.nl/nle:4B6468FB-2B4B-49F4-98AC-8D56D1BF0984"
+],
+[
+"Trouwen Urk 28 aug 1785 (index)",
+"NLE",
+null,
+"https://www.openarchieven.nl/nle:36F472EA-EF29-4473-ADC5-4B391E16CDAC"
+],
+[
+"Begraven Urk 8 aug 1808 (index)",
+"NLE",
+null,
+"https://www.openarchieven.nl/nle:A99AA7E6-B37D-4790-8433-2FE6DC575E5D"
+]
+]
 },
 {
 "id": "D84",
@@ -1917,7 +2266,33 @@ null,
 "k": "D",
 "d": "begraven 12 mei 1801, Urk",
 "c": "z",
-"t": "Bij de doop van haar zoon Hendrik (1792) heet ze Jannetje Klaas (index)."
+"t": "Bij de doop van haar zoon Hendrik (1792) heet ze Jannetje Klaas (index).",
+"src": [
+[
+"Zoon Hendrik: huwelijksakte Urk 1815 nr 6",
+"NLE",
+null,
+"https://www.openarchieven.nl/nle:3A01C638-4CE8-4E44-84DD-52411658C2FF"
+],
+[
+"Zoon Hendrik: doop Urk 1792 (index)",
+"NLE",
+null,
+"https://www.openarchieven.nl/nle:4B6468FB-2B4B-49F4-98AC-8D56D1BF0984"
+],
+[
+"Trouwen Urk 28 aug 1785 (index)",
+"NLE",
+null,
+"https://www.openarchieven.nl/nle:36F472EA-EF29-4473-ADC5-4B391E16CDAC"
+],
+[
+"Begraven Urk 12 mei 1801 (index)",
+"NLE",
+null,
+"https://www.openarchieven.nl/nle:5B8F5CAE-B388-40AD-B85B-9D78FE45520E"
+]
+]
 },
 {
 "id": "D85",
@@ -1925,7 +2300,21 @@ null,
 "s": "m",
 "k": "D",
 "c": "z",
-"t": "Genoemd in de huwelijksakte van zijn dochter Geertje (Urk 1815). Hij was toen al overleden (index)."
+"t": "Genoemd in de huwelijksakte van zijn dochter Geertje (Urk 1815). Hij was toen al overleden (index).",
+"src": [
+[
+"Dochter Geertje: huwelijksakte Urk 1815 nr 6",
+"NLE",
+null,
+"https://www.openarchieven.nl/nle:3A01C638-4CE8-4E44-84DD-52411658C2FF"
+],
+[
+"Dochter Geertje: overlijdensakte Urk 1875 nr 21",
+"NLE",
+null,
+"https://www.openarchieven.nl/nle:E0B67D94-9424-433B-91CE-DAB8F9A7F59F"
+]
+]
 },
 {
 "id": "D86",
@@ -1933,7 +2322,21 @@ null,
 "s": "v",
 "k": "D",
 "c": "z",
-"t": "Genoemd in de huwelijksakte van haar dochter Geertje (Urk 1815)."
+"t": "Genoemd in de huwelijksakte van haar dochter Geertje (Urk 1815).",
+"src": [
+[
+"Dochter Geertje: huwelijksakte Urk 1815 nr 6",
+"NLE",
+null,
+"https://www.openarchieven.nl/nle:3A01C638-4CE8-4E44-84DD-52411658C2FF"
+],
+[
+"Dochter Geertje: overlijdensakte Urk 1875 nr 21",
+"NLE",
+null,
+"https://www.openarchieven.nl/nle:E0B67D94-9424-433B-91CE-DAB8F9A7F59F"
+]
+]
 },
 {
 "id": "D87",
@@ -1943,7 +2346,21 @@ null,
 "b": "ca. 1773",
 "o": "arbeider",
 "c": "z",
-"t": "Was in 1838, 65 jaar oud, bij het huwelijk van zijn zoon in Fijnaart."
+"t": "Was in 1838, 65 jaar oud, bij het huwelijk van zijn zoon in Fijnaart.",
+"src": [
+[
+"Zoon Cornelis: huwelijksakte Fijnaart 1838 nr 8",
+"WBA",
+"img/huwelijk-fijnaart-1838-05-17-dik-x-toolenaars-wba-inv-2308-akte-8-p1.jpg",
+null
+],
+[
+"Zoon Cornelis: doop Fijnaart 1808",
+"WBA",
+"img/doop-fijnaart-1808-02-28-cornelis-dik.jpg",
+"https://www.openarchieven.nl/wba:3af94146-f8dd-11df-a690-cd95c1e286e2"
+]
+]
 },
 {
 "id": "D88",
@@ -1956,6 +2373,18 @@ null,
 "f": "D125",
 "m": "D126",
 "src": [
+[
+"Zoon Cornelis: huwelijksakte Fijnaart 1838 nr 8",
+"WBA",
+"img/huwelijk-fijnaart-1838-05-17-dik-x-toolenaars-wba-inv-2308-akte-8-p1.jpg",
+null
+],
+[
+"Zoon Cornelis: doop Fijnaart 1808",
+"WBA",
+"img/doop-fijnaart-1808-02-28-cornelis-dik.jpg",
+"https://www.openarchieven.nl/wba:3af94146-f8dd-11df-a690-cd95c1e286e2"
+],
 [
 "Overlijden Fijnaart 1831 (index)",
 "WBA",
@@ -1988,7 +2417,21 @@ null,
 "s": "m",
 "k": "D",
 "c": "z",
-"t": "Stond zijn dochter Vrouwtje bij toen zij in januari 1780 in ondertrouw ging."
+"t": "Stond zijn dochter Vrouwtje bij toen zij in januari 1780 in ondertrouw ging.",
+"src": [
+[
+"Dochter Vrouwtje: doop Hoorn 1752",
+"WFA",
+"img/doop-rk-hoorn-06-12-1752-vrouwtje-plouwies.jpg",
+"https://www.openarchieven.nl/wfa:69BFB3E2-28BA-451C-B184-88E56A635363"
+],
+[
+"Dochter Vrouwtje: ondertrouw Hoorn 15 jan 1780",
+"WFA",
+null,
+"https://www.openarchieven.nl/wfa:C00A20D0-BD5B-4460-8C25-587750D62E72"
+]
+]
 },
 {
 "id": "D91",
@@ -1996,7 +2439,15 @@ null,
 "s": "v",
 "k": "D",
 "c": "z",
-"t": "Stond haar zoon Egbert bij toen hij in juli 1778 in ondertrouw ging met de weduwe Antje Schermer."
+"t": "Stond haar zoon Egbert bij toen hij in juli 1778 in ondertrouw ging met de weduwe Antje Schermer.",
+"src": [
+[
+"Zoon Egbert: ondertrouw Hoorn 25 jul 1778",
+"WFA",
+null,
+"https://www.openarchieven.nl/wfa:49DED333-0FF4-4033-902D-40C965BAA67D"
+]
+]
 },
 {
 "id": "D92",
@@ -2004,7 +2455,15 @@ null,
 "s": "m",
 "k": "D",
 "c": "z",
-"t": "Vader bij de doop van zijn zoon Volkert (Grootebroek 1761)."
+"t": "Vader bij de doop van zijn zoon Volkert (Grootebroek 1761).",
+"src": [
+[
+"Zoon Volkert: doop Grootebroek 1761",
+"WFA",
+"img/doop-grootebroek-15-02-1761-volkert-deen.jpg",
+"https://www.openarchieven.nl/wfa:85751F5C-07F9-4B5F-95BC-267817D5FFDD"
+]
+]
 },
 {
 "id": "D93",
@@ -2016,6 +2475,12 @@ null,
 "d": "jul 1770, Grootebroek (index)",
 "f": "D94",
 "src": [
+[
+"Zoon Volkert: doop Grootebroek 1761",
+"WFA",
+"img/doop-grootebroek-15-02-1761-volkert-deen.jpg",
+"https://www.openarchieven.nl/wfa:85751F5C-07F9-4B5F-95BC-267817D5FFDD"
+],
 [
 "Impost op begraven, Grootebroek 21 jul 1770 (index)",
 "WFA",
@@ -2073,7 +2538,21 @@ null,
 "s": "v",
 "k": "D",
 "c": "z",
-"t": "Uit Spanbroek. In de trouwakte van 1761 heet ze Antje Hendriks; de achternaam Knuizing staat in de overlijdensakte van haar dochter Marijtje (1843)."
+"t": "Uit Spanbroek. In de trouwakte van 1761 heet ze Antje Hendriks; de achternaam Knuizing staat in de overlijdensakte van haar dochter Marijtje (1843).",
+"src": [
+[
+"Trouwen Grootebroek 26 jan 1761",
+"WFA",
+"img/trouwen-grootebroek-26-01-1761-jan-pietersz-sijm-x-antje-hendriks.jpg",
+"https://www.openarchieven.nl/wfa:8B8EC048-2CBA-4FD6-8D4F-0E62F376CDBA"
+],
+[
+"Dochter Marijtje: overlijdensakte Grootebroek 1843 nr 33",
+"NHA",
+"img/overlijden-grootebroek-1843-nr-33-wervershoof-marijtje-sijm.jpg",
+"https://www.openarchieven.nl/nha:26BB72F0-5AC7-4060-86AB-BCB014ACB02A"
+]
+]
 },
 {
 "id": "D97",
@@ -2081,7 +2560,15 @@ null,
 "s": "m",
 "k": "D",
 "c": "z",
-"t": "Genoemd in de overlijdensakte van zijn zoon Jan (Andijk 1822)."
+"t": "Genoemd in de overlijdensakte van zijn zoon Jan (Andijk 1822).",
+"src": [
+[
+"Zoon Jan: overlijdensakte Andijk 1822 nr 1",
+"NHA",
+"img/overlijden-andijk-1822-nr-1-jan-sijm.jpg",
+"https://www.openarchieven.nl/nha:35CC4F56-AFE3-4D33-89EC-1E8690669136"
+]
+]
 },
 {
 "id": "D98",
@@ -2089,7 +2576,15 @@ null,
 "s": "v",
 "k": "D",
 "c": "z",
-"t": "Genoemd in de overlijdensakte van haar zoon Jan (Andijk 1822)."
+"t": "Genoemd in de overlijdensakte van haar zoon Jan (Andijk 1822).",
+"src": [
+[
+"Zoon Jan: overlijdensakte Andijk 1822 nr 1",
+"NHA",
+"img/overlijden-andijk-1822-nr-1-jan-sijm.jpg",
+"https://www.openarchieven.nl/nha:35CC4F56-AFE3-4D33-89EC-1E8690669136"
+]
+]
 },
 {
 "id": "D99",
@@ -2097,7 +2592,15 @@ null,
 "s": "m",
 "k": "D",
 "c": "z",
-"t": "Genoemd in de overlijdensakte van zijn zoon Pieter (Grootebroek 1862)."
+"t": "Genoemd in de overlijdensakte van zijn zoon Pieter (Grootebroek 1862).",
+"src": [
+[
+"Zoon Pieter: overlijdensakte Grootebroek 1862 nr 17",
+"NHA",
+"img/overlijden-grootebroek-1862-nr-17-pieter-blokker.jpg",
+"https://www.openarchieven.nl/nha:9F3375ED-4BC3-4449-B482-46036460E8B8"
+]
+]
 },
 {
 "id": "D100",
@@ -2105,7 +2608,15 @@ null,
 "s": "v",
 "k": "D",
 "c": "z",
-"t": "Genoemd in de overlijdensakte van haar zoon Pieter (Grootebroek 1862)."
+"t": "Genoemd in de overlijdensakte van haar zoon Pieter (Grootebroek 1862).",
+"src": [
+[
+"Zoon Pieter: overlijdensakte Grootebroek 1862 nr 17",
+"NHA",
+"img/overlijden-grootebroek-1862-nr-17-pieter-blokker.jpg",
+"https://www.openarchieven.nl/nha:9F3375ED-4BC3-4449-B482-46036460E8B8"
+]
+]
 },
 {
 "id": "D101",
@@ -2155,7 +2666,15 @@ null,
 "k": "D",
 "c": "z",
 "t": "Genoemd in de overlijdensakte van zijn zoon Jan (Grootebroek 1812). Liet met Freekje Jans Eeken tussen 1759 en 1769 kinderen dopen in Grootebroek (index).",
-"d": "begraven 30 jun 1808 (index)"
+"d": "begraven 30 jun 1808 (index)",
+"src": [
+[
+"Zoon Jan: overlijdensakte Grootebroek 1812 nr 11",
+"NHA",
+"img/overlijden-grootebroek-1812-nr-11-jan-meindertsz-reus.jpg",
+"https://www.openarchieven.nl/nha:8D095F1E-894A-4E01-B256-99038BF21C50"
+]
+]
 },
 {
 "id": "D104",
@@ -2165,7 +2684,15 @@ null,
 "c": "w",
 "t": "De overlijdensakte van haar zoon Jan (Grootebroek 1812) noemt haar Grietje Jans Eken; de aangevers waren buren. Meindert Jansz Reus en Freekje Jans Eeken lieten tussen 1759 en 1769 kinderen dopen in Grootebroek, en bij haar begrafenis in 1805 deed Meindert Reus aangifte (index). Aanname: zij is de moeder en de voornaam in de akte van 1812 is fout.",
 "alt": "Grietje Jans Eken",
-"d": "begraven mrt 1805, Grootebroek (index)"
+"d": "begraven mrt 1805, Grootebroek (index)",
+"src": [
+[
+"Zoon Jan: overlijdensakte Grootebroek 1812 nr 11",
+"NHA",
+"img/overlijden-grootebroek-1812-nr-11-jan-meindertsz-reus.jpg",
+"https://www.openarchieven.nl/nha:8D095F1E-894A-4E01-B256-99038BF21C50"
+]
+]
 },
 {
 "id": "D105",
@@ -2175,6 +2702,12 @@ null,
 "c": "z",
 "t": "Genoemd in de overlijdensakte van zijn dochter Teetje (1832). De vadersnaam Freeksz komt uit de index van een akte van zijn zoon Pieter.",
 "src": [
+[
+"Dochter Teetje: overlijdensakte Grootebroek 1832 nr 5",
+"NHA",
+"img/overlijden-grootebroek-1832-nr-5-teetje-luit.jpg",
+"https://www.openarchieven.nl/nha:117B1F47-4DCF-467F-800F-4FF8DA941BFE"
+],
 [
 "Akte zoon Pieter (index)",
 "NHA",
@@ -2189,7 +2722,15 @@ null,
 "s": "v",
 "k": "D",
 "c": "z",
-"t": "Genoemd in de overlijdensakte van haar dochter Teetje (1832)."
+"t": "Genoemd in de overlijdensakte van haar dochter Teetje (1832).",
+"src": [
+[
+"Dochter Teetje: overlijdensakte Grootebroek 1832 nr 5",
+"NHA",
+"img/overlijden-grootebroek-1832-nr-5-teetje-luit.jpg",
+"https://www.openarchieven.nl/nha:117B1F47-4DCF-467F-800F-4FF8DA941BFE"
+]
+]
 },
 {
 "id": "D107",
@@ -2213,7 +2754,15 @@ null,
 "s": "m",
 "k": "D",
 "c": "z",
-"t": "Stond zijn dochter Geertje bij toen zij in 1756 in Hoorn in ondertrouw ging."
+"t": "Stond zijn dochter Geertje bij toen zij in 1756 in Hoorn in ondertrouw ging.",
+"src": [
+[
+"Dochter Geertje: ondertrouw Hoorn 1756",
+"WFA",
+"img/ondertrouw-hoorn-10-04-1756-jan-swart-x-geertje-overbeek.jpg",
+"https://www.openarchieven.nl/wfa:2CFA208C-A4CE-45F3-BF2D-62943862B463"
+]
+]
 },
 {
 "id": "D109",
@@ -2237,7 +2786,15 @@ null,
 "s": "v",
 "k": "D",
 "c": "z",
-"t": "Moeder bij de doop van Vrouwtje (1752). De index noemt haar Marijtje Laurus Ooms; in de doopakte staat alleen Marijtje Laurus."
+"t": "Moeder bij de doop van Vrouwtje (1752). De index noemt haar Marijtje Laurus Ooms; in de doopakte staat alleen Marijtje Laurus.",
+"src": [
+[
+"Dochter Vrouwtje: doop Hoorn 1752",
+"WFA",
+"img/doop-rk-hoorn-06-12-1752-vrouwtje-plouwies.jpg",
+"https://www.openarchieven.nl/wfa:69BFB3E2-28BA-451C-B184-88E56A635363"
+]
+]
 },
 {
 "id": "D111",
@@ -2245,7 +2802,15 @@ null,
 "s": "m",
 "k": "D",
 "c": "z",
-"t": "Genoemd in de overlijdensakte van zijn zoon Jacob (Medemblik 1826)."
+"t": "Genoemd in de overlijdensakte van zijn zoon Jacob (Medemblik 1826).",
+"src": [
+[
+"Zoon Jacob: overlijdensakte Medemblik 1826 nr 46",
+"NHA",
+"img/overlijden-medemblik-1826-nr-46-jacob-brugman.jpg",
+"https://www.openarchieven.nl/nha:D76613F0-8C04-4A44-939F-07AC41F61119"
+]
+]
 },
 {
 "id": "D112",
@@ -2253,7 +2818,15 @@ null,
 "s": "v",
 "k": "D",
 "c": "z",
-"t": "Genoemd in de overlijdensakte van haar zoon Jacob (Medemblik 1826)."
+"t": "Genoemd in de overlijdensakte van haar zoon Jacob (Medemblik 1826).",
+"src": [
+[
+"Zoon Jacob: overlijdensakte Medemblik 1826 nr 46",
+"NHA",
+"img/overlijden-medemblik-1826-nr-46-jacob-brugman.jpg",
+"https://www.openarchieven.nl/nha:D76613F0-8C04-4A44-939F-07AC41F61119"
+]
+]
 },
 {
 "id": "D113",
@@ -2261,7 +2834,15 @@ null,
 "s": "m",
 "k": "D",
 "c": "z",
-"t": "Genoemd in de overlijdensakte van zijn dochter Dirkje (Hoorn 1836). Er zijn huwelijken van een Dirk van Werven met Johanna van Tongeren (1774) en met Zwaantje Hedding; of dat dezelfde man is, weten we niet."
+"t": "Genoemd in de overlijdensakte van zijn dochter Dirkje (Hoorn 1836). Er zijn huwelijken van een Dirk van Werven met Johanna van Tongeren (1774) en met Zwaantje Hedding; of dat dezelfde man is, weten we niet.",
+"src": [
+[
+"Dochter Dirkje: overlijdensakte Hoorn 1836 nr 63",
+"NHA",
+"img/overlijden-hoorn-1836-nr-63-dirkje-van-werven.jpg",
+"https://www.openarchieven.nl/nha:7D8907F1-829E-4C16-B4B7-0D6251206E1D"
+]
+]
 },
 {
 "id": "D114",
@@ -2269,7 +2850,15 @@ null,
 "s": "v",
 "k": "D",
 "c": "z",
-"t": "Genoemd in de overlijdensakte van haar dochter Dirkje (Hoorn 1836)."
+"t": "Genoemd in de overlijdensakte van haar dochter Dirkje (Hoorn 1836).",
+"src": [
+[
+"Dochter Dirkje: overlijdensakte Hoorn 1836 nr 63",
+"NHA",
+"img/overlijden-hoorn-1836-nr-63-dirkje-van-werven.jpg",
+"https://www.openarchieven.nl/nha:7D8907F1-829E-4C16-B4B7-0D6251206E1D"
+]
+]
 },
 {
 "id": "D115",
@@ -2277,7 +2866,15 @@ null,
 "s": "m",
 "k": "D",
 "c": "z",
-"t": "Genoemd in de overlijdensakte van zijn dochter Geertje (1846)."
+"t": "Genoemd in de overlijdensakte van zijn dochter Geertje (1846).",
+"src": [
+[
+"Dochter Geertje: overlijdensakte Hoorn 1846 nr 134 (uit Norg)",
+"NHA",
+"img/overlijden-hoorn-1846-nr-134-norg-veenhuizen-geertje-bakker.jpg",
+"https://www.openarchieven.nl/nha:95856219-B202-4E46-8CB0-3A90F0A08649"
+]
+]
 },
 {
 "id": "D116",
@@ -2285,7 +2882,15 @@ null,
 "s": "v",
 "k": "D",
 "c": "w",
-"t": "Genoemd in de overlijdensakte van haar dochter Geertje (1846). De achternaam is lastig te lezen; de index leest Vegiter."
+"t": "Genoemd in de overlijdensakte van haar dochter Geertje (1846). De achternaam is lastig te lezen; de index leest Vegiter.",
+"src": [
+[
+"Dochter Geertje: overlijdensakte Hoorn 1846 nr 134 (uit Norg)",
+"NHA",
+"img/overlijden-hoorn-1846-nr-134-norg-veenhuizen-geertje-bakker.jpg",
+"https://www.openarchieven.nl/nha:95856219-B202-4E46-8CB0-3A90F0A08649"
+]
+]
 },
 {
 "id": "D117",
@@ -2293,7 +2898,15 @@ null,
 "s": "m",
 "k": "D",
 "c": "z",
-"t": "Vader bij de doop van zijn zoon Cornelis (Dinteloord 1771)."
+"t": "Vader bij de doop van zijn zoon Cornelis (Dinteloord 1771).",
+"src": [
+[
+"Zoon Cornelis: doop Dinteloord 1771",
+"WBA",
+"img/doop-dinteloord-1771-09-08-cornelis-burgers.jpg",
+"https://www.openarchieven.nl/wba:84b67f82-4865-11e1-9853-b7a7dd2b6a2a"
+]
+]
 },
 {
 "id": "D118",
@@ -2301,7 +2914,15 @@ null,
 "s": "v",
 "k": "D",
 "c": "z",
-"t": "Moeder bij de doop van haar zoon Cornelis (Dinteloord 1771)."
+"t": "Moeder bij de doop van haar zoon Cornelis (Dinteloord 1771).",
+"src": [
+[
+"Zoon Cornelis: doop Dinteloord 1771",
+"WBA",
+"img/doop-dinteloord-1771-09-08-cornelis-burgers.jpg",
+"https://www.openarchieven.nl/wba:84b67f82-4865-11e1-9853-b7a7dd2b6a2a"
+]
+]
 },
 {
 "id": "D119",
@@ -2309,7 +2930,15 @@ null,
 "s": "m",
 "k": "D",
 "c": "z",
-"t": "Genoemd in de overlijdensakte van zijn dochter Willemina (Dinteloord 1856)."
+"t": "Genoemd in de overlijdensakte van zijn dochter Willemina (Dinteloord 1856).",
+"src": [
+[
+"Dochter Willemina: overlijdensakte Dinteloord 1856 nr 6",
+"WBA",
+"img/overlijden-dinteloord-1856-nr-6-willemina-knook.jpg",
+"https://www.openarchieven.nl/wba:45a000ca-4865-11e1-9853-b7a7dd2b6a2a"
+]
+]
 },
 {
 "id": "D120",
@@ -2317,7 +2946,15 @@ null,
 "s": "v",
 "k": "D",
 "c": "z",
-"t": "Genoemd in de overlijdensakte van haar dochter Willemina (Dinteloord 1856)."
+"t": "Genoemd in de overlijdensakte van haar dochter Willemina (Dinteloord 1856).",
+"src": [
+[
+"Dochter Willemina: overlijdensakte Dinteloord 1856 nr 6",
+"WBA",
+"img/overlijden-dinteloord-1856-nr-6-willemina-knook.jpg",
+"https://www.openarchieven.nl/wba:45a000ca-4865-11e1-9853-b7a7dd2b6a2a"
+]
+]
 },
 {
 "id": "D121",
@@ -2327,6 +2964,12 @@ null,
 "c": "z",
 "t": "Vader bij de doop van Geertje (1792). Trouwde op 5 december 1790 met Adriana Haasdonk (index).",
 "src": [
+[
+"Dochter Geertje: doop Fijnaart 1792",
+"WBA",
+"img/doop-fijnaart-1792-05-13-geertje-tielemans.jpg",
+"https://www.openarchieven.nl/wba:44511064-f8da-11df-a690-cd95c1e286e2"
+],
 [
 "Huwelijk 5 dec 1790 (index)",
 "WBA",
@@ -2347,6 +2990,12 @@ null,
 "f": "D123",
 "m": "D124",
 "src": [
+[
+"Dochter Geertje: doop Fijnaart 1792",
+"WBA",
+"img/doop-fijnaart-1792-05-13-geertje-tielemans.jpg",
+"https://www.openarchieven.nl/wba:44511064-f8da-11df-a690-cd95c1e286e2"
+],
 [
 "Doop 1759 (index)",
 "WBA",
@@ -2399,7 +3048,15 @@ null,
 "s": "m",
 "k": "D",
 "c": "w",
-"t": "Genoemd bij het overlijden van zijn dochter Anna (Fijnaart 1831, index)."
+"t": "Genoemd bij het overlijden van zijn dochter Anna (Fijnaart 1831, index).",
+"src": [
+[
+"Dochter Anna: overlijden Fijnaart 1831 (index)",
+"WBA",
+null,
+"https://www.openarchieven.nl/wba:6cc1f0be-f8d9-11df-a690-cd95c1e286e2"
+]
+]
 },
 {
 "id": "D126",
@@ -2407,7 +3064,15 @@ null,
 "s": "v",
 "k": "D",
 "c": "w",
-"t": "Genoemd bij het overlijden van haar dochter Anna (Fijnaart 1831, index)."
+"t": "Genoemd bij het overlijden van haar dochter Anna (Fijnaart 1831, index).",
+"src": [
+[
+"Dochter Anna: overlijden Fijnaart 1831 (index)",
+"WBA",
+null,
+"https://www.openarchieven.nl/wba:6cc1f0be-f8d9-11df-a690-cd95c1e286e2"
+]
+]
 },
 {
 "id": "D127",
@@ -2415,7 +3080,15 @@ null,
 "s": "m",
 "k": "D",
 "c": "w",
-"t": "Genoemd bij het overlijden van zijn dochter Alida (Standdaarbuiten 1820, index)."
+"t": "Genoemd bij het overlijden van zijn dochter Alida (Standdaarbuiten 1820, index).",
+"src": [
+[
+"Dochter Alida: overlijden Standdaarbuiten 1820 (index)",
+"WBA",
+null,
+"https://www.openarchieven.nl/wba:c4376d74-f8d9-11df-a690-cd95c1e286e2"
+]
+]
 },
 {
 "id": "D128",
@@ -2423,7 +3096,15 @@ null,
 "s": "v",
 "k": "D",
 "c": "w",
-"t": "Genoemd bij het overlijden van haar dochter Alida (Standdaarbuiten 1820, index)."
+"t": "Genoemd bij het overlijden van haar dochter Alida (Standdaarbuiten 1820, index).",
+"src": [
+[
+"Dochter Alida: overlijden Standdaarbuiten 1820 (index)",
+"WBA",
+null,
+"https://www.openarchieven.nl/wba:c4376d74-f8d9-11df-a690-cd95c1e286e2"
+]
+]
 },
 {
 "id": "D129",
@@ -2433,6 +3114,12 @@ null,
 "c": "z",
 "t": "Genoemd in de overlijdensakte van zijn zoon Leendert (Fijnaart 1861). Trouwde op 23 januari 1780 in Zevenbergen met Teuntje Verhoeven (index).",
 "src": [
+[
+"Zoon Leendert: overlijdensakte Fijnaart 1861 nr 37",
+"WBA",
+"img/overlijden-fijnaart-1861-nr-37-leendert-tolenaars.jpg",
+"https://www.openarchieven.nl/bhi:d7ae3bbf-f98d-cd32-1795-1de47ff67a35"
+],
 [
 "Huwelijk Zevenbergen 23 jan 1780 (index)",
 "WBA",
@@ -2449,6 +3136,12 @@ null,
 "c": "z",
 "t": "Genoemd in de overlijdensakte van haar zoon Leendert (Fijnaart 1861). Trouwde op 23 januari 1780 in Zevenbergen met Gerardus Tolenaars (index).",
 "src": [
+[
+"Zoon Leendert: overlijdensakte Fijnaart 1861 nr 37",
+"WBA",
+"img/overlijden-fijnaart-1861-nr-37-leendert-tolenaars.jpg",
+"https://www.openarchieven.nl/bhi:d7ae3bbf-f98d-cd32-1795-1de47ff67a35"
+],
 [
 "Huwelijk Zevenbergen 23 jan 1780 (index)",
 "WBA",
