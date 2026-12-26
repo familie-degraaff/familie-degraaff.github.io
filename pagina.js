@@ -510,11 +510,13 @@ function ondergrond(z, w, n, o, W) {
   return { X, Y, H, svg: `<path class="grond" d="${landen.flat().map(ring).join("")}"/><path class="water" d="${GEO.lakes.map(ring).join("")}"/>` };
 }
 
-// ---- voorlezen, met de stem van de telefoon of computer zelf
+// ---- voorlezen: ingesproken stukken uit geluid/, en anders de stem van de telefoon of computer zelf
+
+const GELUID = new Set(["04228544f940b39b", "05d934fe35fc993e", "137a138f9b5188bf", "14dfa7830327d406", "1817cd67953ff89b", "1b667cbfca238fac", "22d1edd55dc8b38c", "23f819f5f08a4dc7", "2dece08bcb7dfc38", "326a08c4daaabe90", "3e9448e2179393cf", "41b96478928578b5", "4734dddc733e842b", "473a8b43be7d79dd", "540dfdd19f9f6a8d", "5623d88e5c8e8c34", "61c1026a672b52af", "6248ddfa4d28fb15", "646035a2fb6be3b5", "6b6fcee9e44c9ce6", "6dceb377ace99479", "727f4a071ef85e68", "745c095da927e946", "762efe5fb7eb74eb", "773f4591830a0e7f", "7880b3a989b9b2bf", "88f47ab5eabf0079", "8a38042a7dbd14f0", "8fbbe7fa1faa4d27", "9086ba5423ffd7ea", "925158cf227d61b7", "95d21dfbe34d2e83", "a235a72a05734f76", "a7f675b81d0a4d60", "b3faebacc008a391", "ba72675bebdf7e5a", "bebc9ff7fcd1b622", "c1018bf1c9a43080", "c66ac165e0ac05f5", "ca5cb27297a31435", "dc4455d8f757f9ac", "dc7c28dc446df75e", "dd361391846b9c7d", "ddba7d043466e26c", "e3c3fba993c19985", "efe6360594a43e35", "f3aeacc359cf3acc", "f6b54f6f6bf32d95", "f6cf3238b2b8a7f8"]); // app-vorm.py vult hier de namen van de mp3's in
 
 const spreker = globalThis.speechSynthesis;
 spreker?.getVoices(); // sommige browsers halen de stemmen pas op als je ernaar vraagt
-const voorleesknop = () => (spreker ? '<div class="row voorlees"><button type="button" class="btn o" data-lees>Lees voor</button><button type="button" class="btn o" data-stop hidden>Stop</button><p role="status"></p></div>' : "");
+const voorleesknop = () => (spreker || GELUID.size ? '<div class="row voorlees"><button type="button" class="btn o" data-lees>Lees voor</button><button type="button" class="btn o" data-stop hidden>Stop</button><p role="status"></p></div>' : "");
 
 /** De beste Nederlandse stem op het apparaat zelf. Andere stemmen sturen de tekst naar bijvoorbeeld Google. */
 function stemkeuze(stemmen) {
@@ -533,15 +535,27 @@ function zinnenVan(tekst) {
   return uit.map((z) => z.trim().replace(/(\d)\s?–\s?(?=\d)/g, "$1 tot ")).filter((z) => /[\p{L}\d]/u.test(z));
 }
 
+/** De naam van het geluid bij een stuk tekst, net als in de app: het begin van de sha256. */
+async function geluidsnaam(tekst) {
+  const som = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(tekst.replace(/\s+/g, " ").trim()));
+  return [...new Uint8Array(som)].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 16);
+}
+
 /** Zet de knoppen op dit scherm aan. Leest de titel en alle tekst binnen "waar". */
 function voorlezen(waar) {
   const rij = zoek("#blad .voorlees");
   if (!rij) return;
   const [knop, stop] = rij.querySelectorAll("button");
   const melding = rij.querySelector("p");
-  const zinnen = [zoek("#blad h1"), ...document.querySelectorAll(`#blad ${waar} :is(h2,p,li)`)].flatMap((blok) => zinnenVan(blok.textContent).map((zin) => ({ zin, blok })));
+  const LUKTNIET = "Voorlezen lukt niet in deze browser.";
+  const GEENSTEM = "Er staat geen Nederlandse stem op dit apparaat. Je kunt die toevoegen bij de instellingen voor spraak.";
+  const stukken = [zoek("#blad h1"), ...document.querySelectorAll(`#blad ${waar} :is(h2,p,li)`)].map((blok) => ({ blok, zinnen: zinnenVan(blok.textContent) }));
+  // alvast uitrekenen: op een iPhone mag geluid alleen beginnen in de klik zelf
+  for (const s of GELUID.size ? stukken : []) geluidsnaam(s.blok.textContent).then((naam) => { if (GELUID.has(naam)) s.mp3 = `geluid/${naam}.mp3`; }, () => {});
+  const speler = new Audio(); // steeds dezelfde, want alleen die mag op een iPhone doorspelen
   let nu = 0;
-  let beurt = 0; // telt op bij elke start en stop, zodat een oude zin niets meer in gang zet
+  let zinNu = 0; // alleen voor de stem van het apparaat
+  let beurt = 0; // telt op bij elke start en stop, zodat een oud stuk niets meer in gang zet
   let bezig = false;
   let begonnen = false;
   let licht;
@@ -564,43 +578,55 @@ function voorlezen(waar) {
   const houOp = (tekst) => {
     beurt++;
     bezig = false;
-    spreker.cancel();
+    speler.pause();
+    spreker?.cancel();
     licht?.then((l) => l?.release());
     licht = undefined;
     toonStand(tekst);
   };
-  const klaar = (tekst) => { nu = 0; begonnen = false; markeer(null); houOp(tekst); };
+  const klaar = (tekst) => { nu = zinNu = 0; begonnen = false; speler.removeAttribute("src"); markeer(null); houOp(tekst); };
+  const volgend = () => { nu++; zinNu = 0; lees(); };
 
-  const zeg = (stem) => {
-    if (nu >= zinnen.length) return klaar();
-    const mijn = beurt;
-    const { zin, blok } = zinnen[nu];
-    const uiting = new SpeechSynthesisUtterance(zin);
+  const speel = ({ mp3 }, mijn) => {
+    if (speler.getAttribute("src") !== mp3) speler.src = mp3; // na een pauze gaat hij verder waar hij was
+    speler.onended = () => { if (mijn === beurt) { speler.removeAttribute("src"); volgend(); } };
+    const mislukt = () => { if (mijn === beurt && stukken[nu].mp3) { delete stukken[nu].mp3; lees(); } }; // dan de stem van het apparaat
+    speler.onerror = mislukt;
+    speler.play().catch(mislukt);
+    const straks = stukken[nu + 1]?.mp3;
+    if (straks) fetch(straks).catch(() => {}); // alvast ophalen, zodat er geen gat valt
+  };
+  const zeg = ({ zinnen }, mijn) => {
+    if (zinNu >= zinnen.length) return volgend();
+    const stemmen = spreker?.getVoices() ?? [];
+    const stem = stemkeuze(stemmen);
+    if (!spreker || (stemmen.length && !stem)) return klaar(spreker ? GEENSTEM : LUKTNIET);
+    const uiting = new SpeechSynthesisUtterance(zinnen[zinNu]);
     uiting.lang = stem?.lang.replace("_", "-") ?? "nl-NL";
     if (stem) uiting.voice = stem;
     uiting.rate = 0.95;
-    const geenGeluid = "Voorlezen lukt niet in deze browser.";
-    const wacht = setTimeout(() => mijn === beurt && klaar(geenGeluid), 8000);
+    const wacht = setTimeout(() => mijn === beurt && klaar(LUKTNIET), 8000);
     uiting.onstart = () => clearTimeout(wacht);
-    uiting.onend = () => { clearTimeout(wacht); if (mijn === beurt) { nu++; zeg(stem); } };
-    uiting.onerror = () => { clearTimeout(wacht); if (mijn === beurt) klaar(geenGeluid); };
+    uiting.onend = () => { clearTimeout(wacht); if (mijn === beurt) { zinNu++; zeg({ zinnen }, mijn); } };
+    uiting.onerror = () => { clearTimeout(wacht); if (mijn === beurt) klaar(LUKTNIET); };
     voorlezen.uiting = uiting; // bewaren, anders ruimt Chrome hem soms op voor het einde
-    markeer(blok);
     spreker.speak(uiting);
   };
+  const lees = () => {
+    if (nu >= stukken.length) return klaar();
+    markeer(stukken[nu].blok);
+    (stukken[nu].mp3 ? speel : zeg)(stukken[nu], beurt);
+  };
 
-  // Pauze stopt de stem en onthoudt de zin: echt pauzeren werkt niet op Android.
+  // De stem van het apparaat begint na een pauze opnieuw met de zin: echt pauzeren werkt niet op Android.
   knop.addEventListener("click", () => {
     if (bezig) return houOp();
-    const stemmen = spreker.getVoices();
-    const stem = stemkeuze(stemmen);
-    if (stemmen.length && !stem) return toonStand("Er staat geen Nederlandse stem op dit apparaat. Je kunt die toevoegen bij de instellingen voor spraak.");
     beurt++;
     bezig = begonnen = true;
-    spreker.cancel();
+    spreker?.cancel();
     licht = navigator.wakeLock?.request("screen").catch(() => null); // anders gaat het scherm uit en stopt de stem
     toonStand();
-    zeg(stem);
+    lees();
   });
   stop.addEventListener("click", () => { klaar(); knop.focus(); });
   addEventListener("hashchange", () => klaar(), { once: true });
@@ -1102,7 +1128,7 @@ function teken() {
 
 history.scrollRestoration = "manual";
 new MutationObserver(levendenZonderLink).observe(zoek("#blad"), { childList: true, subtree: true });
-zoek("#voet").innerHTML = `<p>${""}Akten uit Nederlandse archieven met bronvermelding en link naar het archief. Mensen die leven staan er alleen met hun naam.</p><p>Fout gezien of een aanvulling? <a class="lnk" href="mailto:${MAIL}">${MAIL}</a></p>`;
+zoek("#voet").innerHTML = `<p>${""}Akten uit Nederlandse archieven met bronvermelding en link naar het archief. Mensen die leven staan er alleen met hun naam. Voorlezen gaat met computerstemmen.</p><p>Fout gezien of een aanvulling? <a class="lnk" href="mailto:${MAIL}">${MAIL}</a></p>`;
 letters();
 addEventListener("hashchange", teken);
 teken();
