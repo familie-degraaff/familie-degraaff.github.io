@@ -367,7 +367,7 @@ const ARCHIEF = {
   FRL: "Tresoar, Leeuwarden (AlleFriezen)", SAB: "Stadsarchief Breda", BHIC: "Brabants Historisch Informatie Centrum",
   GRA: "Groninger Archieven",
   NHA: "Noord-Hollands Archief", WFA: "Westfries Archief", WBA: "West-Brabants Archief", NLE: "Nieuw Land Erfgoedcentrum", DAR: "Drents Archief",
-  NA: "Nationaal Archief", FS: "FamilySearch", OBG: "Online Begraafplaatsen", "": "Krant",
+  NA: "Nationaal Archief", FS: "FamilySearch", LIT: "Uitgave", OBG: "Online Begraafplaatsen", "": "Krant",
 };
 
 // ---- gegevens: van data.js naar de vorm die de app gebruikt

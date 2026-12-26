@@ -2310,7 +2310,7 @@ null,
 "o": "tapper, eerder waarschijnlijk gerechtsbode",
 "f": "D92",
 "m": "D93",
-"t": "Bij zijn doop was Agie Volkers Buurman peettante. Hij was negen toen zijn moeder stierf. Zijn eerste vrouw was Dingen Cornelis, een weduwe met drie kinderen. Zij stierf op 31 januari 1792 en liet hem achter met twee kinderen van hen samen. In 1793 hertrouwde hij met Marijtje Sijm. In 1804 was een Volkert Deen gerechtsbode in Grootebroek: hij bracht de boodschappen van de rechtbank rond. Dat is waarschijnlijk deze Volkert. Later was hij tapper. Hij stierf op 51-jarige leeftijd, om zeven uur 's morgens, in huis nr 63 in Grootebroek. Buurman Pieter Kappitein deed mee aangifte.",
+"t": "Bij zijn doop was Agie Volkers Buurman peettante. Hij was negen toen zijn moeder stierf. Zijn eerste vrouw was Dingen Cornelis, een weduwe met drie kinderen. Zij stierf op 31 januari 1792 en liet hem achter met twee kinderen van hen samen. In 1793 hertrouwde hij met Marijtje Sijm. In 1804 was een Volkert Deen gerechtsbode in Grootebroek: hij bracht de boodschappen van de rechtbank rond. Dat is waarschijnlijk deze Volkert. Later was hij tapper. Hij stierf op 51-jarige leeftijd, om zeven uur 's morgens, in huis nr 63 in Grootebroek. Buurman Pieter Kappitein deed mee aangifte. Op 18 juli 1794 kocht hij voor 1003 gulden een huis en erf aan de zuidzijde van de Straat in Grootebroek, 125 roe groot, met Pieter Deen als westerbuur. De verkopers waren de erfgenamen van Sijmon Buisman en Meintje de Goede. In november 1810 kwam er een hypotheek van ruim 400 gulden op het huis.",
 "src": [
 [
 "Doop Grootebroek 15 feb 1761",
@@ -2365,6 +2365,12 @@ null,
 "WFA",
 "img/schuldbekentenis-enkhuizen-1812-weduwe-deen-vervolg-pagina.jpg",
 "https://www.openarchieven.nl/wfa:59BBDCE8-97DC-4D36-E063-01C91F0A8E8E"
+],
+[
+"Transport huis en erf, Grootebroek 18 jul 1794, transportregister beeld 57 (FamilySearch)",
+"FS",
+null,
+"https://www.familysearch.org/ark:/61903/3:1:3QHV-L3V8-L4ZQ"
 ]
 ],
 "zk": {
@@ -3263,7 +3269,7 @@ null,
 "s": "m",
 "k": "D",
 "c": "z",
-"t": "Woonde aan de Noorderdijk. Trouwde op 26 januari 1761 in Grootebroek, voor schepenen, met Antje Hendriks uit Spanbroek. Stierf om vier uur 's nachts in Andijk, 82 jaar oud; zijn zonen Jacob en Arien deden aangifte.",
+"t": "Woonde aan de Noorderdijk. Trouwde op 26 januari 1761 in Grootebroek, voor schepenen, met Antje Hendriks uit Spanbroek. Stierf om vier uur 's nachts in Andijk, 82 jaar oud; zijn zonen Jacob en Arien deden aangifte. Op 1 december 1791 kocht hij zaadland in Grootebroek, 135½ roe, voor 243 gulden en 18 stuivers (klapper; akte niet gelezen).",
 "b": "ca. 1740",
 "d": "21 jan 1822, Andijk",
 "o": "landbouwer",
@@ -3281,6 +3287,12 @@ null,
 "NHA",
 "img/overlijden-andijk-1822-nr-1-jan-sijm.jpg",
 "https://www.openarchieven.nl/nha:35CC4F56-AFE3-4D33-89EC-1E8690669136"
+],
+[
+"Aankoop zaadland Grootebroek 1 dec 1791 (klapper Ons Voorgeslacht, BRN4891)",
+"LIT",
+null,
+null
 ]
 ],
 "zk": {
@@ -3353,13 +3365,19 @@ null,
 "s": "m",
 "k": "D",
 "c": "z",
-"t": "Genoemd in de overlijdensakte van zijn zoon Pieter (Grootebroek 1862).",
+"t": "Genoemd in de overlijdensakte van zijn zoon Pieter (Grootebroek 1862). Op 17 januari 1797 kocht een Dirk Blokker in Grootebroek twee stukken land, voor 109 en 60 gulden (klapper; akte niet gelezen).",
 "src": [
 [
 "Zoon Pieter: overlijdensakte Grootebroek 1862 nr 17",
 "NHA",
 "img/overlijden-grootebroek-1862-nr-17-pieter-blokker.jpg",
 "https://www.openarchieven.nl/nha:9F3375ED-4BC3-4449-B482-46036460E8B8"
+],
+[
+"Aankoop land Grootebroek 17 jan 1797 (klapper Ons Voorgeslacht, BRN4891)",
+"LIT",
+null,
+null
 ]
 ],
 "zk": {}
@@ -3387,7 +3405,7 @@ null,
 "s": "m",
 "k": "D",
 "c": "z",
-"t": "Stierf op 67-jarige leeftijd in huis nr 141 in Grootebroek.",
+"t": "Stierf op 67-jarige leeftijd in huis nr 141 in Grootebroek. Tussen 1790 en 1797 kocht hij zes keer zaadland, onder meer voor 505 gulden (26 maart 1791) en 400 gulden (19 februari 1793). Dat staat in een gedrukte klapper; de akten zelf zijn niet gelezen.",
 "b": "ca. 1745",
 "d": "15 mrt 1812, Grootebroek",
 "o": "bouwman",
@@ -3399,6 +3417,12 @@ null,
 "NHA",
 "img/overlijden-grootebroek-1812-nr-11-jan-meindertsz-reus.jpg",
 "https://www.openarchieven.nl/nha:8D095F1E-894A-4E01-B256-99038BF21C50"
+],
+[
+"Aankopen zaadland Grootebroek 1790-1797 (klapper Ons Voorgeslacht, BRN4891)",
+"LIT",
+null,
+null
 ]
 ],
 "zk": {
