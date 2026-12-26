@@ -4235,6 +4235,18 @@ null,
 const STORIES={
 "D": [
 {
+"era": "1726–1828",
+"title": "De ruiter en zijn kinderen",
+"ids": [
+"D132",
+"D133",
+"D131",
+"D62",
+"D35"
+],
+"text": "Op 11 juli 1777 maken Pieter Lambertus Kaltenbach en Willem Boerdonk, de man van zijn zus Alida, in Hoorn een volmacht bij notaris Sant. Pieter, Alida en hun zus Jacoba in Amsterdam zijn de enige kinderen die nog leven van Adam Caltenbach en Hendrina Brouwers. Onder de akte staan kruisjes in plaats van namen. Schrijven hadden ze niet geleerd.\n\nHun vader was soldaat. Adam trouwde in november 1726 in Breda. Zijn eerste zoon werd daar in 1728 gedoopt. In 1731 en 1733 staan dopen in Grave, en daar noemt het register de vader \"ruiter\": hij diende te paard. Vanaf 1735 laten ze kinderen dopen in Hoorn, in 1739 ineens één in Groningen, en daarna weer in Hoorn. Het Staatse leger was een leger van garnizoenssteden, en veel soldaten kwamen van buiten de Republiek. Aanname: Adams regiment trok van stad naar stad, en vrouw en kinderen trokken mee. Acht dopen kennen we, in vier steden. Uit de volmacht van 1777 weten we dat er toen nog maar drie kinderen leefden.\n\nAdam werd in december 1754 in Hoorn begraven. Zijn zoon Pieter Lambertus, gedoopt in Hoorn in 1737, was de eerste die er bleef. Hij trouwde in 1756 met Pietertje Hermans en kreeg minstens acht kinderen. Twee heetten Adam, in 1758 en 1759. Aanname: de eerste Adam stierf jong. Jacob werd geboren in juli 1764. Hij trouwde in 1787 in de katholieke kerk met Trijntje Mulder, een weduwe. Hun dochter Hendrina, waarschijnlijk gedoopt in 1793, trouwde in 1812 met metselaarsknecht Pieter Swart.\n\nJacob werd weduwnaar in april 1817 en hertrouwde drie maanden later. Hij stierf in december 1828. De akte maakt hem drie jaar ouder dan hij was. Zijn grootvader, de ruiter, was toen al ruim zeventig jaar dood.\n\nWat we niet weten: waar Adam vandaan kwam. Zijn naam klinkt Duits; in 1735 is een Seger Kaldenbagh getuige bij een doop. Meer staat er niet."
+},
+{
 "era": "ca. 1720–1790",
 "title": "Katholiek Hoorn",
 "ids": [
