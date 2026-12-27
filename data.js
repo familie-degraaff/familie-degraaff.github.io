@@ -1286,8 +1286,8 @@ null,
 "zk": {
 "b": "w",
 "d": "z",
-"f": "w",
-"m": "w"
+"f": "z",
+"m": "z"
 }
 },
 {
@@ -1518,7 +1518,7 @@ null,
 "b": "w",
 "d": "z",
 "f": "z",
-"m": "w"
+"m": "z"
 }
 },
 {
@@ -1831,8 +1831,8 @@ null,
 ],
 "zk": {
 "b": "z",
-"f": "w",
-"m": "w"
+"f": "z",
+"m": "z"
 }
 },
 {
@@ -2095,7 +2095,7 @@ null,
 "n": "Pieter de Wit",
 "s": "m",
 "k": "D",
-"c": "w",
+"c": "z",
 "t": "Genoemd in de huwelijksakte (Hoorn 1816) en de overlijdensakte (Hoorn 1846) van zijn dochter Sijtje. In 1816 was hij al overleden.",
 "src": [
 [
@@ -2118,7 +2118,7 @@ null,
 "n": "Antje Tjeerds Fijkes",
 "s": "v",
 "k": "D",
-"c": "w",
+"c": "z",
 "t": "Voluit Antje Tjeerds Fijkes in het huwelijk van haar dochter (1816); de overlijdensakte van die dochter (1846) noemt haar Antje Tjeerd.",
 "src": [
 [
@@ -2538,7 +2538,7 @@ null,
 "n": "Abraham Polak",
 "s": "m",
 "k": "D",
-"c": "w",
+"c": "z",
 "t": "Ondertrouw 1774: attest getekend in Fijnaart op 8 mei 1774, \"vertrokken naar Standdaarbuiten\" (scan gelezen). Ze trouwden op 12 mei 1774 in Standdaarbuiten. Het trouwboek daar zegt dat hij onder Bloemendaal geboren was en er woonde.",
 "src": [
 [
@@ -2561,7 +2561,7 @@ null,
 "n": "Anna van Rossum",
 "s": "v",
 "k": "D",
-"c": "w",
+"c": "z",
 "t": "Geboren onder Klundert. Ging in 1774 in Fijnaart in ondertrouw met Abraham Polak. Ze trouwden op 12 mei 1774 in Standdaarbuiten.",
 "src": [
 [
@@ -3715,7 +3715,7 @@ null
 "n": "Lijsbeth Vegiter",
 "s": "v",
 "k": "D",
-"c": "w",
+"c": "z",
 "t": "Genoemd in de overlijdensakte van haar dochter Geertje (1846). De achternaam is lastig te lezen; de index leest Vegiter.",
 "src": [
 [
