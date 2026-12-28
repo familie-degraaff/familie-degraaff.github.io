@@ -512,8 +512,8 @@ function ondergrond(z, w, n, o, W) {
 
 // ---- voorlezen: ingesproken stukken uit geluid/, en anders de stem van de telefoon of computer zelf
 
-const GELUID = new Set(["05d934fe35fc993e", "137a138f9b5188bf", "14dfa7830327d406", "1817cd67953ff89b", "1b667cbfca238fac", "22d1edd55dc8b38c", "23f819f5f08a4dc7", "2564b88eeea42ed4", "326a08c4daaabe90", "328ecbd929cbd951", "344fea179378ac10", "3e9448e2179393cf", "41b96478928578b5", "4212ef5f4658ed01", "43d070e1d953f44d", "4734dddc733e842b", "473a8b43be7d79dd", "47873f3bf3be3a77", "540dfdd19f9f6a8d", "61c1026a672b52af", "621f494d56d15033", "6248ddfa4d28fb15", "682e351aeaab2a4e", "6b6fcee9e44c9ce6", "6dceb377ace99479", "727f4a071ef85e68", "745c095da927e946", "762efe5fb7eb74eb", "773f4591830a0e7f", "7880b3a989b9b2bf", "8235dc9ff35e98cb", "88f47ab5eabf0079", "8a38042a7dbd14f0", "8fbbe7fa1faa4d27", "9086ba5423ffd7ea", "925158cf227d61b7", "9c7a90488a2effd0", "9e0d5e5d43f276cf", "a1b5446119dd50b9", "a235a72a05734f76", "a6554cfeadba4ce0", "a69f418583f858c0", "a7f675b81d0a4d60", "ad891f0da37f609e", "b3faebacc008a391", "ba72675bebdf7e5a", "bebc9ff7fcd1b622", "c1018bf1c9a43080", "c3378917aecd095d", "c66ac165e0ac05f5", "ca5cb27297a31435", "d46ee4ef2e26637f", "d65d65d730701669", "daf4a8347cd08518", "dc7c28dc446df75e", "dd361391846b9c7d", "ddba7d043466e26c", "e3c3fba993c19985", "e654959f7607ca97", "e89f4ddfe2ba8493", "efe6360594a43e35", "f3aeacc359cf3acc", "f6b54f6f6bf32d95", "f6cf3238b2b8a7f8"]); // app-vorm.py vult hier de namen van de mp3's in
-const GELUIDV = "b0172141"; // verandert bij een nieuwe opname, zodat de browser niet de oude bewaart
+const GELUID = new Set(["04228544f940b39b", "05d934fe35fc993e", "137a138f9b5188bf", "14dfa7830327d406", "1817cd67953ff89b", "1b667cbfca238fac", "22d1edd55dc8b38c", "23f819f5f08a4dc7", "2564b88eeea42ed4", "2dece08bcb7dfc38", "326a08c4daaabe90", "328ecbd929cbd951", "344fea179378ac10", "3e9448e2179393cf", "41b96478928578b5", "4212ef5f4658ed01", "43d070e1d953f44d", "4734dddc733e842b", "473a8b43be7d79dd", "47873f3bf3be3a77", "540dfdd19f9f6a8d", "5623d88e5c8e8c34", "61c1026a672b52af", "621f494d56d15033", "6248ddfa4d28fb15", "646035a2fb6be3b5", "682e351aeaab2a4e", "6b6fcee9e44c9ce6", "6dceb377ace99479", "727f4a071ef85e68", "745c095da927e946", "762efe5fb7eb74eb", "773f4591830a0e7f", "7880b3a989b9b2bf", "8235dc9ff35e98cb", "88f47ab5eabf0079", "8a38042a7dbd14f0", "8fbbe7fa1faa4d27", "9086ba5423ffd7ea", "925158cf227d61b7", "95d21dfbe34d2e83", "9c7a90488a2effd0", "9e0d5e5d43f276cf", "a1b5446119dd50b9", "a235a72a05734f76", "a6554cfeadba4ce0", "a69f418583f858c0", "a7f675b81d0a4d60", "ad891f0da37f609e", "b3faebacc008a391", "ba72675bebdf7e5a", "bebc9ff7fcd1b622", "c1018bf1c9a43080", "c3378917aecd095d", "c66ac165e0ac05f5", "ca5cb27297a31435", "d46ee4ef2e26637f", "d65d65d730701669", "daf4a8347cd08518", "dc4455d8f757f9ac", "dc7c28dc446df75e", "dd361391846b9c7d", "ddba7d043466e26c", "e3c3fba993c19985", "e654959f7607ca97", "e89f4ddfe2ba8493", "efe6360594a43e35", "f3aeacc359cf3acc", "f6b54f6f6bf32d95", "f6cf3238b2b8a7f8"]); // app-vorm.py vult hier de namen van de mp3's in
+const GELUIDV = "1f40df1a"; // verandert bij een nieuwe opname, zodat de browser niet de oude bewaart
 
 const spreker = globalThis.speechSynthesis;
 spreker?.getVoices(); // sommige browsers halen de stemmen pas op als je ernaar vraagt
@@ -581,18 +581,21 @@ function voorlezen(waar) {
     bezig = false;
     speler.pause();
     spreker?.cancel();
+    meld({ stop: true });
     licht?.then((l) => l?.release());
     licht = undefined;
     toonStand(tekst);
   };
   const klaar = (tekst) => { nu = zinNu = 0; begonnen = false; speler.removeAttribute("src"); markeer(null); houOp(tekst); };
   const volgend = () => { nu++; zinNu = 0; lees(); };
+  const meld = (detail) => document.dispatchEvent(new CustomEvent("voorlees", { detail })); // voor de tijdlijn
 
   const speel = ({ mp3 }, mijn) => {
     if (speler.getAttribute("src") !== mp3) speler.src = mp3; // na een pauze gaat hij verder waar hij was
     speler.onended = () => { if (mijn === beurt) { speler.removeAttribute("src"); volgend(); } };
     const mislukt = () => { if (mijn === beurt && stukken[nu].mp3) { delete stukken[nu].mp3; lees(); } }; // dan de stem van het apparaat
     speler.onerror = mislukt;
+    speler.ontimeupdate = () => { if (mijn === beurt && speler.duration) meld({ blok: stukken[nu]?.blok, naam: mp3.slice(7, 23), tijd: speler.currentTime, duur: speler.duration }); };
     speler.play().catch(mislukt);
     const straks = stukken[nu + 1]?.mp3;
     if (straks) fetch(straks).catch(() => {}); // alvast ophalen, zodat er geen gat valt
@@ -607,14 +610,14 @@ function voorlezen(waar) {
     if (stem) uiting.voice = stem;
     uiting.rate = 0.95;
     const wacht = setTimeout(() => mijn === beurt && klaar(LUKTNIET), 8000);
-    uiting.onstart = () => clearTimeout(wacht);
+    uiting.onstart = () => { clearTimeout(wacht); meld({ blok: stukken[nu].blok, deel: (zinNu + 1) / zinnen.length }); };
     uiting.onend = () => { clearTimeout(wacht); if (mijn === beurt) { zinNu++; zeg({ zinnen }, mijn); } };
     uiting.onerror = () => { clearTimeout(wacht); if (mijn === beurt) klaar(LUKTNIET); };
     voorlezen.uiting = uiting; // bewaren, anders ruimt Chrome hem soms op voor het einde
     spreker.speak(uiting);
   };
   const lees = () => {
-    if (nu >= stukken.length) return klaar();
+    if (nu >= stukken.length) { meld({ einde: true }); return klaar(); }
     markeer(stukken[nu].blok);
     (stukken[nu].mp3 ? speel : zeg)(stukken[nu], beurt);
   };
@@ -633,6 +636,157 @@ function voorlezen(waar) {
   addEventListener("hashchange", () => klaar(), { once: true });
   addEventListener("pagehide", () => klaar(), { once: true });
 }
+// ---- de meelopende tijdlijn naast een verhaal (gegevens: tijdlijn-maak.cjs)
+
+/** Zet de tijdlijn in "paneel" en laat hem meelopen met het scrollen en met het voorlezen van de tekst in "lees". */
+function tijdlijn(lees, paneel, data) {
+  const maak = (soort, klas, tekst) => { const e = document.createElement(soort); if (klas) e.className = klas; if (tekst) e.textContent = tekst; return e; };
+  const rustig = () => matchMedia("(prefers-reduced-motion:reduce)").matches;
+  const baan = maak("div", "tl-baan");
+  const onzeker = data.rijen.some((r) => r.lijn === "w" || r.lijn === "o");
+  const kop = maak("div", "tl-kop");
+  kop.append(maak("strong", "", "Wie is wie"));
+  const uitleg = maak("span");
+  const teken = (klas, tekst) => uitleg.append(maak("i", klas), ` ${tekst} `);
+  if (onzeker) { teken("tl-streep", "zeker"); teken("tl-streep tl-sw", "waarschijnlijk"); if (data.rijen.some((r) => r.lijn === "o")) teken("tl-streep tl-so", "mogelijk"); }
+  if (data.rijen.some((r) => r.zij)) teken("tl-kader", "geen voorouder");
+  kop.append(uitleg);
+  paneel.append(kop, baan);
+
+  const rijen = data.rijen.map((r) => {
+    const el = maak("div", `tl-rij${r.g ? " tl-g" : r.k ? " tl-k" : ""}${r.zij ? " tl-zij" : ""}${r.lijn ? ` tl-${r.lijn}` : ""}`);
+    const vak = maak("div"), ins = maak("div", "tl-in");
+    const erbij = [];
+    if (r.k) ins.append(maak("div", "tl-tekst", r.naam));
+    else {
+      const as = maak("div", "tl-as");
+      ins.append(maak("div", "tl-jaar", r.jaar), as);
+      if (r.g) ins.append(maak("div", "tl-tekst", r.naam));
+      else {
+        as.append(maak("i"));
+        const kaart = maak("div", "tl-kaart");
+        if (r.gen) kaart.append(maak("span", "tl-gen", `generatie ${r.gen}`));
+        kaart.append(maak("div", "tl-naam", r.naam), maak("div", "tl-rol", r.rol));
+        if (r.leven) kaart.append(maak("div", "tl-rol", r.leven));
+        for (const [id, tekst] of r.erbij) { const x = maak("div", "tl-erbij", tekst); erbij.push([`${r.id}.${id}`, x]); kaart.append(x); }
+        ins.append(kaart);
+      }
+    }
+    vak.append(ins); el.append(vak); baan.append(el);
+    return { ...r, el, erbij };
+  });
+
+  // de woorden in de tekst markeren waarbij iets verschijnt
+  const alineas = [...lees.querySelectorAll(":scope > :is(p,h2), :scope > ul > li")];
+  const momenten = [];
+  alineas.forEach((blok, i) => {
+    const tekst = blok.textContent;
+    const hier = data.momenten.filter((m) => m[0] === i).map(([, woorden, doel]) => ({ woorden, doel, plek: tekst.indexOf(woorden) })).filter((m) => m.plek >= 0).sort((a, b) => a.plek - b.plek);
+    const delen = [];
+    let vanaf = 0;
+    for (const m of hier) {
+      const overlapt = m.plek < vanaf;
+      let el = momenten.at(-1)?.el;
+      if (!overlapt) { delen.push(tekst.slice(vanaf, m.plek)); el = maak("span", "tl-woord", m.woorden); delen.push(el); vanaf = m.plek + m.woorden.length; }
+      momenten.push({ el, doel: m.doel, blok, i, plek: m.plek });
+    }
+    if (hier.length) blok.replaceChildren(...delen, tekst.slice(vanaf));
+  });
+  const slot = maak("div", "tl-slot");
+  lees.after(slot);
+  momenten.push({ el: slot, doel: "einde", i: alineas.length, plek: 0 });
+
+  let stand = -1, wacht = [];
+  function toon(n) {
+    if (n === stand) return;
+    stand = n;
+    const aan = new Set(momenten.slice(0, n).map((m) => m.doel));
+    const alles = aan.has("einde");
+    for (const d of [...aan]) aan.add(d.split(".")[0]);
+    const genoemd = new Set(momenten.map((m) => m.doel.split(".")[0]));
+    // wat niet bij een woord hoort, verschijnt samen met wat erna komt
+    let erna = false;
+    for (let i = rijen.length - 1; i >= 0; i--) {
+      const r = rijen[i];
+      r.zichtbaar = alles || aan.has(r.id) || ((r.stil || r.k || !genoemd.has(r.id)) && erna);
+      if (!r.g && !r.k) erna ||= r.zichtbaar;
+      r.el.classList.toggle("tl-aan", r.zichtbaar);
+      for (const [id, x] of r.erbij) x.classList.toggle("tl-aan", alles || aan.has(id) || (r.zichtbaar && !momenten.some((m) => m.doel === id)));
+    }
+    momenten.forEach((m, i) => { m.el.classList.toggle("tl-aan", i < n); m.el.classList.toggle("tl-nu", i === n - 1 && m.doel !== "einde"); });
+    const doel = n ? momenten[n - 1].doel.split(".")[0] : "";
+    const rij = doel === "einde" ? rijen.filter((r) => r.zichtbaar).at(-1) : rijen.find((r) => r.id === doel);
+    for (const r of rijen) r.el.classList.toggle("tl-nu", r === rij && doel !== "einde");
+    wacht.forEach(clearTimeout);
+    const schuif = () => baan.scrollTo({ top: rij ? Math.max(0, rij.el.offsetTop + rij.el.offsetHeight - baan.clientHeight + 16) : 0, behavior: rustig() ? "auto" : "smooth" });
+    wacht = [setTimeout(schuif, 120), setTimeout(schuif, 780)]; // nog eens na het uitklappen
+  }
+
+  // meebewegen met scrollen: alles boven de leeslijn is verschenen
+  let spreekt = false;
+  const bijScroll = () => {
+    if (spreekt) return;
+    const lijn = innerHeight * (matchMedia("(max-width:860px)").matches ? 0.75 : 0.65);
+    const onderaan = scrollY + innerHeight >= document.documentElement.scrollHeight - 4;
+    let n = 0;
+    momenten.forEach((m, i) => { if (m.el.getBoundingClientRect().top < lijn || (onderaan && m.doel !== "einde")) n = i + 1; });
+    if (onderaan || slot.getBoundingClientRect().top < lijn) n = momenten.length;
+    toon(n);
+  };
+
+  // meebewegen met de stem: pauzes in de opname leggen de zinseinden vast
+  const gewicht = (t) => t.length + (t.match(/\d{4}/g)?.length ?? 0) * 18;
+  function tijdVan(tekst, duur, stiltes) {
+    const totaal = gewicht(tekst), ankers = [[0, 0]];
+    let vrij = stiltes;
+    for (const m of tekst.matchAll(/[.!?]["”]?\s+/g)) {
+      const t = m.index + m[0].length, gok = (duur * gewicht(tekst.slice(0, t))) / totaal;
+      const maat = ([a, e]) => Math.abs(e - gok) - (e - a) * 2;
+      const stil = vrij.filter(([, e]) => Math.abs(e - gok) < 3).sort((a, b) => maat(a) - maat(b))[0];
+      if (stil) { ankers.push([t, stil[1]]); vrij = vrij.filter(([a]) => a > stil[1]); }
+    }
+    ankers.push([tekst.length, duur]);
+    return (plek) => {
+      let i = 1;
+      while (i < ankers.length - 1 && ankers[i][0] <= plek) i++;
+      const [a, ta] = ankers[i - 1], [b, tb] = ankers[i];
+      return ta + ((tb - ta) * gewicht(tekst.slice(a, plek))) / Math.max(1, gewicht(tekst.slice(a, b)));
+    };
+  }
+  const bijStem = ({ detail }) => {
+    if (detail.stop) { spreekt = false; return; }
+    spreekt = true;
+    if (detail.einde) { toon(momenten.length); spreekt = false; return; }
+    const i = alineas.indexOf(detail.blok);
+    if (i < 0) return;
+    const tekst = alineas[i].textContent;
+    let voorbij;
+    if (detail.duur) {
+      const opname = data.klok[detail.naam];
+      const klopt = opname && Math.abs(opname[0] - detail.duur) < 0.4;
+      const tijd = tijdVan(tekst, detail.duur, klopt ? opname[1] : []);
+      voorbij = (m) => tijd(m.plek) <= detail.tijd + 0.25;
+    } else voorbij = (m) => m.plek <= tekst.length * detail.deel;
+    let n = momenten.findIndex((m) => m.i > i || (m.i === i && !voorbij(m)));
+    if (n < 0) n = momenten.length;
+    if (n === stand) return;
+    toon(n);
+    const woord = momenten[n - 1]?.el.getBoundingClientRect();
+    if (woord && momenten[n - 1].i === i && woord.bottom > innerHeight * 0.85) scrollBy({ top: woord.top - innerHeight * 0.55, behavior: rustig() ? "auto" : "smooth" });
+  };
+
+  const bij = () => requestAnimationFrame(bijScroll);
+  addEventListener("scroll", bij, { passive: true });
+  addEventListener("resize", bij);
+  document.addEventListener("voorlees", bijStem);
+  addEventListener("hashchange", () => {
+    removeEventListener("scroll", bij);
+    removeEventListener("resize", bij);
+    document.removeEventListener("voorlees", bijStem);
+  }, { once: true });
+  bijScroll();
+}
+const TIJDLIJN = {"De ruiter en zijn kinderen":{"rijen":[{"id":"D132","jaar":"1726","naam":"Adam Kaltenbach","rol":"soldaat, later ‘ruiter’","leven":"waarschijnlijk begraven 1754","zij":0,"gen":0,"erbij":[["br","getrouwd met Hendrina Brouwers"],["graf","begraven december 1754 in Hoorn"]]},{"id":"D131","jaar":"1737","naam":"Pieter Lambertus","rol":"zoon van Adam en Hendrina","leven":"gedoopt 1737","zij":0,"gen":0,"erbij":[["piet","1756: trouwt Pietertje Hermans"]],"lijn":"z"},{"id":"zus","jaar":"1777","naam":"Alida en Jacoba","rol":"zussen van Pieter Lambertus","leven":"","zij":1,"gen":0,"erbij":[],"lijn":"z"},{"id":"D62","jaar":"1764","naam":"Jacob Kaltenbach","rol":"zoon van Pieter Lambertus","leven":"gedoopt 1764 · † 1828","zij":0,"gen":0,"erbij":[["mulder","1787: trouwt Trijntje Mulder"]],"lijn":"z"},{"id":"D35","jaar":"1793","naam":"Hendrina","rol":"dochter van Jacob en Trijntje","leven":"waarschijnlijk gedoopt 1793 · † 1864","zij":0,"gen":0,"erbij":[["swart","1812: trouwt Pieter Swart"]],"lijn":"z"},{"id":"tk","k":1,"naam":"De lijn naar nu","lijn":"z"},{"id":"D17","jaar":"1815","naam":"Trijntje Swart","rol":"dochter van Hendrina Kaltenbag","leven":"geboren 1815 · † 1888","gen":0,"erbij":[],"lijn":"z"},{"id":"D8","jaar":"1853","naam":"Petrus de Graaff","rol":"zoon van Trijntje Swart","leven":"geboren 1853 · † 1910","gen":0,"erbij":[],"lijn":"z"},{"id":"D4","jaar":"1880","naam":"Jacobus Petrus de Graaff","rol":"zoon van Petrus de Graaff","leven":"geboren 1880 · † 1960","gen":0,"erbij":[],"lijn":"z"},{"id":"D2","jaar":"1907","naam":"Jacob de Graaff","rol":"zoon van Jacobus Petrus de Graaff","leven":"geboren 1907 · † 1967","gen":0,"erbij":[],"lijn":"z"}],"momenten":[[0,"Pieter Lambertus Kaltenbach","D131"],[0,"zijn zus Alida","zus"],[0,"Adam Caltenbach","D132"],[0,"Hendrina Brouwers","D132.br"],[1,"november 1726","D132"],[2,"december 1754","D132.graf"],[2,"Pieter Lambertus","D131"],[2,"Pietertje Hermans","D131.piet"],[2,"Jacob werd geboren","D62"],[2,"Trijntje Mulder","D62.mulder"],[2,"Hun dochter Hendrina","D35"],[2,"Pieter Swart","D35.swart"],[3,"Jacob werd weduwnaar","D62"],[3,"de ruiter","D132"]],"klok":{"daf4a8347cd08518":[27.82,[[11.79,12.37],[21.86,22.13]]],"e89f4ddfe2ba8493":[52.61,[[37.87,38.12]]],"d65d65d730701669":[47.67,[[19.56,19.84],[25.89,26.21]]],"43d070e1d953f44d":[15.12,[]],"ad891f0da37f609e":[10.4,[]]}},"Katholiek Hoorn":{"rijen":[{"id":"prot","jaar":"1573","naam":"Hoorn officieel protestant","g":1,"stil":0},{"id":"D72","jaar":"1749","naam":"Dirk de Graaff","rol":"vader van Jan","leven":"geboren ca. 1720 · † waarschijnlijk 1792","zij":0,"gen":0,"erbij":[["tros","1749: ondertrouw met Borbertje Tros"]]},{"id":"D74","jaar":"1753","naam":"Cornelis de Wit","rol":"vader van Grietje; weduwnaar","leven":"","zij":0,"gen":0,"erbij":[]},{"id":"D75","jaar":"1753","naam":"Dirkje Lensing","rol":"moeder van Grietje, uit Zwolle","leven":"","zij":0,"gen":0,"erbij":[]},{"id":"D73","jaar":"1754","naam":"Grietje van der Horst","rol":"moeder van Jan","leven":"begraven 1795","zij":0,"gen":0,"erbij":[["graf","begraven januari 1795"]]},{"id":"D56","jaar":"1754","naam":"Jan de Graaff","rol":"zoon van Dirk en Grietje","leven":"gedoopt 1754 · begraven 1809","zij":0,"gen":0,"erbij":[],"lijn":"z"},{"id":"D57","jaar":"1760","naam":"Grietje de Wit","rol":"dochter van Cornelis en Dirkje","leven":"gedoopt 1760","zij":0,"gen":0,"erbij":[["trouw","1787: trouwt Jan"]]},{"id":"pruis","jaar":"1787","naam":"Pruisisch leger valt binnen","g":1,"stil":0,"lijn":"z"},{"id":"D32","jaar":"1787","naam":"Dirk","rol":"zoon van Jan en Grietje","leven":"gedoopt 1787 · † 1830","zij":0,"gen":0,"erbij":[],"lijn":"z"},{"id":"tk","k":1,"naam":"De lijn naar nu","lijn":"z"},{"id":"D16","jaar":"1826","naam":"Jacob de Graaff","rol":"zoon van Dirk de Graaff","leven":"geboren 1826 · † 1892","gen":0,"erbij":[],"lijn":"z"},{"id":"D8","jaar":"1853","naam":"Petrus de Graaff","rol":"zoon van Jacob de Graaff","leven":"geboren 1853 · † 1910","gen":0,"erbij":[],"lijn":"z"},{"id":"D4","jaar":"1880","naam":"Jacobus Petrus de Graaff","rol":"zoon van Petrus de Graaff","leven":"geboren 1880 · † 1960","gen":0,"erbij":[],"lijn":"z"},{"id":"D2","jaar":"1907","naam":"Jacob de Graaff","rol":"zoon van Jacobus Petrus de Graaff","leven":"geboren 1907 · † 1967","gen":0,"erbij":[],"lijn":"z"}],"momenten":[[0,"Jan de Graaff","D56"],[0,"Grietje de Wit","D57"],[0,"Dirk de Graaff","D72"],[0,"11 februari","D57.trouw"],[1,"13 september 1787","pruis"],[1,"zoon Dirk","D32"],[3,"Sinds 1573","prot"],[4,"Cornelis de Wit","D74"],[4,"Dirkje Lensing","D75"],[4,"Grietje, gedoopt","D57"],[5,"Jans vader Dirk","D72"],[5,"Borbertje Cornelis Tros","D72.tros"],[5,"Grietje Jans van der Horst","D73"],[5,"Jan wordt gedoopt","D56"],[5,"januari 1795","D73.graf"]],"klok":{"745c095da927e946":[33.93,[]],"540dfdd19f9f6a8d":[47.26,[[46.96,47.23]]],"6248ddfa4d28fb15":[29.39,[]],"6dceb377ace99479":[32.63,[]],"8235dc9ff35e98cb":[42.03,[[5.01,5.39],[11.5,11.85]]],"ca5cb27297a31435":[72.75,[[52.24,52.58],[53.93,54.28],[56.25,56.59],[62.93,63.19]]]}},"De tapper van Grootebroek":{"rijen":[{"id":"D92","jaar":"1759","naam":"Pieter Deen","rol":"vader van Volkert","leven":"","zij":0,"gen":0,"erbij":[]},{"id":"D93","jaar":"1760","naam":"Mijnoutje Buurman","rol":"moeder van Volkert","leven":"† juli 1770","zij":0,"gen":0,"erbij":[]},{"id":"D95","jaar":"1761","naam":"Jan Sijm","rol":"vader van Marijtje; landbouwer","leven":"geboren ca. 1740 · † 1822","zij":0,"gen":0,"erbij":[]},{"id":"D64","jaar":"1761","naam":"Volkert Deen","rol":"zoon van Pieter en Mijnoutje; tapper","leven":"gedoopt 1761 · † 1812","zij":0,"gen":0,"erbij":[["bode","1804: waarschijnlijk gerechtsbode"],["dood","† 29 juni 1812"]]},{"id":"D65","jaar":"1765","naam":"Marijtje Sijm","rol":"dochter van Jan Sijm","leven":"geboren ca. 1765 · † 1843","zij":0,"gen":0,"erbij":[["trouw","1793: trouwt Volkert"],["kaptein","later getrouwd met Pieter Kaptein"]]},{"id":"frans","jaar":"1810","naam":"Holland hoort bij Frankrijk","g":1,"stil":0,"lijn":"z"},{"id":"rus","jaar":"1812","naam":"Napoleon trekt Rusland in","g":1,"stil":0,"lijn":"z"},{"id":"pieter","jaar":"1813","naam":"Pieter","rol":"zoon van Volkert en Marijtje; broodbakker","leven":"","zij":1,"gen":0,"erbij":[],"lijn":"z"},{"id":"tk","k":1,"naam":"De lijn naar nu","lijn":"z"},{"id":"D40","jaar":"1794","naam":"Pieter Deen","rol":"zoon van Volkert Deen","leven":"gedoopt 1794 · † 1860","gen":0,"erbij":[],"lijn":"z"},{"id":"D20","jaar":"1817","naam":"Volkert Deen","rol":"zoon van Pieter Deen","leven":"geboren waarschijnlijk 1817 · † 1870","gen":0,"erbij":[],"lijn":"z"},{"id":"D10","jaar":"1846","naam":"Jan Deen","rol":"zoon van Volkert Deen","leven":"geboren 1846 · † 1922","gen":0,"erbij":[],"lijn":"z"},{"id":"D5","jaar":"1879","naam":"Maria Deen","rol":"dochter van Jan Deen","leven":"geboren 1879 · † 1922","gen":0,"erbij":[],"lijn":"z"},{"id":"D2","jaar":"1907","naam":"Jacob de Graaff","rol":"zoon van Maria Deen","leven":"geboren 1907 · † 1967","gen":0,"erbij":[],"lijn":"z"}],"momenten":[[0,"29 juni 1812","D64.dood"],[0,"Volkert Deen","D64"],[0,"Marijtje Sijm","D65"],[1,"Sinds 1810","frans"],[1,"Rusland","rus"],[2,"Pieter Deen","D92"],[2,"Mijnoutje Volkers Buurman","D93"],[2,"Jan Pietersz Sijm","D95"],[3,"in 1793","D65.trouw"],[3,"gerechtsbode","D64.bode"],[4,"Pieter Kaptein","D65.kaptein"],[4,"Haar zoon Pieter","pieter"]],"klok":{"efe6360594a43e35":[22.33,[]],"a7f675b81d0a4d60":[34.46,[]],"4734dddc733e842b":[65.28,[]],"05d934fe35fc993e":[14.03,[]],"61c1026a672b52af":[41.61,[]]}},"De matroos uit Hoorn":{"rijen":[{"id":"D140","jaar":"1785","naam":"Sytje de Leeuw","rol":"waarschijnlijk moeder van Pieter en Andries","leven":"","zij":0,"gen":0,"erbij":[]},{"id":"D58","jaar":"1756","naam":"Pieter de Wit","rol":"matroos","leven":"gedoopt 1756 · † 1789","zij":0,"gen":0,"erbij":[["schip","1785: op de Vrouwe Catharina Johanna"],["bat","mei 1786: in Batavia"],["dood","† 23 januari 1789 in Semarang"]],"lijn":"w"},{"id":"D59","jaar":"1783","naam":"Antje Tjeers Fijkes","rol":"vrouw van Pieter","leven":"","zij":0,"gen":0,"erbij":[]},{"id":"D33","jaar":"1783","naam":"Sijtje de Wit","rol":"dochter van Pieter en Antje","leven":"gedoopt 1783 · † 1846","zij":0,"gen":0,"erbij":[["dirk","1816: trouwt Dirk de Graaf"]],"lijn":"z"},{"id":"eng","jaar":"1784","naam":"Einde oorlog met Engeland","g":1,"stil":0,"lijn":"z"},{"id":"pietertje","jaar":"1785","naam":"Pietertje","rol":"tweede dochter; werkster","leven":"","zij":1,"gen":0,"erbij":[["schaaf","1818: trouwt Gerrit Schaaf"]],"lijn":"z"},{"id":"andries","jaar":"1785","naam":"Andries de Wit","rol":"waarschijnlijk broer van Pieter","leven":"1787: vermist","zij":1,"gen":0,"erbij":[],"lijn":"z"},{"id":"tk","k":1,"naam":"De lijn naar nu","lijn":"z"},{"id":"D16","jaar":"1826","naam":"Jacob de Graaff","rol":"zoon van Sijtje de Wit","leven":"geboren 1826 · † 1892","gen":0,"erbij":[],"lijn":"z"},{"id":"D8","jaar":"1853","naam":"Petrus de Graaff","rol":"zoon van Jacob de Graaff","leven":"geboren 1853 · † 1910","gen":0,"erbij":[],"lijn":"z"},{"id":"D4","jaar":"1880","naam":"Jacobus Petrus de Graaff","rol":"zoon van Petrus de Graaff","leven":"geboren 1880 · † 1960","gen":0,"erbij":[],"lijn":"z"},{"id":"D2","jaar":"1907","naam":"Jacob de Graaff","rol":"zoon van Jacobus Petrus de Graaff","leven":"geboren 1907 · † 1967","gen":0,"erbij":[],"lijn":"z"}],"momenten":[[0,"Pietertje de Wit","pietertje"],[0,"Pieter de Wit","D58"],[0,"Antje Tjeers","D59"],[1,"oktober 1783","D59"],[1,"dochter Sijtje","D33"],[2,"van 1780 tot 1784","eng"],[2,"Vrouwe Catharina Johanna","D58.schip"],[3,"tweede dochter dopen","pietertje"],[4,"Andries de Wit","andries"],[4,"Sytje Cornelis de Leeuw","D140"],[5,"in Batavia","D58.bat"],[5,"23 januari 1789","D58.dood"],[6,"Sijtje was twee","D33"],[6,"Dirk de Graaf","D33.dirk"],[6,"Gerrit Schaaf","pietertje.schaaf"]],"klok":{"344fea179378ac10":[26.04,[]],"e654959f7607ca97":[22.23,[]],"682e351aeaab2a4e":[23.43,[]],"47873f3bf3be3a77":[20.01,[[17.08,17.38],[19.64,19.97]]],"328ecbd929cbd951":[12.62,[]],"a1b5446119dd50b9":[37.43,[]],"2564b88eeea42ed4":[18.57,[]],"a6554cfeadba4ce0":[6.03,[[0.94,1.24]]]}},"Schippersknecht en slager":{"rijen":[{"id":"D32","jaar":"1787","naam":"Dirk de Graaf","rol":"vader van Jacob; arbeider","leven":"gedoopt 1787 · † 1830","zij":0,"gen":0,"erbij":[["dood","† 1830, 42 jaar"]]},{"id":"D33","jaar":"1783","naam":"Sijtje de Wit","rol":"moeder van Jacob","leven":"gedoopt 1783 · † 1846","zij":0,"gen":0,"erbij":[]},{"id":"D17","jaar":"1815","naam":"Trijntje Swart","rol":"dochter van metselaar Pieter Swart","leven":"geboren 1815 · † 1888","zij":0,"gen":0,"erbij":[["dood","† 1888"]]},{"id":"tambora","jaar":"1815","naam":"Vulkaan Tambora barst uit","g":1,"stil":0},{"id":"g18164","jaar":"1816","naam":"Jaar zonder zomer","g":1,"stil":1},{"id":"D16","jaar":"1826","naam":"Jacob de Graaff","rol":"zoon van Dirk en Sijtje","leven":"geboren 1826 · † 1892","zij":0,"gen":0,"erbij":[["trouw","1845: trouwt Trijntje"],["werk","schippersknecht, later slager en koopman"],["dood","† 28 april 1892"]]},{"id":"petrus","jaar":"1853","naam":"Petrus","rol":"zoon van Jacob en Trijntje","leven":"","zij":1,"gen":0,"erbij":[],"lijn":"z"},{"id":"tk","k":1,"naam":"De lijn naar nu","lijn":"z"},{"id":"D8","jaar":"1853","naam":"Petrus de Graaff","rol":"zoon van Jacob de Graaff","leven":"geboren 1853 · † 1910","gen":0,"erbij":[],"lijn":"z"},{"id":"D4","jaar":"1880","naam":"Jacobus Petrus de Graaff","rol":"zoon van Petrus de Graaff","leven":"geboren 1880 · † 1960","gen":0,"erbij":[],"lijn":"z"},{"id":"D2","jaar":"1907","naam":"Jacob de Graaff","rol":"zoon van Jacobus Petrus de Graaff","leven":"geboren 1907 · † 1967","gen":0,"erbij":[],"lijn":"z"}],"momenten":[[0,"Jacob de Graaff","D16"],[0,"Trijntje Swart","D17"],[0,"zijn moeder en de bruid","D33"],[2,"Dirk de Graaf","D32"],[2,"Sijtje de Wit","D33"],[2,"Tambora","tambora"],[2,"zoon Jacob geboren","D16"],[2,"In 1830","D32.dood"],[3,"Later is Jacob slager","D16.werk"],[3,"Trijntje sterft","D17.dood"],[3,"28 april 1892","D16.dood"],[3,"Zijn zoon Petrus","petrus"]],"klok":{"9c7a90488a2effd0":[38.4,[]],"f6cf3238b2b8a7f8":[28.87,[]],"ddba7d043466e26c":[55.43,[[39.29,39.55],[55.08,55.4]]],"762efe5fb7eb74eb":[28.13,[]]}},"Een weduwe in Veenhuizen":{"rijen":[{"id":"D39","jaar":"1783","naam":"Geertje Bakker","rol":"weduwe van Jacob Laan","leven":"geboren ca. 1783 · † 1846","zij":0,"gen":0,"erbij":[["oms","27 november 1845: in de Ommerschans"],["dood","† 20 maart 1846 in Veenhuizen"]]},{"id":"mvw","jaar":"1818","naam":"Maatschappij van Weldadigheid opgericht","g":1,"stil":0},{"id":"gest","jaar":"1823","naam":"Gestichten in Veenhuizen","g":1,"stil":0},{"id":"D18","jaar":"1818","naam":"Cornelis Halfweeg","rol":"man van Keetje; metselaarsknecht","leven":"geboren waarschijnlijk 1818","zij":0,"gen":0,"erbij":[["vier","vier keer in de kolonie, tot 1858"]]},{"id":"D19","jaar":"1821","naam":"Keetje Laan","rol":"dochter van Geertje","leven":"geboren 1821 · † 1888","zij":0,"gen":0,"erbij":[["trouw","juli 1845: trouwt Cornelis"]]},{"id":"jansje","jaar":"1843","naam":"Jansje Laan","rol":"dochtertje van Keetje","leven":"geboren december 1843","zij":1,"gen":0,"erbij":[],"lijn":"z"},{"id":"aard","jaar":"1845","naam":"Aardappelziekte","g":1,"stil":0,"lijn":"z"},{"id":"tk","k":1,"naam":"De lijn naar nu","lijn":"z"},{"id":"D9","jaar":"1850","naam":"Cornelia Halfweeg","rol":"dochter van Cornelia Laan","leven":"geboren 1850 · † 1913","gen":0,"erbij":[],"lijn":"z"},{"id":"D4","jaar":"1880","naam":"Jacobus Petrus de Graaff","rol":"zoon van Cornelia Halfweeg","leven":"geboren 1880 · † 1960","gen":0,"erbij":[],"lijn":"z"},{"id":"D2","jaar":"1907","naam":"Jacob de Graaff","rol":"zoon van Jacobus Petrus de Graaff","leven":"geboren 1907 · † 1967","gen":0,"erbij":[],"lijn":"z"}],"momenten":[[0,"Geertje Bakker","D39"],[0,"haar dochter Keetje","D19"],[0,"Cornelis Halfweeg","D18"],[0,"juli 1845","D19.trouw"],[1,"In 1818","mvw"],[1,"in 1823","gest"],[1,"aardappelziekte","aard"],[2,"27 november 1845","D39.oms"],[2,"Jansje Laan","jansje"],[2,"20 maart 1846","D39.dood"],[3,"vier keer","D18.vier"]],"klok":{"f6b54f6f6bf32d95":[32.78,[]],"c1018bf1c9a43080":[61.52,[[2.24,2.51],[23.38,23.63]]],"d46ee4ef2e26637f":[55.35,[]],"c3378917aecd095d":[73.51,[[2.71,3.02]]]}},"De soldaat die ruilde":{"rijen":[{"id":"D16","jaar":"1826","naam":"Jacob","rol":"vader van Petrus","leven":"geboren 1826 · † 1892","zij":0,"gen":0,"erbij":[]},{"id":"D17","jaar":"1815","naam":"Trijntje","rol":"moeder van Petrus","leven":"geboren 1815 · † 1888","zij":0,"gen":0,"erbij":[]},{"id":"D9","jaar":"1850","naam":"Cornelia Halfweeg","rol":"dochter van een metselaar","leven":"geboren 1850 · † 1913","zij":0,"gen":0,"erbij":[["trouw","1876: trouwt Petrus"],["dood","† maart 1913"]]},{"id":"D8","jaar":"1853","naam":"Petrus de Graaf","rol":"enige zoon van Jacob en Trijntje","leven":"geboren 1853 · † 1910","zij":0,"gen":0,"erbij":[["leger","1873: in het leger voor Cornelis Karmelk"],["werk","sjouwer, arbeider, koopman"],["dood","† 13 september 1910"]]},{"id":"jacobus","jaar":"1878","naam":"Jacobus","rol":"eerste kind","leven":"leeft vier maanden","zij":1,"gen":0,"erbij":[],"lijn":"z"},{"id":"D4","jaar":"1880","naam":"Jacobus Petrus","rol":"zoon van Petrus en Cornelia","leven":"geboren 1880 · † 1960","zij":0,"gen":0,"erbij":[["trouw","1904: getrouwd, dan koopman"]],"lijn":"z"},{"id":"corn","jaar":"1882","naam":"Cornelis","rol":"zoon","leven":"† 3 december 1918","zij":1,"gen":0,"erbij":[],"lijn":"z"},{"id":"zeil","jaar":"1886","naam":"Petrus (jr.)","rol":"jongste; zeilmaker en zadelmaker","leven":"1886–1957","zij":1,"gen":0,"erbij":[],"lijn":"z"},{"id":"plv","jaar":"1898","naam":"Vervanging in het leger afgeschaft","g":1,"stil":0,"lijn":"z"},{"id":"griep","jaar":"1918","naam":"Spaanse griep","g":1,"stil":0,"lijn":"z"},{"id":"cat","jaar":"1902","naam":"Cornelia Catharina","rol":"dochter; trouwt Bartholomeus Otte","leven":"","zij":1,"gen":0,"erbij":[],"lijn":"z"},{"id":"tk","k":1,"naam":"De lijn naar nu","lijn":"z"},{"id":"D2","jaar":"1907","naam":"Jacob de Graaff","rol":"zoon van Jacobus Petrus de Graaff","leven":"geboren 1907 · † 1967","gen":0,"erbij":[],"lijn":"z"}],"momenten":[[0,"Petrus de Graaf","D8"],[0,"Cornelis Karmelk","D8.leger"],[0,"Pas in 1898","plv"],[0,"Cornelia Halfweeg","D9"],[1,"9 juli 1853","D8"],[1,"Jacob","D16"],[1,"Trijntje","D17"],[2,"De oudste, Jacobus","jacobus"],[2,"Zoon Cornelis","corn"],[2,"Spaanse griep","griep"],[2,"De jongste, Petrus","zeil"],[2,"Cornelia Catharina","cat"],[3,"Jacobus Petrus","D4"],[3,"13 september 1910","D8.dood"],[3,"Cornelia sterft","D9.dood"]],"klok":{"326a08c4daaabe90":[56.84,[]],"7880b3a989b9b2bf":[37.38,[]],"41b96478928578b5":[49.87,[]],"6b6fcee9e44c9ce6":[23.17,[]]}},"Kooplieden uit West-Friesland":{"rijen":[{"id":"D20","jaar":"1817","naam":"Volkert Deen","rol":"broodbakker in Grootebroek","leven":"geboren waarschijnlijk 1817 · † 1870","zij":0,"gen":0,"erbij":[["dood","† december 1870 in Obdam"]]},{"id":"D21","jaar":"1816","naam":"Teetje Blokker","rol":"getrouwd met Volkert in 1840","leven":"geboren ca. 1816 · † 1870","zij":0,"gen":0,"erbij":[["dood","† december 1870"]]},{"id":"D10","jaar":"1846","naam":"Jan Deen","rol":"zoon van Volkert en Teetje; kramer","leven":"geboren 1846 · † 1922","zij":0,"gen":0,"erbij":[["dood","† mei 1922"]],"lijn":"z"},{"id":"D11","jaar":"1871","naam":"Hendrika Brugman","rol":"trouwt in 1871 met Jan","leven":"geboren waarschijnlijk 1842 · † 1891","zij":0,"gen":0,"erbij":[["dood","† 1891 in Opmeer"]]},{"id":"D5","jaar":"1879","naam":"Maria Deen","rol":"dochter van Jan en Hendrika","leven":"geboren 1879 · † 1922","zij":0,"gen":0,"erbij":[["dood","† 1 september 1922"]],"lijn":"z"},{"id":"D4","jaar":"1880","naam":"Jacobus Petrus de Graaff","rol":"koopman; trouwt in 1904 met Maria","leven":"geboren 1880 · † 1960","zij":0,"gen":0,"erbij":[["dood","† 8 december 1960"]]},{"id":"hendrik","jaar":"1909","naam":"Hendrik","rol":"zoontje","leven":"† 1909 als baby","zij":1,"gen":0,"erbij":[],"lijn":"z"},{"id":"meisjes","jaar":"1938","naam":"Hendrika en Cornelia","rol":"dochters; trouwen in 1938 en 1944","leven":"","zij":1,"gen":0,"erbij":[],"lijn":"z"},{"id":"tk","k":1,"naam":"De lijn naar nu","lijn":"z"},{"id":"D2","jaar":"1907","naam":"Jacob de Graaff","rol":"zoon van Jacobus Petrus de Graaff","leven":"geboren 1907 · † 1967","gen":0,"erbij":[],"lijn":"z"}],"momenten":[[0,"Volkert Deen","D20"],[0,"Teetje Blokker","D21"],[0,"december 1870","D20.dood"],[0,"ruim drie weken","D21.dood"],[2,"Hun zoon Jan Deen","D10"],[2,"Hendrika Brugman","D11"],[2,"dochter Maria","D5"],[2,"al in 1891","D11.dood"],[2,"mei 1922","D10.dood"],[3,"1 september 1922","D5.dood"],[4,"Jacobus Petrus de Graaff","D4"],[4,"Hendrik stierf","hendrik"],[5,"8 december 1960","D4.dood"],[6,"Hendrika in 1938","meisjes"]],"klok":{"a235a72a05734f76":[16.33,[]],"621f494d56d15033":[29.07,[]],"137a138f9b5188bf":[37.64,[]],"22d1edd55dc8b38c":[21.68,[]],"9086ba5423ffd7ea":[19.41,[]],"1817cd67953ff89b":[30.69,[]],"1b667cbfca238fac":[13.87,[]]}},"Van Brabant en Urk naar Hoorn":{"rijen":[{"id":"chris81","jaar":"1781","naam":"Christiaan Wijs (de oude)","rol":"overgrootvader van Jan Wijs","leven":"","zij":1,"gen":0,"erbij":[]},{"id":"D28","jaar":"1785","naam":"Jan Jansz Mars","rol":"visser van Urk","leven":"gedoopt 1785 · † 1843","zij":0,"gen":0,"erbij":[["vee","1842: in de koloniën"],["dood","† 22 juli 1843 in Veenhuizen"]]},{"id":"D29","jaar":"1828","naam":"Helena Klazes","rol":"winkelierster uit Hindeloopen","leven":"geboren ca. 1800 · † 1847","zij":0,"gen":0,"erbij":[["trouw","1828: trouwt Jan Jansz"]]},{"id":"D14","jaar":"1838","naam":"Jan Mars","rol":"zoon van Jan Jansz en Helena; visser","leven":"geboren 1838 · † 1909","zij":0,"gen":0,"erbij":[],"lijn":"z"},{"id":"D24","jaar":"1810","naam":"Hendrik Wijs","rol":"grootvader van Jan Wijs","leven":"† 1894 in Hoorn","zij":0,"gen":0,"erbij":[]},{"id":"D12","jaar":"1837","naam":"Christiaan Wijs","rol":"vader van Jan Wijs","leven":"geboren 1837 · † 1928","zij":0,"gen":0,"erbij":[["dik","vrouw: Anna Dik"],["dood","† 1928 in Velsen"]],"lijn":"z"},{"id":"D7","jaar":"1879","naam":"Geertje Mars","rol":"dochter van Jan Mars","leven":"geboren waarschijnlijk 1879 · † 1930","zij":0,"gen":0,"erbij":[["trouw","10 november 1910: trouwt Jan Wijs"],["dood","† 1930 in Hoorn"]]},{"id":"D6","jaar":"1881","naam":"Jan Wijs","rol":"zoon van Christiaan en Anna; arbeider","leven":"geboren 1881 · † 1959","zij":0,"gen":0,"erbij":[["gem","1931: gemeentewerkman"]]},{"id":"joh","jaar":"1911","naam":"Johanna","rol":"dochter van Jan en Geertje","leven":"","zij":1,"gen":0,"erbij":[],"lijn":"z"},{"id":"D3","jaar":"1913","naam":"Teuna Wijs","rol":"dochter van Jan en Geertje","leven":"geboren 1913 · † 1986","zij":0,"gen":0,"erbij":[],"lijn":"z"}],"momenten":[[0,"7 oktober 1828","D29.trouw"],[0,"Jan Jansz Mars","D28"],[0,"Helena Klazes","D29"],[0,"Hun zoon Jan","D14"],[1,"oktober 1842","D28.vee"],[1,"22 juli 1843","D28.dood"],[2,"Zijn dochter Geertje","D7"],[2,"Jan Wijs","D6"],[2,"overgrootvader Christiaan","chris81"],[2,"Hendrik stierf","D24"],[3,"zijn ouders","D12"],[3,"10 november 1910","D7.trouw"],[4,"dochter Johanna","joh"],[5,"dochter Teuna","D3"],[5,"In 1931","D6.gem"],[5,"Christiaan stierf","D12.dood"],[5,"Anna Dik","D12.dik"],[6,"Geertje sterft","D7.dood"]],"klok":{"a69f418583f858c0":[19.25,[]],"8fbbe7fa1faa4d27":[43.91,[]],"dd361391846b9c7d":[31.79,[]],"c66ac165e0ac05f5":[37.28,[]],"e3c3fba993c19985":[38.27,[[26.76,27.02]]],"bebc9ff7fcd1b622":[41.14,[[25.97,26.22]]],"b3faebacc008a391":[6.95,[]]}},"Aan de Italiaanse Zeedijk":{"rijen":[{"id":"station","jaar":"1884","naam":"Station Hoorn geopend","g":1,"stil":0},{"id":"D2","jaar":"1907","naam":"Jacob de Graaff","rol":"spoorwegarbeider, later bij de haven","leven":"geboren 1907 · † 1967","zij":0,"gen":0,"erbij":[["dood","† september 1967"]]},{"id":"D3","jaar":"1913","naam":"Teuna Wijs","rol":"trouwt in 1931 met Jacob","leven":"geboren 1913 · † 1986","zij":0,"gen":0,"erbij":[["tweel","tweelingbroer Jan († 1914)"],["dood","† 3 juni 1986"]]},{"id":"dijk","jaar":"1932","naam":"Afsluitdijk gesloten","g":1,"stil":0},{"id":"zee","jaar":"1933","naam":"Aan de Italiaanse Zeedijk","g":1,"stil":0}],"momenten":[[0,"Jacob de Graaff","D2"],[0,"Teuna Wijs","D3"],[1,"20 mei 1884","station"],[1,"28 mei 1932","dijk"],[2,"de Italiaanse Zeedijk (1933)","zee"],[2,"haar broer Jan","D3.tweel"],[3,"september 1967","D2.dood"],[3,"3 juni 1986","D3.dood"]],"klok":{"23f819f5f08a4dc7":[16.33,[]],"ba72675bebdf7e5a":[34.82,[[17.23,17.57]]],"8a38042a7dbd14f0":[33.52,[[5.09,5.49],[9.83,10.08],[14.71,15.02]]],"88f47ab5eabf0079":[22.94,[]]}}}; // app-vorm.py vult dit met tijdlijn-<kant>.json
 
 /** Het kaartje bij een verhaal. */
 function kaartje(namen) {
@@ -904,9 +1058,9 @@ ${lijn ? `<section class="deel"><h2>Levenslijnen</h2><a class="proef" href="#/${
     const volgend = kant.verhalen[i + 1];
     const scan = v.media?.scan && scanNaam(v.media.scan);
     const erbij = v.media ? `<aside class="erbij">${kaartje(v.media.places)}${scan ? `<a href="#/${kant.id}/akte/${esc(scan)}"><img src="${beeld(kant, scan, "groot")}" alt="" loading="lazy"><b>${esc(v.media.cap)}</b><small>Tik om de akte mee te lezen</small></a>` : ""}</aside>` : "";
-    return { ...gewoon(`<h1 tabindex="-1">${esc(v.titel)}</h1>${v.tijd ? `<p class="s">${esc(hoofd(v.tijd))}</p>` : ""}${voorleesknop()}<div class="vertel"><div class="lees">${lang(v.tekst)}</div>${erbij}</div>
+    return { ...gewoon(`<h1 tabindex="-1">${esc(v.titel)}</h1>${v.tijd ? `<p class="s">${esc(hoofd(v.tijd))}</p>` : ""}${voorleesknop()}${TIJDLIJN[v.titel] ? `<div class="vertel metlijn"><div><div class="lees">${lang(v.tekst)}</div>${erbij}</div><aside class="tlijn" aria-label="Meelopende tijdlijn"></aside></div>` : `<div class="vertel"><div class="lees">${lang(v.tekst)}</div>${erbij}</div>`}
 ${v.mensen.length ? `<h2>Gaat over</h2><div class="lijst">${v.mensen.map((p) => regel(kant, p)).join("")}</div>` : ""}
-<div class="row">${volgend ? link(kant, `verhaal/${esc(volgend.id)}`, `Verder: ${esc(volgend.titel)}`, "btn o") : ""}${link(kant, "verhalen", "Alle verhalen", "btn o")}</div>`), na: () => voorlezen(".lees") };
+<div class="row">${volgend ? link(kant, `verhaal/${esc(volgend.id)}`, `Verder: ${esc(volgend.titel)}`, "btn o") : ""}${link(kant, "verhalen", "Alle verhalen", "btn o")}</div>`), na: () => { voorlezen(".lees"); if (TIJDLIJN[v.titel]) tijdlijn(zoek("#blad .lees"), zoek("#blad .tlijn"), TIJDLIJN[v.titel]); } };
   },
 
   meer: () => gewoon(`<h1 tabindex="-1">Meer</h1><div class="keus">${[
