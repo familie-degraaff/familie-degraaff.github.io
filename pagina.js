@@ -364,7 +364,7 @@ const UITLEG = {
   o: "Alleen uit een online stamboom of een onzekere lezing. Nog controleren.",
 };
 const ARCHIEF = {
-  FRL: "Tresoar, Leeuwarden (AlleFriezen)", SAB: "Stadsarchief Breda", BHIC: "Brabants Historisch Informatie Centrum",
+  SALHA: "Streekarchief Langstraat Heusden Altena", FRL: "Tresoar, Leeuwarden (AlleFriezen)", SAB: "Stadsarchief Breda", BHIC: "Brabants Historisch Informatie Centrum",
   GRA: "Groninger Archieven",
   NHA: "Noord-Hollands Archief", WFA: "Westfries Archief", WBA: "West-Brabants Archief", NLE: "Nieuw Land Erfgoedcentrum", DAR: "Drents Archief",
   NA: "Nationaal Archief", FS: "FamilySearch", LIT: "Uitgave", OBG: "Online Begraafplaatsen", "": "Krant",
@@ -513,6 +513,7 @@ function ondergrond(z, w, n, o, W) {
 // ---- voorlezen: ingesproken stukken uit geluid/, en anders de stem van de telefoon of computer zelf
 
 const GELUID = new Set(["04228544f940b39b", "05d934fe35fc993e", "137a138f9b5188bf", "14dfa7830327d406", "1817cd67953ff89b", "1b667cbfca238fac", "22d1edd55dc8b38c", "23f819f5f08a4dc7", "2564b88eeea42ed4", "2dece08bcb7dfc38", "326a08c4daaabe90", "328ecbd929cbd951", "344fea179378ac10", "3e9448e2179393cf", "41b96478928578b5", "4212ef5f4658ed01", "43d070e1d953f44d", "4734dddc733e842b", "473a8b43be7d79dd", "47873f3bf3be3a77", "540dfdd19f9f6a8d", "5623d88e5c8e8c34", "61c1026a672b52af", "6248ddfa4d28fb15", "646035a2fb6be3b5", "682e351aeaab2a4e", "6b6fcee9e44c9ce6", "6dceb377ace99479", "727f4a071ef85e68", "745c095da927e946", "762efe5fb7eb74eb", "773f4591830a0e7f", "7880b3a989b9b2bf", "88f47ab5eabf0079", "8a38042a7dbd14f0", "8fbbe7fa1faa4d27", "9086ba5423ffd7ea", "925158cf227d61b7", "95d21dfbe34d2e83", "9e0d5e5d43f276cf", "a1b5446119dd50b9", "a235a72a05734f76", "a6554cfeadba4ce0", "a7f675b81d0a4d60", "ad891f0da37f609e", "b3faebacc008a391", "ba72675bebdf7e5a", "bebc9ff7fcd1b622", "c1018bf1c9a43080", "c66ac165e0ac05f5", "ca5cb27297a31435", "d65d65d730701669", "daf4a8347cd08518", "dc4455d8f757f9ac", "dc7c28dc446df75e", "dd361391846b9c7d", "ddba7d043466e26c", "e3c3fba993c19985", "e654959f7607ca97", "e89f4ddfe2ba8493", "efe6360594a43e35", "f3aeacc359cf3acc", "f6b54f6f6bf32d95", "f6cf3238b2b8a7f8"]); // app-vorm.py vult hier de namen van de mp3's in
+const GELUIDV = "44b6ac5b"; // verandert bij een nieuwe opname, zodat de browser niet de oude bewaart
 
 const spreker = globalThis.speechSynthesis;
 spreker?.getVoices(); // sommige browsers halen de stemmen pas op als je ernaar vraagt
@@ -551,7 +552,7 @@ function voorlezen(waar) {
   const GEENSTEM = "Er staat geen Nederlandse stem op dit apparaat. Je kunt die toevoegen bij de instellingen voor spraak.";
   const stukken = [zoek("#blad h1"), ...document.querySelectorAll(`#blad ${waar} :is(h2,p,li)`)].map((blok) => ({ blok, zinnen: zinnenVan(blok.textContent) }));
   // alvast uitrekenen: op een iPhone mag geluid alleen beginnen in de klik zelf
-  for (const s of GELUID.size ? stukken : []) geluidsnaam(s.blok.textContent).then((naam) => { if (GELUID.has(naam)) s.mp3 = `geluid/${naam}.mp3`; }, () => {});
+  for (const s of GELUID.size ? stukken : []) geluidsnaam(s.blok.textContent).then((naam) => { if (GELUID.has(naam)) s.mp3 = `geluid/${naam}.mp3?v=${GELUIDV}`; }, () => {});
   const speler = new Audio(); // steeds dezelfde, want alleen die mag op een iPhone doorspelen
   let nu = 0;
   let zinNu = 0; // alleen voor de stem van het apparaat
